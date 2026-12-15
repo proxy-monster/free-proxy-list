@@ -2,13 +2,35 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797371464,
+ "updated_at": 1797371762,
  "mode": "checked",
  "filter": {
   "country": "CA"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "70.38.101.182",
+   "port": 40000,
+   "protocol": "socks4",
+   "country": "CA",
+   "anonymity": "elite",
+   "latency_ms": 505,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1797371762
+  },
+  {
+   "ip": "70.38.101.182",
+   "port": 40000,
+   "protocol": "https",
+   "country": "CA",
+   "anonymity": null,
+   "latency_ms": 511,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797371762
+  },
   {
    "ip": "70.38.101.182",
    "port": 40000,
@@ -16,9 +38,9 @@
    "country": "CA",
    "anonymity": "elite",
    "latency_ms": 641,
-   "uptime": 46,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1797371464
+   "checked_at": 1797371762
   },
   {
    "ip": "54.39.158.138",
@@ -26,21 +48,10 @@
    "protocol": "https",
    "country": "CA",
    "anonymity": "anonymous",
-   "latency_ms": 1505,
+   "latency_ms": 813,
    "uptime": 71,
    "checks": 24,
-   "checked_at": 1797371464
-  },
-  {
-   "ip": "38.188.49.124",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 5414,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797371464
+   "checked_at": 1797371762
   },
   {
    "ip": "38.188.49.126",
@@ -48,10 +59,21 @@
    "protocol": "socks5",
    "country": "CA",
    "anonymity": "elite",
-   "latency_ms": 8593,
-   "uptime": 14,
-   "checks": 22,
-   "checked_at": 1797371464
+   "latency_ms": 5746,
+   "uptime": 17,
+   "checks": 23,
+   "checked_at": 1797371762
+  },
+  {
+   "ip": "148.113.167.24",
+   "port": 8080,
+   "protocol": "https",
+   "country": "CA",
+   "anonymity": null,
+   "latency_ms": 7530,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797371762
   }
  ]
 }
