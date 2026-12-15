@@ -2,34 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797355263,
+ "updated_at": 1797355560,
  "mode": "checked",
  "filter": {
   "country": "SY"
  },
- "count": 4,
+ "count": 7,
  "proxies": [
+  {
+   "ip": "82.137.245.41",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "SY",
+   "anonymity": "elite",
+   "latency_ms": 614,
+   "uptime": 20,
+   "checks": 15,
+   "checked_at": 1797355560
+  },
+  {
+   "ip": "89.43.132.250",
+   "port": 8080,
+   "protocol": "https",
+   "country": "SY",
+   "anonymity": null,
+   "latency_ms": 1615,
+   "uptime": 10,
+   "checks": 10,
+   "checked_at": 1797355560
+  },
   {
    "ip": "188.132.150.204",
    "port": 8080,
    "protocol": "https",
    "country": "SY",
    "anonymity": null,
-   "latency_ms": 2576,
-   "uptime": 38,
-   "checks": 16,
-   "checked_at": 1797355263
+   "latency_ms": 1681,
+   "uptime": 41,
+   "checks": 17,
+   "checked_at": 1797355560
   },
   {
-   "ip": "195.5.168.41",
+   "ip": "89.43.132.226",
    "port": 8080,
-   "protocol": "http",
+   "protocol": "https",
    "country": "SY",
-   "anonymity": "transparent",
-   "latency_ms": 3807,
-   "uptime": 38,
-   "checks": 16,
-   "checked_at": 1797355263
+   "anonymity": null,
+   "latency_ms": 3477,
+   "uptime": 8,
+   "checks": 13,
+   "checked_at": 1797355560
+  },
+  {
+   "ip": "194.124.36.132",
+   "port": 8080,
+   "protocol": "https",
+   "country": "SY",
+   "anonymity": null,
+   "latency_ms": 4010,
+   "uptime": 10,
+   "checks": 10,
+   "checked_at": 1797355560
   },
   {
    "ip": "194.124.36.16",
@@ -37,21 +70,21 @@
    "protocol": "https",
    "country": "SY",
    "anonymity": null,
-   "latency_ms": 4163,
-   "uptime": 18,
-   "checks": 11,
-   "checked_at": 1797355263
+   "latency_ms": 4232,
+   "uptime": 25,
+   "checks": 12,
+   "checked_at": 1797355560
   },
   {
-   "ip": "109.224.242.201",
+   "ip": "193.43.140.101",
    "port": 8080,
    "protocol": "https",
    "country": "SY",
-   "anonymity": "transparent",
-   "latency_ms": 6064,
-   "uptime": 36,
-   "checks": 11,
-   "checked_at": 1797355263
+   "anonymity": null,
+   "latency_ms": 6612,
+   "uptime": 10,
+   "checks": 10,
+   "checked_at": 1797355560
   }
  ]
 }

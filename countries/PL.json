@@ -2,45 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797355263,
+ "updated_at": 1797355560,
  "mode": "checked",
  "filter": {
   "country": "PL"
  },
- "count": 5,
+ "count": 3,
  "proxies": [
   {
-   "ip": "185.32.4.102",
-   "port": 4153,
-   "protocol": "socks4",
-   "country": "PL",
-   "anonymity": "elite",
-   "latency_ms": 241,
-   "uptime": 18,
-   "checks": 11,
-   "checked_at": 1797355263
-  },
-  {
-   "ip": "185.32.4.126",
-   "port": 4153,
-   "protocol": "socks4",
-   "country": "PL",
-   "anonymity": "elite",
-   "latency_ms": 254,
-   "uptime": 42,
-   "checks": 12,
-   "checked_at": 1797355263
-  },
-  {
-   "ip": "185.238.236.226",
+   "ip": "185.238.238.137",
    "port": 58080,
-   "protocol": "https",
+   "protocol": "http",
    "country": "PL",
-   "anonymity": null,
-   "latency_ms": 3334,
-   "uptime": 63,
-   "checks": 24,
-   "checked_at": 1797355263
+   "anonymity": "transparent",
+   "latency_ms": 954,
+   "uptime": 50,
+   "checks": 18,
+   "checked_at": 1797355560
+  },
+  {
+   "ip": "185.238.238.169",
+   "port": 58080,
+   "protocol": "http",
+   "country": "PL",
+   "anonymity": "transparent",
+   "latency_ms": 1183,
+   "uptime": 24,
+   "checks": 17,
+   "checked_at": 1797355560
   },
   {
    "ip": "89.186.8.107",
@@ -48,21 +37,10 @@
    "protocol": "socks4",
    "country": "PL",
    "anonymity": "elite",
-   "latency_ms": 3417,
-   "uptime": 41,
-   "checks": 22,
-   "checked_at": 1797355263
-  },
-  {
-   "ip": "185.238.238.137",
-   "port": 58080,
-   "protocol": "http",
-   "country": "PL",
-   "anonymity": "transparent",
-   "latency_ms": 4832,
-   "uptime": 47,
-   "checks": 17,
-   "checked_at": 1797355263
+   "latency_ms": 1455,
+   "uptime": 43,
+   "checks": 23,
+   "checked_at": 1797355560
   }
  ]
 }
