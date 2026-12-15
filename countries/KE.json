@@ -2,45 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797365163,
+ "updated_at": 1797365463,
  "mode": "checked",
  "filter": {
   "country": "KE"
  },
- "count": 4,
+ "count": 14,
  "proxies": [
   {
-   "ip": "102.213.248.52",
+   "ip": "102.0.17.216",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 1097,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.211.147.207",
+   "port": 8082,
+   "protocol": "https",
+   "country": "KE",
+   "anonymity": null,
+   "latency_ms": 1571,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.0.21.136",
    "port": 8080,
    "protocol": "https",
+   "country": "KE",
+   "anonymity": null,
+   "latency_ms": 1997,
+   "uptime": 17,
+   "checks": 23,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.0.35.244",
+   "port": 8080,
+   "protocol": "http",
    "country": "KE",
    "anonymity": "transparent",
-   "latency_ms": 1335,
-   "uptime": 54,
+   "latency_ms": 2336,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797365163
-  },
-  {
-   "ip": "102.212.135.236",
-   "port": 8080,
-   "protocol": "https",
-   "country": "KE",
-   "anonymity": null,
-   "latency_ms": 1541,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797365163
-  },
-  {
-   "ip": "102.216.85.18",
-   "port": 8080,
-   "protocol": "https",
-   "country": "KE",
-   "anonymity": null,
-   "latency_ms": 2399,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797365163
+   "checked_at": 1797365463
   },
   {
    "ip": "102.0.10.18",
@@ -48,10 +59,109 @@
    "protocol": "socks5",
    "country": "KE",
    "anonymity": "elite",
-   "latency_ms": 9906,
+   "latency_ms": 2441,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.0.16.24",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KE",
+   "anonymity": null,
+   "latency_ms": 2448,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.0.42.136",
+   "port": 8080,
+   "protocol": "http",
+   "country": "KE",
+   "anonymity": "transparent",
+   "latency_ms": 3772,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.0.18.120",
+   "port": 8080,
+   "protocol": "http",
+   "country": "KE",
+   "anonymity": "transparent",
+   "latency_ms": 3807,
    "uptime": 33,
    "checks": 24,
-   "checked_at": 1797365163
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "41.79.9.229",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KE",
+   "anonymity": null,
+   "latency_ms": 4347,
+   "uptime": 14,
+   "checks": 14,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.211.147.197",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KE",
+   "anonymity": null,
+   "latency_ms": 4402,
+   "uptime": 26,
+   "checks": 19,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.213.248.52",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KE",
+   "anonymity": null,
+   "latency_ms": 4494,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.0.21.148",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KE",
+   "anonymity": null,
+   "latency_ms": 5042,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.209.18.248",
+   "port": 8080,
+   "protocol": "http",
+   "country": "KE",
+   "anonymity": "transparent",
+   "latency_ms": 5079,
+   "uptime": 20,
+   "checks": 20,
+   "checked_at": 1797365463
+  },
+  {
+   "ip": "102.209.18.68",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KE",
+   "anonymity": "transparent",
+   "latency_ms": 7735,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797365463
   }
  ]
 }
