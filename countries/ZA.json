@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797364263,
+ "updated_at": 1797364562,
  "mode": "checked",
  "filter": {
   "country": "ZA"
@@ -10,15 +10,26 @@
  "count": 6,
  "proxies": [
   {
-   "ip": "102.211.125.232",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "102.141.171.208",
+   "port": 8080,
+   "protocol": "https",
    "country": "ZA",
-   "anonymity": "elite",
-   "latency_ms": 788,
+   "anonymity": null,
+   "latency_ms": 1574,
    "uptime": 25,
    "checks": 24,
-   "checked_at": 1797364263
+   "checked_at": 1797364562
+  },
+  {
+   "ip": "196.251.213.192",
+   "port": 8081,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 2514,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797364562
   },
   {
    "ip": "196.223.129.21",
@@ -26,54 +37,43 @@
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 3568,
+   "latency_ms": 2750,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1797364263
-  },
-  {
-   "ip": "196.251.213.192",
-   "port": 8081,
-   "protocol": "http",
-   "country": "ZA",
-   "anonymity": "transparent",
-   "latency_ms": 5893,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797364263
-  },
-  {
-   "ip": "102.141.171.208",
-   "port": 8080,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 7260,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797364263
-  },
-  {
-   "ip": "169.255.77.150",
-   "port": 9999,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 8056,
-   "uptime": 32,
-   "checks": 22,
-   "checked_at": 1797364263
+   "checked_at": 1797364562
   },
   {
    "ip": "196.251.195.157",
    "port": 8084,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "transparent",
+   "latency_ms": 6510,
+   "uptime": 17,
+   "checks": 18,
+   "checked_at": 1797364562
+  },
+  {
+   "ip": "102.66.104.162",
+   "port": 8865,
    "protocol": "https",
    "country": "ZA",
    "anonymity": null,
-   "latency_ms": 8214,
-   "uptime": 12,
-   "checks": 17,
-   "checked_at": 1797364263
+   "latency_ms": 6867,
+   "uptime": 13,
+   "checks": 23,
+   "checked_at": 1797364562
+  },
+  {
+   "ip": "154.117.154.194",
+   "port": 8080,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 9359,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797364562
   }
  ]
 }
