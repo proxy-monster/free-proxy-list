@@ -2,56 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797352261,
+ "updated_at": 1797352559,
  "mode": "checked",
  "filter": {
   "country": "HK"
  },
- "count": 11,
+ "count": 8,
  "proxies": [
+  {
+   "ip": "47.52.223.161",
+   "port": 5872,
+   "protocol": "http",
+   "country": "HK",
+   "anonymity": "transparent",
+   "latency_ms": 924,
+   "uptime": 89,
+   "checks": 18,
+   "checked_at": 1797352559
+  },
   {
    "ip": "45.207.219.34",
    "port": 1080,
    "protocol": "socks5",
    "country": "HK",
    "anonymity": "elite",
-   "latency_ms": 1164,
-   "uptime": 22,
-   "checks": 9,
-   "checked_at": 1797352261
-  },
-  {
-   "ip": "172.81.111.156",
-   "port": 10001,
-   "protocol": "socks4",
-   "country": "HK",
-   "anonymity": "elite",
-   "latency_ms": 1372,
-   "uptime": 67,
-   "checks": 9,
-   "checked_at": 1797352261
-  },
-  {
-   "ip": "203.86.122.227",
-   "port": 3128,
-   "protocol": "https",
-   "country": "HK",
-   "anonymity": null,
-   "latency_ms": 1937,
-   "uptime": 95,
-   "checks": 20,
-   "checked_at": 1797352261
-  },
-  {
-   "ip": "47.243.92.199",
-   "port": 3128,
-   "protocol": "http",
-   "country": "HK",
-   "anonymity": "transparent",
-   "latency_ms": 2142,
-   "uptime": 94,
-   "checks": 18,
-   "checked_at": 1797352261
+   "latency_ms": 1120,
+   "uptime": 30,
+   "checks": 10,
+   "checked_at": 1797352559
   },
   {
    "ip": "123.58.219.171",
@@ -59,10 +37,43 @@
    "protocol": "socks5",
    "country": "HK",
    "anonymity": "elite",
-   "latency_ms": 2241,
-   "uptime": 68,
+   "latency_ms": 1243,
+   "uptime": 70,
+   "checks": 20,
+   "checked_at": 1797352559
+  },
+  {
+   "ip": "47.243.92.199",
+   "port": 3128,
+   "protocol": "http",
+   "country": "HK",
+   "anonymity": "transparent",
+   "latency_ms": 1620,
+   "uptime": 95,
    "checks": 19,
-   "checked_at": 1797352261
+   "checked_at": 1797352559
+  },
+  {
+   "ip": "85.137.245.60",
+   "port": 8888,
+   "protocol": "http",
+   "country": "HK",
+   "anonymity": "elite",
+   "latency_ms": 1865,
+   "uptime": 100,
+   "checks": 19,
+   "checked_at": 1797352559
+  },
+  {
+   "ip": "172.81.111.156",
+   "port": 10001,
+   "protocol": "socks4",
+   "country": "HK",
+   "anonymity": "elite",
+   "latency_ms": 1884,
+   "uptime": 70,
+   "checks": 10,
+   "checked_at": 1797352559
   },
   {
    "ip": "172.81.111.156",
@@ -70,65 +81,21 @@
    "protocol": "socks5",
    "country": "HK",
    "anonymity": "elite",
-   "latency_ms": 2335,
-   "uptime": 43,
-   "checks": 7,
-   "checked_at": 1797352261
+   "latency_ms": 2156,
+   "uptime": 50,
+   "checks": 8,
+   "checked_at": 1797352559
   },
   {
-   "ip": "154.12.60.109",
+   "ip": "203.86.122.227",
    "port": 3128,
    "protocol": "https",
    "country": "HK",
-   "anonymity": "elite",
-   "latency_ms": 2540,
-   "uptime": 57,
-   "checks": 14,
-   "checked_at": 1797352261
-  },
-  {
-   "ip": "47.52.223.161",
-   "port": 5872,
-   "protocol": "http",
-   "country": "HK",
-   "anonymity": "transparent",
-   "latency_ms": 2995,
-   "uptime": 88,
-   "checks": 17,
-   "checked_at": 1797352261
-  },
-  {
-   "ip": "195.201.246.53",
-   "port": 1096,
-   "protocol": "socks5",
-   "country": "HK",
-   "anonymity": "elite",
-   "latency_ms": 7698,
-   "uptime": 30,
-   "checks": 10,
-   "checked_at": 1797352261
-  },
-  {
-   "ip": "210.176.114.190",
-   "port": 8080,
-   "protocol": "https",
-   "country": "HK",
    "anonymity": null,
-   "latency_ms": 7965,
-   "uptime": 14,
-   "checks": 7,
-   "checked_at": 1797352261
-  },
-  {
-   "ip": "45.207.198.253",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "HK",
-   "anonymity": "elite",
-   "latency_ms": 8490,
-   "uptime": 14,
-   "checks": 7,
-   "checked_at": 1797352261
+   "latency_ms": 6537,
+   "uptime": 95,
+   "checks": 21,
+   "checked_at": 1797352559
   }
  ]
 }
