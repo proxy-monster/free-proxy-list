@@ -2,45 +2,89 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797376864,
+ "updated_at": 1797377163,
  "mode": "checked",
  "filter": {
   "country": "DO"
  },
- "count": 3,
+ "count": 7,
  "proxies": [
+  {
+   "ip": "38.50.165.122",
+   "port": 999,
+   "protocol": "https",
+   "country": "DO",
+   "anonymity": "transparent",
+   "latency_ms": 3548,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797377163
+  },
   {
    "ip": "38.50.165.124",
    "port": 999,
    "protocol": "http",
    "country": "DO",
    "anonymity": "transparent",
-   "latency_ms": 1496,
+   "latency_ms": 4120,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1797376864
+   "checked_at": 1797377163
   },
   {
-   "ip": "38.76.251.115",
+   "ip": "38.95.89.26",
    "port": 999,
-   "protocol": "https",
+   "protocol": "http",
    "country": "DO",
-   "anonymity": null,
-   "latency_ms": 3934,
-   "uptime": 29,
+   "anonymity": "transparent",
+   "latency_ms": 4759,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797376864
+   "checked_at": 1797377163
   },
   {
    "ip": "38.95.89.18",
    "port": 999,
+   "protocol": "http",
+   "country": "DO",
+   "anonymity": "transparent",
+   "latency_ms": 5332,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797377163
+  },
+  {
+   "ip": "38.188.247.12",
+   "port": 999,
    "protocol": "https",
    "country": "DO",
    "anonymity": "transparent",
-   "latency_ms": 4281,
-   "uptime": 25,
+   "latency_ms": 6513,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1797376864
+   "checked_at": 1797377163
+  },
+  {
+   "ip": "200.35.153.56",
+   "port": 999,
+   "protocol": "http",
+   "country": "DO",
+   "anonymity": "transparent",
+   "latency_ms": 6886,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1797377163
+  },
+  {
+   "ip": "38.156.23.51",
+   "port": 999,
+   "protocol": "https",
+   "country": "DO",
+   "anonymity": null,
+   "latency_ms": 7095,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797377163
   }
  ]
 }
