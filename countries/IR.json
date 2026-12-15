@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797360961,
+ "updated_at": 1797361263,
  "mode": "checked",
  "filter": {
   "country": "IR"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
+  {
+   "ip": "188.136.154.199",
+   "port": 7060,
+   "protocol": "http",
+   "country": "IR",
+   "anonymity": "transparent",
+   "latency_ms": 1853,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797361263
+  },
+  {
+   "ip": "185.126.5.223",
+   "port": 8080,
+   "protocol": "https",
+   "country": "IR",
+   "anonymity": null,
+   "latency_ms": 2049,
+   "uptime": 25,
+   "checks": 12,
+   "checked_at": 1797361263
+  },
   {
    "ip": "79.127.30.251",
    "port": 8080,
    "protocol": "http",
    "country": "IR",
    "anonymity": "transparent",
-   "latency_ms": 508,
-   "uptime": 54,
+   "latency_ms": 7604,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1797360961
+   "checked_at": 1797361263
   },
   {
-   "ip": "188.136.154.199",
-   "port": 7060,
-   "protocol": "https",
+   "ip": "81.12.106.158",
+   "port": 8080,
+   "protocol": "http",
    "country": "IR",
-   "anonymity": null,
-   "latency_ms": 1716,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797360961
+   "anonymity": "transparent",
+   "latency_ms": 7782,
+   "uptime": 40,
+   "checks": 10,
+   "checked_at": 1797361263
   },
   {
    "ip": "85.133.169.45",
    "port": 8118,
-   "protocol": "http",
-   "country": "IR",
-   "anonymity": "elite",
-   "latency_ms": 2602,
-   "uptime": 19,
-   "checks": 21,
-   "checked_at": 1797360961
-  },
-  {
-   "ip": "77.104.76.230",
-   "port": 9001,
    "protocol": "https",
    "country": "IR",
    "anonymity": null,
-   "latency_ms": 2745,
-   "uptime": 19,
-   "checks": 16,
-   "checked_at": 1797360961
+   "latency_ms": 9899,
+   "uptime": 23,
+   "checks": 22,
+   "checked_at": 1797361263
   }
  ]
 }
