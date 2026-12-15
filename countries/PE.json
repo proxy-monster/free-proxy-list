@@ -2,34 +2,45 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797360361,
+ "updated_at": 1797360661,
  "mode": "checked",
  "filter": {
   "country": "PE"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
   {
-   "ip": "190.235.208.79",
-   "port": 8080,
-   "protocol": "https",
-   "country": "PE",
-   "anonymity": "transparent",
-   "latency_ms": 1292,
-   "uptime": 43,
-   "checks": 23,
-   "checked_at": 1797360361
-  },
-  {
-   "ip": "38.43.111.74",
-   "port": 3128,
+   "ip": "200.121.48.195",
+   "port": 999,
    "protocol": "http",
    "country": "PE",
    "anonymity": "transparent",
-   "latency_ms": 1898,
-   "uptime": 38,
+   "latency_ms": 2356,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797360361
+   "checked_at": 1797360661
+  },
+  {
+   "ip": "38.225.36.95",
+   "port": 999,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": null,
+   "latency_ms": 3630,
+   "uptime": 27,
+   "checks": 15,
+   "checked_at": 1797360661
+  },
+  {
+   "ip": "38.172.128.141",
+   "port": 999,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": null,
+   "latency_ms": 4498,
+   "uptime": 13,
+   "checks": 16,
+   "checked_at": 1797360661
   },
   {
    "ip": "138.99.176.161",
@@ -37,10 +48,32 @@
    "protocol": "https",
    "country": "PE",
    "anonymity": null,
-   "latency_ms": 8956,
-   "uptime": 20,
-   "checks": 10,
-   "checked_at": 1797360361
+   "latency_ms": 4554,
+   "uptime": 27,
+   "checks": 11,
+   "checked_at": 1797360661
+  },
+  {
+   "ip": "190.43.92.37",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "PE",
+   "anonymity": "elite",
+   "latency_ms": 4712,
+   "uptime": 26,
+   "checks": 23,
+   "checked_at": 1797360661
+  },
+  {
+   "ip": "190.12.95.170",
+   "port": 47029,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": null,
+   "latency_ms": 6538,
+   "uptime": 27,
+   "checks": 22,
+   "checked_at": 1797360661
   }
  ]
 }
