@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797354364,
+ "updated_at": 1797354660,
  "mode": "checked",
  "filter": {
   "country": "NP"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "202.166.196.105",
-   "port": 48293,
+   "ip": "202.166.219.80",
+   "port": 4153,
    "protocol": "socks4",
    "country": "NP",
    "anonymity": "elite",
-   "latency_ms": 700,
-   "uptime": 31,
-   "checks": 13,
-   "checked_at": 1797354364
+   "latency_ms": 854,
+   "uptime": 20,
+   "checks": 10,
+   "checked_at": 1797354660
+  },
+  {
+   "ip": "124.41.196.3",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "NP",
+   "anonymity": "elite",
+   "latency_ms": 1877,
+   "uptime": 35,
+   "checks": 17,
+   "checked_at": 1797354660
   },
   {
    "ip": "182.93.75.162",
@@ -26,32 +37,32 @@
    "protocol": "socks4",
    "country": "NP",
    "anonymity": "elite",
-   "latency_ms": 861,
-   "uptime": 47,
-   "checks": 19,
-   "checked_at": 1797354364
+   "latency_ms": 3915,
+   "uptime": 50,
+   "checks": 20,
+   "checked_at": 1797354660
   },
   {
-   "ip": "110.34.2.225",
-   "port": 1080,
+   "ip": "124.41.213.174",
+   "port": 5678,
    "protocol": "socks4",
    "country": "NP",
    "anonymity": "elite",
-   "latency_ms": 3917,
-   "uptime": 40,
-   "checks": 20,
-   "checked_at": 1797354364
+   "latency_ms": 3994,
+   "uptime": 37,
+   "checks": 19,
+   "checked_at": 1797354660
   },
   {
    "ip": "36.253.25.10",
    "port": 8181,
-   "protocol": "https",
+   "protocol": "http",
    "country": "NP",
-   "anonymity": null,
-   "latency_ms": 3960,
-   "uptime": 22,
-   "checks": 9,
-   "checked_at": 1797354364
+   "anonymity": "transparent",
+   "latency_ms": 9398,
+   "uptime": 30,
+   "checks": 10,
+   "checked_at": 1797354660
   }
  ]
 }
