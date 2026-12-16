@@ -2,56 +2,78 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797443463,
+ "updated_at": 1797443763,
  "mode": "checked",
  "filter": {
   "country": "AR"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
   {
-   "ip": "181.10.138.226",
-   "port": 8083,
-   "protocol": "https",
+   "ip": "45.172.177.253",
+   "port": 59341,
+   "protocol": "socks4",
    "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 1678,
-   "uptime": 38,
+   "anonymity": "elite",
+   "latency_ms": 1210,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797443463
-  },
-  {
-   "ip": "177.136.86.155",
-   "port": 999,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": null,
-   "latency_ms": 3232,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797443463
+   "checked_at": 1797443763
   },
   {
    "ip": "45.178.244.220",
    "port": 999,
+   "protocol": "http",
+   "country": "AR",
+   "anonymity": "transparent",
+   "latency_ms": 2649,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797443763
+  },
+  {
+   "ip": "181.209.98.106",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "AR",
+   "anonymity": "elite",
+   "latency_ms": 2725,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797443763
+  },
+  {
+   "ip": "190.120.180.9",
+   "port": 999,
    "protocol": "https",
    "country": "AR",
    "anonymity": null,
-   "latency_ms": 3311,
-   "uptime": 50,
+   "latency_ms": 4054,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797443463
+   "checked_at": 1797443763
   },
   {
-   "ip": "45.167.20.31",
+   "ip": "201.190.178.191",
+   "port": 8080,
+   "protocol": "http",
+   "country": "AR",
+   "anonymity": "transparent",
+   "latency_ms": 5331,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797443763
+  },
+  {
+   "ip": "138.121.113.179",
    "port": 999,
    "protocol": "http",
    "country": "AR",
    "anonymity": "transparent",
-   "latency_ms": 3727,
+   "latency_ms": 6382,
    "uptime": 25,
    "checks": 24,
-   "checked_at": 1797443463
+   "checked_at": 1797443763
   }
  ]
 }
