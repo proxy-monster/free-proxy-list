@@ -2,23 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797463862,
+ "updated_at": 1797464165,
  "mode": "checked",
  "filter": {
   "country": "KR"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
   {
    "ip": "106.249.44.10",
    "port": 3128,
-   "protocol": "https",
+   "protocol": "http",
    "country": "KR",
    "anonymity": "transparent",
-   "latency_ms": 1046,
+   "latency_ms": 885,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797463862
+   "checked_at": 1797464165
   },
   {
    "ip": "8.213.151.128",
@@ -26,21 +26,10 @@
    "protocol": "http",
    "country": "KR",
    "anonymity": "transparent",
-   "latency_ms": 1639,
+   "latency_ms": 1618,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1797463862
-  },
-  {
-   "ip": "118.33.124.132",
-   "port": 53036,
-   "protocol": "https",
-   "country": "KR",
-   "anonymity": "elite",
-   "latency_ms": 1751,
-   "uptime": 100,
-   "checks": 2,
-   "checked_at": 1797463862
+   "checked_at": 1797464165
   },
   {
    "ip": "183.106.215.208",
@@ -48,10 +37,10 @@
    "protocol": "socks4",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 2344,
+   "latency_ms": 1911,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1797463862
+   "checked_at": 1797464165
   },
   {
    "ip": "183.106.215.208",
@@ -59,10 +48,32 @@
    "protocol": "socks5",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 2516,
+   "latency_ms": 2195,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1797463862
+   "checked_at": 1797464165
+  },
+  {
+   "ip": "118.33.124.132",
+   "port": 53036,
+   "protocol": "https",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 2316,
+   "uptime": 100,
+   "checks": 3,
+   "checked_at": 1797464165
+  },
+  {
+   "ip": "132.145.89.15",
+   "port": 6688,
+   "protocol": "http",
+   "country": "KR",
+   "anonymity": "anonymous",
+   "latency_ms": 6312,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797464165
   }
  ]
 }
