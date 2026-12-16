@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797417666,
+ "updated_at": 1797417966,
  "mode": "checked",
  "filter": {
   "country": "SY"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
+  {
+   "ip": "205.209.66.105",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "SY",
+   "anonymity": "elite",
+   "latency_ms": 432,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797417966
+  },
   {
    "ip": "82.137.245.41",
    "port": 1080,
    "protocol": "socks4",
    "country": "SY",
    "anonymity": "elite",
-   "latency_ms": 793,
-   "uptime": 54,
+   "latency_ms": 706,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1797417666
+   "checked_at": 1797417966
   },
   {
-   "ip": "178.253.103.168",
+   "ip": "193.43.140.222",
+   "port": 7890,
+   "protocol": "https",
+   "country": "SY",
+   "anonymity": null,
+   "latency_ms": 3280,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797417966
+  },
+  {
+   "ip": "178.253.103.92",
    "port": 1080,
    "protocol": "socks5",
    "country": "SY",
    "anonymity": "elite",
-   "latency_ms": 1054,
+   "latency_ms": 4627,
    "uptime": 25,
    "checks": 24,
-   "checked_at": 1797417666
+   "checked_at": 1797417966
   },
   {
-   "ip": "191.44.71.208",
+   "ip": "194.124.36.132",
    "port": 8080,
    "protocol": "https",
    "country": "SY",
-   "anonymity": null,
-   "latency_ms": 3761,
-   "uptime": 42,
+   "anonymity": "transparent",
+   "latency_ms": 7084,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1797417666
-  },
-  {
-   "ip": "191.44.71.200",
-   "port": 8080,
-   "protocol": "https",
-   "country": "SY",
-   "anonymity": null,
-   "latency_ms": 3767,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797417666
+   "checked_at": 1797417966
   }
  ]
 }
