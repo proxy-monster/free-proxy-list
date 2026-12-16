@@ -2,34 +2,78 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797387364,
+ "updated_at": 1797387663,
  "mode": "checked",
  "filter": {
   "country": "PY"
  },
- "count": 2,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "179.189.219.98",
+   "port": 4145,
+   "protocol": "socks4",
+   "country": "PY",
+   "anonymity": "elite",
+   "latency_ms": 1126,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797387663
+  },
+  {
+   "ip": "181.78.216.93",
+   "port": 999,
+   "protocol": "https",
+   "country": "PY",
+   "anonymity": null,
+   "latency_ms": 1728,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797387663
+  },
+  {
+   "ip": "37.230.57.129",
+   "port": 999,
+   "protocol": "https",
+   "country": "PY",
+   "anonymity": null,
+   "latency_ms": 3729,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797387663
+  },
+  {
+   "ip": "45.184.111.68",
+   "port": 999,
+   "protocol": "http",
+   "country": "PY",
+   "anonymity": "transparent",
+   "latency_ms": 5420,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797387663
+  },
+  {
+   "ip": "45.184.111.71",
+   "port": 999,
+   "protocol": "https",
+   "country": "PY",
+   "anonymity": null,
+   "latency_ms": 6110,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797387663
+  },
   {
    "ip": "181.119.238.58",
    "port": 999,
    "protocol": "https",
    "country": "PY",
    "anonymity": null,
-   "latency_ms": 5329,
-   "uptime": 42,
+   "latency_ms": 7734,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797387364
-  },
-  {
-   "ip": "170.245.132.82",
-   "port": 9000,
-   "protocol": "https",
-   "country": "PY",
-   "anonymity": null,
-   "latency_ms": 8352,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1797387364
+   "checked_at": 1797387663
   }
  ]
 }
