@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797399964,
+ "updated_at": 1797400264,
  "mode": "checked",
  "filter": {
   "country": "BG"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
   {
    "ip": "212.50.19.150",
@@ -15,10 +15,32 @@
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 204,
-   "uptime": 71,
+   "latency_ms": 198,
+   "uptime": 75,
    "checks": 24,
-   "checked_at": 1797399964
+   "checked_at": 1797400264
+  },
+  {
+   "ip": "77.238.79.111",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 421,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797400264
+  },
+  {
+   "ip": "151.237.84.9",
+   "port": 8080,
+   "protocol": "https",
+   "country": "BG",
+   "anonymity": null,
+   "latency_ms": 427,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797400264
   },
   {
    "ip": "213.149.156.87",
@@ -26,21 +48,10 @@
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 348,
+   "latency_ms": 450,
    "uptime": 46,
    "checks": 24,
-   "checked_at": 1797399964
-  },
-  {
-   "ip": "77.238.79.111",
-   "port": 5678,
-   "protocol": "socks4",
-   "country": "BG",
-   "anonymity": "elite",
-   "latency_ms": 473,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797399964
+   "checked_at": 1797400264
   },
   {
    "ip": "217.217.234.192",
@@ -48,21 +59,21 @@
    "protocol": "socks5",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 561,
-   "uptime": 75,
+   "latency_ms": 3384,
+   "uptime": 79,
    "checks": 24,
-   "checked_at": 1797399964
+   "checked_at": 1797400264
   },
   {
-   "ip": "77.238.79.111",
-   "port": 8080,
-   "protocol": "https",
+   "ip": "85.187.5.96",
+   "port": 1080,
+   "protocol": "socks5",
    "country": "BG",
-   "anonymity": null,
-   "latency_ms": 3503,
-   "uptime": 42,
+   "anonymity": "elite",
+   "latency_ms": 3615,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1797399964
+   "checked_at": 1797400264
   }
  ]
 }
