@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797425467,
+ "updated_at": 1797425765,
  "mode": "checked",
  "filter": {
   "country": "IR"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
   {
    "ip": "151.232.18.66",
@@ -15,21 +15,43 @@
    "protocol": "socks4",
    "country": "IR",
    "anonymity": "elite",
-   "latency_ms": 767,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797425467
-  },
-  {
-   "ip": "5.160.103.246",
-   "port": 8080,
-   "protocol": "socks4",
-   "country": "IR",
-   "anonymity": "elite",
-   "latency_ms": 1059,
+   "latency_ms": 813,
    "uptime": 21,
    "checks": 24,
-   "checked_at": 1797425467
+   "checked_at": 1797425765
+  },
+  {
+   "ip": "85.133.169.45",
+   "port": 8118,
+   "protocol": "http",
+   "country": "IR",
+   "anonymity": "elite",
+   "latency_ms": 1794,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797425765
+  },
+  {
+   "ip": "80.75.10.26",
+   "port": 8080,
+   "protocol": "https",
+   "country": "IR",
+   "anonymity": "transparent",
+   "latency_ms": 1918,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797425765
+  },
+  {
+   "ip": "188.136.154.199",
+   "port": 7060,
+   "protocol": "https",
+   "country": "IR",
+   "anonymity": null,
+   "latency_ms": 2001,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797425765
   },
   {
    "ip": "80.210.34.184",
@@ -37,21 +59,21 @@
    "protocol": "socks5",
    "country": "IR",
    "anonymity": "elite",
-   "latency_ms": 3032,
+   "latency_ms": 3190,
    "uptime": 33,
    "checks": 24,
-   "checked_at": 1797425467
+   "checked_at": 1797425765
   },
   {
-   "ip": "31.47.38.2",
-   "port": 80,
-   "protocol": "http",
+   "ip": "78.39.253.49",
+   "port": 8080,
+   "protocol": "https",
    "country": "IR",
-   "anonymity": "transparent",
-   "latency_ms": 3719,
+   "anonymity": null,
+   "latency_ms": 7937,
    "uptime": 13,
    "checks": 24,
-   "checked_at": 1797425467
+   "checked_at": 1797425765
   }
  ]
 }
