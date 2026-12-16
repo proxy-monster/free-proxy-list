@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797383764,
+ "updated_at": 1797384062,
  "mode": "checked",
  "filter": {
   "country": "KH"
  },
- "count": 7,
+ "count": 4,
  "proxies": [
   {
    "ip": "49.156.44.116",
@@ -15,10 +15,21 @@
    "protocol": "https",
    "country": "KH",
    "anonymity": "transparent",
-   "latency_ms": 902,
+   "latency_ms": 1586,
    "uptime": 100,
-   "checks": 2,
-   "checked_at": 1797383764
+   "checks": 3,
+   "checked_at": 1797384062
+  },
+  {
+   "ip": "175.100.97.196",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KH",
+   "anonymity": "elite",
+   "latency_ms": 1694,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797384062
   },
   {
    "ip": "103.216.50.210",
@@ -26,65 +37,21 @@
    "protocol": "socks4",
    "country": "KH",
    "anonymity": "elite",
-   "latency_ms": 1005,
-   "uptime": 63,
+   "latency_ms": 1979,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1797383764
+   "checked_at": 1797384062
   },
   {
-   "ip": "124.248.164.36",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "KH",
-   "anonymity": "elite",
-   "latency_ms": 1065,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797383764
-  },
-  {
-   "ip": "175.100.37.92",
-   "port": 8080,
-   "protocol": "https",
-   "country": "KH",
-   "anonymity": null,
-   "latency_ms": 1280,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797383764
-  },
-  {
-   "ip": "175.100.85.74",
-   "port": 8080,
-   "protocol": "https",
-   "country": "KH",
-   "anonymity": null,
-   "latency_ms": 2418,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797383764
-  },
-  {
-   "ip": "116.212.149.218",
+   "ip": "102.165.58.199",
    "port": 8080,
    "protocol": "http",
    "country": "KH",
    "anonymity": "transparent",
-   "latency_ms": 3861,
-   "uptime": 42,
+   "latency_ms": 2240,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797383764
-  },
-  {
-   "ip": "111.90.188.156",
-   "port": 8080,
-   "protocol": "http",
-   "country": "KH",
-   "anonymity": "transparent",
-   "latency_ms": 6311,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797383764
+   "checked_at": 1797384062
   }
  ]
 }
