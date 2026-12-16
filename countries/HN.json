@@ -2,23 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797394858,
+ "updated_at": 1797395163,
  "mode": "checked",
  "filter": {
   "country": "HN"
  },
- "count": 6,
+ "count": 4,
  "proxies": [
   {
-   "ip": "45.190.13.12",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "168.228.44.66",
+   "port": 999,
+   "protocol": "https",
    "country": "HN",
-   "anonymity": "elite",
-   "latency_ms": 1609,
-   "uptime": 25,
+   "anonymity": null,
+   "latency_ms": 629,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1797394858
+   "checked_at": 1797395163
   },
   {
    "ip": "45.170.34.154",
@@ -26,43 +26,10 @@
    "protocol": "https",
    "country": "HN",
    "anonymity": null,
-   "latency_ms": 2400,
-   "uptime": 17,
+   "latency_ms": 1753,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797394858
-  },
-  {
-   "ip": "190.61.37.139",
-   "port": 999,
-   "protocol": "http",
-   "country": "HN",
-   "anonymity": "transparent",
-   "latency_ms": 3276,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797394858
-  },
-  {
-   "ip": "179.49.113.230",
-   "port": 999,
-   "protocol": "http",
-   "country": "HN",
-   "anonymity": "transparent",
-   "latency_ms": 4381,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797394858
-  },
-  {
-   "ip": "190.61.37.142",
-   "port": 999,
-   "protocol": "http",
-   "country": "HN",
-   "anonymity": "transparent",
-   "latency_ms": 5478,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797394858
+   "checked_at": 1797395163
   },
   {
    "ip": "179.49.115.201",
@@ -70,10 +37,21 @@
    "protocol": "https",
    "country": "HN",
    "anonymity": null,
-   "latency_ms": 6393,
-   "uptime": 33,
+   "latency_ms": 4360,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797394858
+   "checked_at": 1797395163
+  },
+  {
+   "ip": "190.61.37.139",
+   "port": 999,
+   "protocol": "https",
+   "country": "HN",
+   "anonymity": "transparent",
+   "latency_ms": 6362,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797395163
   }
  ]
 }
