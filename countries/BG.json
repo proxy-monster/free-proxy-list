@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797458462,
+ "updated_at": 1797458767,
  "mode": "checked",
  "filter": {
   "country": "BG"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
    "ip": "212.50.19.150",
@@ -15,32 +15,21 @@
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 200,
-   "uptime": 54,
+   "latency_ms": 196,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1797458462
+   "checked_at": 1797458767
   },
   {
-   "ip": "79.110.118.15",
+   "ip": "31.13.239.6",
    "port": 1080,
-   "protocol": "socks4",
+   "protocol": "socks5",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 1545,
-   "uptime": 17,
+   "latency_ms": 3478,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797458462
-  },
-  {
-   "ip": "213.169.33.7",
-   "port": 8001,
-   "protocol": "http",
-   "country": "BG",
-   "anonymity": "transparent",
-   "latency_ms": 3927,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797458462
+   "checked_at": 1797458767
   },
   {
    "ip": "213.169.33.12",
@@ -48,10 +37,32 @@
    "protocol": "http",
    "country": "BG",
    "anonymity": "transparent",
-   "latency_ms": 4581,
-   "uptime": 21,
+   "latency_ms": 4126,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797458462
+   "checked_at": 1797458767
+  },
+  {
+   "ip": "77.238.79.111",
+   "port": 8080,
+   "protocol": "https",
+   "country": "BG",
+   "anonymity": null,
+   "latency_ms": 4347,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797458767
+  },
+  {
+   "ip": "213.169.33.8",
+   "port": 8001,
+   "protocol": "http",
+   "country": "BG",
+   "anonymity": "transparent",
+   "latency_ms": 9093,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797458767
   }
  ]
 }
