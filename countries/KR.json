@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797444966,
+ "updated_at": 1797445268,
  "mode": "checked",
  "filter": {
   "country": "KR"
@@ -12,13 +12,24 @@
   {
    "ip": "106.249.44.10",
    "port": 3128,
-   "protocol": "http",
+   "protocol": "https",
    "country": "KR",
    "anonymity": "transparent",
-   "latency_ms": 889,
+   "latency_ms": 1163,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797444966
+   "checked_at": 1797445268
+  },
+  {
+   "ip": "152.70.237.238",
+   "port": 3128,
+   "protocol": "socks4",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 1179,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797445268
   },
   {
    "ip": "8.213.151.128",
@@ -26,21 +37,21 @@
    "protocol": "http",
    "country": "KR",
    "anonymity": "transparent",
-   "latency_ms": 1684,
+   "latency_ms": 1586,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797444966
+   "checked_at": 1797445268
   },
   {
-   "ip": "183.106.215.208",
-   "port": 1080,
+   "ip": "111.119.162.248",
+   "port": 10915,
    "protocol": "socks4",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 2905,
-   "uptime": 63,
+   "latency_ms": 3432,
+   "uptime": 4,
    "checks": 24,
-   "checked_at": 1797444966
+   "checked_at": 1797445268
   },
   {
    "ip": "183.106.215.208",
@@ -48,32 +59,21 @@
    "protocol": "socks5",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 3930,
-   "uptime": 75,
+   "latency_ms": 4162,
+   "uptime": 79,
    "checks": 24,
-   "checked_at": 1797444966
+   "checked_at": 1797445268
   },
   {
-   "ip": "112.186.12.95",
-   "port": 3128,
-   "protocol": "https",
+   "ip": "183.106.215.208",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "KR",
-   "anonymity": null,
-   "latency_ms": 7135,
-   "uptime": 8,
+   "anonymity": "elite",
+   "latency_ms": 6799,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1797444966
-  },
-  {
-   "ip": "112.186.12.207",
-   "port": 3128,
-   "protocol": "https",
-   "country": "KR",
-   "anonymity": null,
-   "latency_ms": 8985,
-   "uptime": 4,
-   "checks": 24,
-   "checked_at": 1797444966
+   "checked_at": 1797445268
   }
  ]
 }
