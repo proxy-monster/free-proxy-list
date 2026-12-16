@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797384359,
+ "updated_at": 1797384657,
  "mode": "checked",
  "filter": {
   "country": "PL"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
    "ip": "185.32.4.110",
@@ -15,32 +15,21 @@
    "protocol": "socks4",
    "country": "PL",
    "anonymity": "elite",
-   "latency_ms": 232,
-   "uptime": 21,
+   "latency_ms": 236,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797384359
+   "checked_at": 1797384657
   },
   {
-   "ip": "185.238.238.137",
+   "ip": "185.238.238.169",
    "port": 58080,
    "protocol": "https",
    "country": "PL",
-   "anonymity": "transparent",
-   "latency_ms": 588,
-   "uptime": 71,
+   "anonymity": null,
+   "latency_ms": 400,
+   "uptime": 83,
    "checks": 24,
-   "checked_at": 1797384359
-  },
-  {
-   "ip": "185.238.238.21",
-   "port": 58080,
-   "protocol": "http",
-   "country": "PL",
-   "anonymity": "transparent",
-   "latency_ms": 1217,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797384359
+   "checked_at": 1797384657
   },
   {
    "ip": "185.238.238.165",
@@ -48,10 +37,32 @@
    "protocol": "http",
    "country": "PL",
    "anonymity": "transparent",
-   "latency_ms": 1441,
+   "latency_ms": 1298,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1797384359
+   "checked_at": 1797384657
+  },
+  {
+   "ip": "185.238.236.226",
+   "port": 58080,
+   "protocol": "http",
+   "country": "PL",
+   "anonymity": "transparent",
+   "latency_ms": 3218,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797384657
+  },
+  {
+   "ip": "185.238.238.49",
+   "port": 58080,
+   "protocol": "https",
+   "country": "PL",
+   "anonymity": "transparent",
+   "latency_ms": 3463,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1797384657
   }
  ]
 }
