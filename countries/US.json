@@ -2,23 +2,45 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797441067,
+ "updated_at": 1797441365,
  "mode": "checked",
  "filter": {
   "country": "US"
  },
- "count": 61,
+ "count": 46,
  "proxies": [
+  {
+   "ip": "31.59.40.236",
+   "port": 8080,
+   "protocol": "http",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 498,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1797441365
+  },
   {
    "ip": "184.174.96.202",
    "port": 40000,
    "protocol": "https",
    "country": "US",
    "anonymity": null,
-   "latency_ms": 508,
-   "uptime": 80,
-   "checks": 5,
-   "checked_at": 1797441067
+   "latency_ms": 500,
+   "uptime": 83,
+   "checks": 6,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "47.252.47.39",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 559,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1797441365
   },
   {
    "ip": "45.61.188.134",
@@ -26,32 +48,10 @@
    "protocol": "socks4",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 607,
+   "latency_ms": 612,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "184.174.96.202",
-   "port": 40000,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 615,
-   "uptime": 80,
-   "checks": 5,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "31.59.40.236",
-   "port": 8080,
-   "protocol": "http",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 622,
-   "uptime": 92,
-   "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
    "ip": "64.188.29.191",
@@ -59,32 +59,10 @@
    "protocol": "http",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 633,
+   "latency_ms": 616,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "47.89.184.18",
-   "port": 3128,
-   "protocol": "http",
-   "country": "US",
-   "anonymity": "transparent",
-   "latency_ms": 684,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "64.64.152.248",
-   "port": 39593,
-   "protocol": "socks4",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 686,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
    "ip": "13.59.172.95",
@@ -92,10 +70,21 @@
    "protocol": "https",
    "country": "US",
    "anonymity": null,
-   "latency_ms": 690,
+   "latency_ms": 663,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "47.89.184.18",
+   "port": 3128,
+   "protocol": "http",
+   "country": "US",
+   "anonymity": "transparent",
+   "latency_ms": 693,
+   "uptime": 100,
+   "checks": 24,
+   "checked_at": 1797441365
   },
   {
    "ip": "45.61.188.134",
@@ -103,32 +92,10 @@
    "protocol": "socks5",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 745,
-   "uptime": 50,
+   "latency_ms": 729,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "20.25.108.195",
-   "port": 3128,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": null,
-   "latency_ms": 746,
-   "uptime": 100,
-   "checks": 10,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "50.222.120.243",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 774,
-   "uptime": 63,
-   "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
    "ip": "3.23.105.162",
@@ -136,43 +103,21 @@
    "protocol": "https",
    "country": "US",
    "anonymity": "transparent",
-   "latency_ms": 785,
+   "latency_ms": 752,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
-   "ip": "47.252.47.39",
-   "port": 1080,
-   "protocol": "socks5",
+   "ip": "20.25.108.195",
+   "port": 3128,
+   "protocol": "https",
    "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 787,
-   "uptime": 58,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "144.168.115.219",
-   "port": 20024,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 853,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "72.222.226.217",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 867,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797441067
+   "anonymity": null,
+   "latency_ms": 783,
+   "uptime": 100,
+   "checks": 11,
+   "checked_at": 1797441365
   },
   {
    "ip": "47.252.47.39",
@@ -180,76 +125,10 @@
    "protocol": "socks4",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 873,
+   "latency_ms": 784,
    "uptime": 58,
    "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "65.21.252.66",
-   "port": 10806,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 879,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "167.99.3.26",
-   "port": 5040,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": null,
-   "latency_ms": 879,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "77.42.95.221",
-   "port": 8888,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": "transparent",
-   "latency_ms": 896,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "20.98.234.24",
-   "port": 8080,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": null,
-   "latency_ms": 957,
-   "uptime": 96,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "172.80.117.43",
-   "port": 20098,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 991,
-   "uptime": 27,
-   "checks": 11,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "192.154.208.112",
-   "port": 8000,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 1028,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
    "ip": "69.87.216.54",
@@ -257,10 +136,21 @@
    "protocol": "https",
    "country": "US",
    "anonymity": "transparent",
-   "latency_ms": 1115,
+   "latency_ms": 807,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "77.42.95.221",
+   "port": 8889,
+   "protocol": "https",
+   "country": "US",
+   "anonymity": "transparent",
+   "latency_ms": 845,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1797441365
   },
   {
    "ip": "167.99.3.26",
@@ -268,120 +158,76 @@
    "protocol": "https",
    "country": "US",
    "anonymity": null,
-   "latency_ms": 1153,
-   "uptime": 4,
+   "latency_ms": 891,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
-   "ip": "50.114.206.63",
-   "port": 20023,
+   "ip": "20.98.234.24",
+   "port": 8080,
    "protocol": "https",
    "country": "US",
-   "anonymity": "transparent",
-   "latency_ms": 1499,
-   "uptime": 50,
-   "checks": 4,
-   "checked_at": 1797441067
+   "anonymity": null,
+   "latency_ms": 895,
+   "uptime": 96,
+   "checks": 24,
+   "checked_at": 1797441365
   },
   {
-   "ip": "74.205.206.13",
-   "port": 1080,
+   "ip": "184.174.96.202",
+   "port": 40000,
    "protocol": "socks5",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 1655,
-   "uptime": 13,
+   "latency_ms": 896,
+   "uptime": 83,
+   "checks": 6,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "44.201.51.43",
+   "port": 8080,
+   "protocol": "https",
+   "country": "US",
+   "anonymity": null,
+   "latency_ms": 1068,
+   "uptime": 88,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "192.154.208.112",
+   "port": 8000,
+   "protocol": "https",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 1137,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "97.76.251.138",
+   "port": 8080,
+   "protocol": "http",
+   "country": "US",
+   "anonymity": "transparent",
+   "latency_ms": 1654,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797441365
   },
   {
    "ip": "43.153.123.79",
    "port": 80,
-   "protocol": "http",
+   "protocol": "https",
    "country": "US",
    "anonymity": "transparent",
-   "latency_ms": 1725,
-   "uptime": 71,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "162.255.108.254",
-   "port": 5678,
-   "protocol": "socks4",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 1744,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "3.231.160.150",
-   "port": 15055,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": null,
-   "latency_ms": 1791,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "172.80.117.44",
-   "port": 20021,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 1830,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "172.80.122.50",
-   "port": 20063,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 1833,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "34.43.46.91",
-   "port": 443,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 1845,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "144.168.125.135",
-   "port": 20095,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 1864,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "165.154.162.73",
-   "port": 8888,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": null,
-   "latency_ms": 1880,
+   "latency_ms": 1759,
    "uptime": 75,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
    "ip": "34.122.187.196",
@@ -389,142 +235,43 @@
    "protocol": "http",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 2167,
+   "latency_ms": 1805,
    "uptime": 71,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "104.222.242.132",
+   "port": 20201,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 1863,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797441365
   },
   {
    "ip": "111.119.162.248",
    "port": 10924,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 2304,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "144.168.115.219",
-   "port": 20202,
    "protocol": "socks5",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 2840,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "144.168.125.135",
-   "port": 20080,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 2854,
-   "uptime": 9,
-   "checks": 11,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "104.222.242.132",
-   "port": 20189,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 2855,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "69.87.202.5",
-   "port": 20014,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 2861,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "104.221.130.90",
-   "port": 20081,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 2891,
-   "uptime": 10,
-   "checks": 10,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10989,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 3180,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10920,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 3324,
+   "latency_ms": 1914,
    "uptime": 29,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
-   "ip": "144.168.118.8",
-   "port": 20204,
+   "ip": "159.89.177.19",
+   "port": 1080,
    "protocol": "socks5",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 3984,
-   "uptime": 4,
+   "latency_ms": 2286,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "104.222.245.104",
-   "port": 20043,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 4004,
-   "uptime": 4,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "172.86.84.97",
-   "port": 1092,
-   "protocol": "socks4",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 4173,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "158.101.1.100",
-   "port": 42171,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 4692,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
    "ip": "111.119.162.248",
@@ -532,153 +279,241 @@
    "protocol": "socks4",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 4773,
-   "uptime": 17,
+   "latency_ms": 2410,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
-   "ip": "75.109.189.86",
-   "port": 8080,
+   "ip": "111.119.162.248",
+   "port": 10907,
    "protocol": "https",
    "country": "US",
-   "anonymity": null,
-   "latency_ms": 5409,
-   "uptime": 4,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "18.217.207.216",
-   "port": 3128,
-   "protocol": "https",
-   "country": "US",
-   "anonymity": "transparent",
-   "latency_ms": 5434,
-   "uptime": 58,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "148.72.173.18",
-   "port": 10641,
-   "protocol": "http",
-   "country": "US",
-   "anonymity": "anonymous",
-   "latency_ms": 6139,
+   "anonymity": "elite",
+   "latency_ms": 2559,
    "uptime": 8,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "34.43.46.91",
+   "port": 443,
+   "protocol": "http",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 2647,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "104.222.242.132",
+   "port": 20123,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 2871,
+   "uptime": 4,
+   "checks": 24,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "144.168.115.219",
+   "port": 20204,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 2970,
+   "uptime": 4,
+   "checks": 24,
+   "checked_at": 1797441365
   },
   {
    "ip": "111.119.162.248",
    "port": 10924,
+   "protocol": "https",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 3167,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "144.168.118.5",
+   "port": 20201,
    "protocol": "socks5",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 6348,
-   "uptime": 25,
+   "latency_ms": 3862,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "104.222.245.109",
+   "port": 20047,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 4107,
+   "uptime": 25,
+   "checks": 12,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "104.221.130.94",
+   "port": 20049,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 4173,
+   "uptime": 18,
+   "checks": 11,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "144.168.118.5",
+   "port": 20022,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 4379,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797441365
   },
   {
    "ip": "111.119.162.248",
-   "port": 10989,
-   "protocol": "socks5",
+   "port": 10920,
+   "protocol": "socks4",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 6594,
-   "uptime": 25,
+   "latency_ms": 4538,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
-   "ip": "69.87.202.3",
-   "port": 20138,
+   "ip": "65.21.252.66",
+   "port": 10806,
    "protocol": "socks5",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 7396,
-   "uptime": 5,
-   "checks": 22,
-   "checked_at": 1797441067
+   "latency_ms": 4671,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797441365
   },
   {
-   "ip": "69.87.202.5",
-   "port": 20058,
-   "protocol": "socks5",
+   "ip": "138.68.235.51",
+   "port": 80,
+   "protocol": "http",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 7828,
-   "uptime": 4,
+   "latency_ms": 4786,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
-   "ip": "172.80.117.44",
-   "port": 20000,
+   "ip": "104.221.130.94",
+   "port": 20063,
    "protocol": "socks5",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 7844,
-   "uptime": 4,
+   "latency_ms": 4879,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "69.87.200.101",
-   "port": 20211,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 7847,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797441067
-  },
-  {
-   "ip": "104.222.242.137",
-   "port": 20000,
-   "protocol": "socks5",
-   "country": "US",
-   "anonymity": "elite",
-   "latency_ms": 7867,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
   },
   {
    "ip": "111.119.162.248",
    "port": 10908,
    "protocol": "https",
    "country": "US",
-   "anonymity": null,
-   "latency_ms": 8361,
-   "uptime": 13,
+   "anonymity": "elite",
+   "latency_ms": 5185,
+   "uptime": 17,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "91.107.186.23",
+   "port": 8081,
+   "protocol": "https",
+   "country": "US",
+   "anonymity": null,
+   "latency_ms": 7742,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "104.222.239.121",
+   "port": 20014,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 7866,
+   "uptime": 9,
+   "checks": 11,
+   "checked_at": 1797441365
   },
   {
    "ip": "69.87.202.9",
-   "port": 20048,
+   "port": 20020,
    "protocol": "socks5",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 9354,
-   "uptime": 5,
-   "checks": 21,
-   "checked_at": 1797441067
+   "latency_ms": 7869,
+   "uptime": 7,
+   "checks": 14,
+   "checked_at": 1797441365
   },
   {
-   "ip": "172.80.122.50",
-   "port": 20155,
+   "ip": "144.168.125.135",
+   "port": 20021,
    "protocol": "socks5",
    "country": "US",
    "anonymity": "elite",
-   "latency_ms": 9911,
+   "latency_ms": 8340,
    "uptime": 4,
    "checks": 24,
-   "checked_at": 1797441067
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "144.168.118.5",
+   "port": 20147,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 8869,
+   "uptime": 4,
+   "checks": 24,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "104.222.242.132",
+   "port": 20089,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 8934,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797441365
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10920,
+   "protocol": "socks5",
+   "country": "US",
+   "anonymity": "elite",
+   "latency_ms": 9213,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797441365
   }
  ]
 }
