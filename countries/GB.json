@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797390964,
+ "updated_at": 1797391264,
  "mode": "checked",
  "filter": {
   "country": "GB"
  },
- "count": 3,
+ "count": 7,
  "proxies": [
   {
-   "ip": "111.119.162.248",
-   "port": 10900,
+   "ip": "34.105.252.3",
+   "port": 3128,
    "protocol": "https",
    "country": "GB",
-   "anonymity": "elite",
-   "latency_ms": 1947,
-   "uptime": 13,
+   "anonymity": null,
+   "latency_ms": 168,
+   "uptime": 75,
    "checks": 24,
-   "checked_at": 1797390964
+   "checked_at": 1797391264
+  },
+  {
+   "ip": "157.90.113.23",
+   "port": 9052,
+   "protocol": "socks5",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 651,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1797391264
   },
   {
    "ip": "111.119.162.248",
@@ -26,10 +37,21 @@
    "protocol": "socks4",
    "country": "GB",
    "anonymity": "elite",
-   "latency_ms": 6268,
-   "uptime": 33,
+   "latency_ms": 1176,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797390964
+   "checked_at": 1797391264
+  },
+  {
+   "ip": "167.99.3.26",
+   "port": 6346,
+   "protocol": "https",
+   "country": "GB",
+   "anonymity": null,
+   "latency_ms": 1228,
+   "uptime": 11,
+   "checks": 9,
+   "checked_at": 1797391264
   },
   {
    "ip": "111.119.162.248",
@@ -37,10 +59,32 @@
    "protocol": "socks5",
    "country": "GB",
    "anonymity": "elite",
-   "latency_ms": 8655,
-   "uptime": 8,
+   "latency_ms": 1310,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1797390964
+   "checked_at": 1797391264
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10900,
+   "protocol": "https",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 2479,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797391264
+  },
+  {
+   "ip": "134.122.111.42",
+   "port": 3280,
+   "protocol": "https",
+   "country": "GB",
+   "anonymity": null,
+   "latency_ms": 9195,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797391264
   }
  ]
 }
