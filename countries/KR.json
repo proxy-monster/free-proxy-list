@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797420367,
+ "updated_at": 1797420661,
  "mode": "checked",
  "filter": {
   "country": "KR"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
   {
    "ip": "106.249.44.10",
@@ -15,21 +15,21 @@
    "protocol": "http",
    "country": "KR",
    "anonymity": "transparent",
-   "latency_ms": 901,
+   "latency_ms": 876,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797420367
+   "checked_at": 1797420661
   },
   {
-   "ip": "183.106.215.208",
+   "ip": "115.139.106.254",
    "port": 1080,
-   "protocol": "socks5",
+   "protocol": "socks4",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 1869,
-   "uptime": 83,
-   "checks": 24,
-   "checked_at": 1797420367
+   "latency_ms": 1528,
+   "uptime": 9,
+   "checks": 23,
+   "checked_at": 1797420661
   },
   {
    "ip": "183.106.215.208",
@@ -37,10 +37,10 @@
    "protocol": "socks4",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 1896,
-   "uptime": 88,
+   "latency_ms": 1602,
+   "uptime": 92,
    "checks": 24,
-   "checked_at": 1797420367
+   "checked_at": 1797420661
   },
   {
    "ip": "8.213.151.128",
@@ -48,10 +48,32 @@
    "protocol": "http",
    "country": "KR",
    "anonymity": "transparent",
-   "latency_ms": 2363,
+   "latency_ms": 2417,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797420367
+   "checked_at": 1797420661
+  },
+  {
+   "ip": "195.201.246.53",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 3256,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797420661
+  },
+  {
+   "ip": "183.106.215.208",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 3831,
+   "uptime": 83,
+   "checks": 24,
+   "checked_at": 1797420661
   }
  ]
 }
