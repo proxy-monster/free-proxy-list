@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797381963,
+ "updated_at": 1797382261,
  "mode": "checked",
  "filter": {
   "country": "SG"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "165.22.99.36",
-   "port": 8002,
-   "protocol": "http",
+   "ip": "65.21.252.66",
+   "port": 10809,
+   "protocol": "socks5",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 672,
-   "uptime": 33,
+   "latency_ms": 4262,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797381963
+   "checked_at": 1797382261
   },
   {
-   "ip": "165.22.99.36",
-   "port": 8015,
-   "protocol": "http",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 701,
-   "uptime": 50,
-   "checks": 4,
-   "checked_at": 1797381963
-  },
-  {
-   "ip": "82.41.42.113",
-   "port": 8080,
+   "ip": "8.219.97.248",
+   "port": 80,
    "protocol": "https",
    "country": "SG",
-   "anonymity": "anonymous",
-   "latency_ms": 7399,
+   "anonymity": null,
+   "latency_ms": 4667,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1797382261
+  },
+  {
+   "ip": "68.183.225.9",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 4954,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797382261
+  },
+  {
+   "ip": "104.248.151.220",
+   "port": 57554,
+   "protocol": "socks5",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 6879,
    "uptime": 17,
    "checks": 24,
-   "checked_at": 1797381963
+   "checked_at": 1797382261
   },
   {
    "ip": "144.24.72.155",
    "port": 20231,
-   "protocol": "socks5",
+   "protocol": "http",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 8798,
+   "latency_ms": 7156,
    "uptime": 38,
    "checks": 24,
-   "checked_at": 1797381963
+   "checked_at": 1797382261
   }
  ]
 }
