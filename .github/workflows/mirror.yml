@@ -55,7 +55,7 @@ jobs:
           kaggle datasets version -p kg -m "Daily snapshot ${GITHUB_SHA::7}" \
             || kaggle datasets create -p kg --public
           ID="$(python -c 'import json;print(json.load(open("kg/dataset-metadata.json"))["id"])')"
-          for i in $(seq 1 30); do st="$(kaggle datasets status "$ID" 2>/dev/null || true)"; echo "status: $st"; [ "$st" = "ready" ] && break; sleep 10; done
+          sleep 60; for i in $(seq 1 30); do st="$(kaggle datasets status "$ID" 2>/dev/null || true)"; echo "status: $st"; [ "$st" = "ready" ] && break; sleep 10; done
           mkdir -p kgmeta && cp .kaggle/cover.png kgmeta/
           python - <<'PY2'
           import json, os
