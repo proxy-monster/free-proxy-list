@@ -2,23 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797479169,
+ "updated_at": 1797479469,
  "mode": "checked",
  "filter": {
   "country": "TZ"
  },
- "count": 4,
+ "count": 7,
  "proxies": [
   {
-   "ip": "165.16.192.45",
+   "ip": "165.16.192.65",
    "port": 1080,
    "protocol": "socks4",
    "country": "TZ",
    "anonymity": "elite",
-   "latency_ms": 851,
+   "latency_ms": 849,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797479469
+  },
+  {
+   "ip": "165.16.192.86",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "TZ",
+   "anonymity": "elite",
+   "latency_ms": 958,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1797479169
+   "checked_at": 1797479469
+  },
+  {
+   "ip": "165.16.192.85",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "TZ",
+   "anonymity": "elite",
+   "latency_ms": 1893,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797479469
+  },
+  {
+   "ip": "41.220.138.55",
+   "port": 8080,
+   "protocol": "https",
+   "country": "TZ",
+   "anonymity": null,
+   "latency_ms": 3607,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1797479469
   },
   {
    "ip": "41.78.170.115",
@@ -26,32 +59,32 @@
    "protocol": "https",
    "country": "TZ",
    "anonymity": "transparent",
-   "latency_ms": 1540,
-   "uptime": 4,
+   "latency_ms": 3679,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797479169
+   "checked_at": 1797479469
   },
   {
-   "ip": "165.16.192.202",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "41.220.131.48",
+   "port": 8040,
+   "protocol": "https",
    "country": "TZ",
-   "anonymity": "elite",
-   "latency_ms": 1673,
-   "uptime": 46,
+   "anonymity": null,
+   "latency_ms": 7275,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797479169
+   "checked_at": 1797479469
   },
   {
    "ip": "41.93.63.66",
    "port": 8080,
-   "protocol": "https",
+   "protocol": "http",
    "country": "TZ",
-   "anonymity": null,
-   "latency_ms": 8773,
-   "uptime": 13,
+   "anonymity": "transparent",
+   "latency_ms": 7646,
+   "uptime": 17,
    "checks": 24,
-   "checked_at": 1797479169
+   "checked_at": 1797479469
   }
  ]
 }
