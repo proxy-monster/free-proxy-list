@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797545473,
+ "updated_at": 1797545774,
  "mode": "checked",
  "filter": {
   "country": "HN"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
+  {
+   "ip": "45.170.34.154",
+   "port": 999,
+   "protocol": "https",
+   "country": "HN",
+   "anonymity": null,
+   "latency_ms": 596,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797545774
+  },
   {
    "ip": "190.61.37.142",
    "port": 999,
    "protocol": "https",
    "country": "HN",
    "anonymity": null,
-   "latency_ms": 1440,
-   "uptime": 54,
+   "latency_ms": 1814,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1797545473
-  },
-  {
-   "ip": "190.61.80.68",
-   "port": 999,
-   "protocol": "http",
-   "country": "HN",
-   "anonymity": "transparent",
-   "latency_ms": 1633,
-   "uptime": 54,
-   "checks": 24,
-   "checked_at": 1797545473
-  },
-  {
-   "ip": "200.115.96.50",
-   "port": 999,
-   "protocol": "https",
-   "country": "HN",
-   "anonymity": null,
-   "latency_ms": 3669,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1797545473
+   "checked_at": 1797545774
   },
   {
    "ip": "179.49.113.230",
    "port": 999,
-   "protocol": "http",
+   "protocol": "https",
    "country": "HN",
-   "anonymity": "transparent",
-   "latency_ms": 4508,
-   "uptime": 46,
+   "anonymity": null,
+   "latency_ms": 2605,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1797545473
+   "checked_at": 1797545774
+  },
+  {
+   "ip": "179.49.113.225",
+   "port": 999,
+   "protocol": "https",
+   "country": "HN",
+   "anonymity": null,
+   "latency_ms": 4120,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797545774
+  },
+  {
+   "ip": "192.141.165.131",
+   "port": 999,
+   "protocol": "https",
+   "country": "HN",
+   "anonymity": null,
+   "latency_ms": 5889,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797545774
   }
  ]
 }
