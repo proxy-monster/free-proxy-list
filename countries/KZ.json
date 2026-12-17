@@ -2,56 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797548165,
+ "updated_at": 1797548469,
  "mode": "checked",
  "filter": {
   "country": "KZ"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
   {
-   "ip": "46.8.252.11",
-   "port": 8123,
-   "protocol": "https",
+   "ip": "109.248.131.121",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "KZ",
-   "anonymity": null,
-   "latency_ms": 2042,
-   "uptime": 29,
+   "anonymity": "elite",
+   "latency_ms": 553,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1797548165
+   "checked_at": 1797548469
   },
   {
-   "ip": "82.115.62.140",
-   "port": 81,
-   "protocol": "http",
+   "ip": "95.182.107.210",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "KZ",
-   "anonymity": "transparent",
-   "latency_ms": 3262,
-   "uptime": 13,
+   "anonymity": "elite",
+   "latency_ms": 580,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797548165
+   "checked_at": 1797548469
   },
   {
    "ip": "77.245.102.106",
    "port": 3128,
    "protocol": "https",
    "country": "KZ",
-   "anonymity": null,
-   "latency_ms": 3999,
-   "uptime": 33,
+   "anonymity": "elite",
+   "latency_ms": 792,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797548165
+   "checked_at": 1797548469
   },
   {
-   "ip": "109.248.20.105",
-   "port": 1080,
-   "protocol": "socks5",
+   "ip": "37.151.124.210",
+   "port": 3128,
+   "protocol": "https",
    "country": "KZ",
-   "anonymity": "elite",
-   "latency_ms": 5541,
-   "uptime": 8,
+   "anonymity": null,
+   "latency_ms": 3081,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797548165
+   "checked_at": 1797548469
   },
   {
    "ip": "91.224.74.107",
@@ -59,10 +59,21 @@
    "protocol": "https",
    "country": "KZ",
    "anonymity": null,
-   "latency_ms": 8281,
-   "uptime": 50,
+   "latency_ms": 5912,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1797548165
+   "checked_at": 1797548469
+  },
+  {
+   "ip": "46.8.252.11",
+   "port": 8123,
+   "protocol": "http",
+   "country": "KZ",
+   "anonymity": "transparent",
+   "latency_ms": 6346,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797548469
   }
  ]
 }
