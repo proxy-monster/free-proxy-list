@@ -2,67 +2,45 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797496564,
+ "updated_at": 1797496869,
  "mode": "checked",
  "filter": {
   "country": "KE"
  },
- "count": 5,
+ "count": 3,
  "proxies": [
+  {
+   "ip": "41.72.199.242",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 797,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797496869
+  },
+  {
+   "ip": "41.72.199.245",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 920,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797496869
+  },
   {
    "ip": "102.213.248.52",
    "port": 8080,
    "protocol": "https",
    "country": "KE",
-   "anonymity": "transparent",
-   "latency_ms": 2968,
+   "anonymity": null,
+   "latency_ms": 4249,
    "uptime": 29,
    "checks": 24,
-   "checked_at": 1797496564
-  },
-  {
-   "ip": "102.0.19.204",
-   "port": 8080,
-   "protocol": "https",
-   "country": "KE",
-   "anonymity": null,
-   "latency_ms": 3782,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797496564
-  },
-  {
-   "ip": "102.210.40.125",
-   "port": 8080,
-   "protocol": "https",
-   "country": "KE",
-   "anonymity": null,
-   "latency_ms": 4522,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797496564
-  },
-  {
-   "ip": "102.216.85.18",
-   "port": 8080,
-   "protocol": "http",
-   "country": "KE",
-   "anonymity": "elite",
-   "latency_ms": 5841,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797496564
-  },
-  {
-   "ip": "102.220.13.208",
-   "port": 8080,
-   "protocol": "https",
-   "country": "KE",
-   "anonymity": null,
-   "latency_ms": 6198,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1797496564
+   "checked_at": 1797496869
   }
  ]
 }
