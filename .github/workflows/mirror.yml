@@ -2,8 +2,8 @@ name: Mirror to Hugging Face and Kaggle
 
 # Daily snapshot of the list to
 #   https://huggingface.co/datasets/proxy-monster/free-proxy-list
-#   https://www.kaggle.com/datasets/<KAGGLE_USERNAME>/free-proxy-list
-# Secrets: HF_TOKEN (write token), KAGGLE_USERNAME, KAGGLE_KEY. A missing secret skips that target.
+#   https://www.kaggle.com/datasets/proxymonster/free-proxy-list
+# Secrets: HF_TOKEN (Hugging Face write token), KAGGLE_API_TOKEN (Kaggle API token). A missing secret skips that target.
 
 on:
   schedule:
@@ -20,15 +20,15 @@ jobs:
     timeout-minutes: 15
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
-      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: proxymonster
       HF_REPO: proxy-monster/free-proxy-list
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install -q huggingface_hub kaggle
+      - run: pip install -q huggingface_hub 'kaggle>=1.8'
       - name: Stage the files
         run: |
           mkdir -p out
@@ -47,7 +47,7 @@ jobs:
                             commit_message="Daily snapshot from github.com/proxy-monster/free-proxy-list@" + os.environ["GITHUB_SHA"][:7])
           PY
       - name: Kaggle
-        if: env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != ''
+        if: env.KAGGLE_API_TOKEN != ''
         run: |
           mkdir -p kg
           cp all.csv kg/ && cp protocols/*.csv kg/
