@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797492970,
+ "updated_at": 1797493270,
  "mode": "checked",
  "filter": {
   "country": "PE"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "190.12.95.170",
+   "port": 37209,
+   "protocol": "socks4",
+   "country": "PE",
+   "anonymity": "elite",
+   "latency_ms": 1143,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797493270
+  },
   {
    "ip": "190.235.208.114",
    "port": 8080,
    "protocol": "https",
    "country": "PE",
-   "anonymity": "transparent",
-   "latency_ms": 1220,
+   "anonymity": null,
+   "latency_ms": 1778,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1797492970
+   "checked_at": 1797493270
   },
   {
    "ip": "190.235.208.114",
@@ -26,21 +37,43 @@
    "protocol": "https",
    "country": "PE",
    "anonymity": "transparent",
-   "latency_ms": 1260,
-   "uptime": 79,
+   "latency_ms": 1817,
+   "uptime": 83,
    "checks": 24,
-   "checked_at": 1797492970
+   "checked_at": 1797493270
   },
   {
-   "ip": "190.43.92.37",
-   "port": 3128,
+   "ip": "200.62.236.154",
+   "port": 999,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": "transparent",
+   "latency_ms": 2303,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1797493270
+  },
+  {
+   "ip": "209.14.108.102",
+   "port": 999,
    "protocol": "https",
    "country": "PE",
    "anonymity": null,
-   "latency_ms": 8229,
-   "uptime": 25,
+   "latency_ms": 3899,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1797492970
+   "checked_at": 1797493270
+  },
+  {
+   "ip": "200.62.244.92",
+   "port": 999,
+   "protocol": "http",
+   "country": "PE",
+   "anonymity": "transparent",
+   "latency_ms": 9799,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797493270
   }
  ]
 }
