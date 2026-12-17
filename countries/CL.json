@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797472267,
+ "updated_at": 1797472565,
  "mode": "checked",
  "filter": {
   "country": "CL"
  },
- "count": 4,
+ "count": 8,
  "proxies": [
   {
    "ip": "177.128.115.198",
    "port": 999,
    "protocol": "https",
    "country": "CL",
-   "anonymity": null,
-   "latency_ms": 1016,
-   "uptime": 21,
+   "anonymity": "transparent",
+   "latency_ms": 1041,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797472267
+   "checked_at": 1797472565
+  },
+  {
+   "ip": "45.160.14.33",
+   "port": 999,
+   "protocol": "https",
+   "country": "CL",
+   "anonymity": null,
+   "latency_ms": 1176,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797472565
   },
   {
    "ip": "45.181.123.185",
@@ -26,32 +37,65 @@
    "protocol": "http",
    "country": "CL",
    "anonymity": "transparent",
-   "latency_ms": 1354,
-   "uptime": 29,
+   "latency_ms": 1214,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797472267
+   "checked_at": 1797472565
   },
   {
-   "ip": "167.249.29.105",
+   "ip": "38.7.195.40",
    "port": 999,
    "protocol": "http",
    "country": "CL",
    "anonymity": "transparent",
-   "latency_ms": 1899,
-   "uptime": 21,
+   "latency_ms": 2219,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1797472267
+   "checked_at": 1797472565
   },
   {
-   "ip": "38.7.195.136",
+   "ip": "200.39.139.65",
    "port": 999,
    "protocol": "https",
    "country": "CL",
    "anonymity": null,
-   "latency_ms": 4693,
-   "uptime": 25,
+   "latency_ms": 2563,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797472267
+   "checked_at": 1797472565
+  },
+  {
+   "ip": "38.7.195.136",
+   "port": 999,
+   "protocol": "http",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 3874,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797472565
+  },
+  {
+   "ip": "45.166.73.129",
+   "port": 999,
+   "protocol": "https",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 4210,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797472565
+  },
+  {
+   "ip": "181.74.82.91",
+   "port": 999,
+   "protocol": "https",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 4554,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797472565
   }
  ]
 }
