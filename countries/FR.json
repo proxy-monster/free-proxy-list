@@ -2,34 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797510370,
+ "updated_at": 1797510663,
  "mode": "checked",
  "filter": {
   "country": "FR"
  },
- "count": 5,
+ "count": 8,
  "proxies": [
-  {
-   "ip": "169.58.121.28",
-   "port": 6666,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 199,
-   "uptime": 92,
-   "checks": 24,
-   "checked_at": 1797510370
-  },
   {
    "ip": "141.94.22.37",
    "port": 3128,
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 339,
+   "latency_ms": 397,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1797510370
+   "checked_at": 1797510663
+  },
+  {
+   "ip": "169.58.121.28",
+   "port": 6666,
+   "protocol": "https",
+   "country": "FR",
+   "anonymity": null,
+   "latency_ms": 506,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1797510663
   },
   {
    "ip": "137.74.12.203",
@@ -37,10 +37,10 @@
    "protocol": "socks5",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 496,
-   "uptime": 71,
+   "latency_ms": 1191,
+   "uptime": 75,
    "checks": 24,
-   "checked_at": 1797510370
+   "checked_at": 1797510663
   },
   {
    "ip": "137.74.12.203",
@@ -48,21 +48,54 @@
    "protocol": "socks4",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 1689,
+   "latency_ms": 1209,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1797510370
+   "checked_at": 1797510663
   },
   {
-   "ip": "173.212.207.102",
-   "port": 1214,
-   "protocol": "https",
+   "ip": "188.165.199.207",
+   "port": 80,
+   "protocol": "http",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 5102,
-   "uptime": 96,
+   "latency_ms": 2317,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1797510370
+   "checked_at": 1797510663
+  },
+  {
+   "ip": "206.124.111.53",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 3453,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797510663
+  },
+  {
+   "ip": "207.180.254.198",
+   "port": 8080,
+   "protocol": "http",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 5033,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1797510663
+  },
+  {
+   "ip": "31.220.78.244",
+   "port": 80,
+   "protocol": "http",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 6056,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797510663
   }
  ]
 }
