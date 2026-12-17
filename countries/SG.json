@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797530467,
+ "updated_at": 1797530774,
  "mode": "checked",
  "filter": {
   "country": "SG"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
   {
    "ip": "51.79.207.21",
@@ -15,21 +15,10 @@
    "protocol": "https",
    "country": "SG",
    "anonymity": "transparent",
-   "latency_ms": 674,
+   "latency_ms": 644,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1797530467
-  },
-  {
-   "ip": "43.156.236.238",
-   "port": 80,
-   "protocol": "https",
-   "country": "SG",
-   "anonymity": null,
-   "latency_ms": 893,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797530467
+   "checked_at": 1797530774
   },
   {
    "ip": "8.219.97.248",
@@ -37,10 +26,21 @@
    "protocol": "http",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 1149,
+   "latency_ms": 2512,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1797530467
+   "checked_at": 1797530774
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10992,
+   "protocol": "socks5",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 2803,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1797530774
   },
   {
    "ip": "212.58.132.5",
@@ -48,21 +48,32 @@
    "protocol": "socks5",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 2162,
+   "latency_ms": 3304,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1797530467
+   "checked_at": 1797530774
   },
   {
-   "ip": "65.21.252.66",
-   "port": 10813,
+   "ip": "111.119.162.248",
+   "port": 10904,
    "protocol": "socks5",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 6309,
-   "uptime": 29,
+   "latency_ms": 3939,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797530467
+   "checked_at": 1797530774
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10904,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 5233,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797530774
   }
  ]
 }
