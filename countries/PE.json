@@ -2,78 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797509464,
+ "updated_at": 1797509761,
  "mode": "checked",
  "filter": {
   "country": "PE"
  },
- "count": 6,
+ "count": 2,
  "proxies": [
+  {
+   "ip": "64.76.73.131",
+   "port": 999,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": null,
+   "latency_ms": 4210,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797509761
+  },
   {
    "ip": "200.121.48.105",
    "port": 999,
-   "protocol": "https",
-   "country": "PE",
-   "anonymity": "transparent",
-   "latency_ms": 2752,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797509464
-  },
-  {
-   "ip": "200.121.48.195",
-   "port": 999,
-   "protocol": "https",
-   "country": "PE",
-   "anonymity": null,
-   "latency_ms": 3042,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797509464
-  },
-  {
-   "ip": "190.119.41.162",
-   "port": 3128,
    "protocol": "http",
    "country": "PE",
    "anonymity": "transparent",
-   "latency_ms": 3301,
+   "latency_ms": 4724,
    "uptime": 25,
    "checks": 24,
-   "checked_at": 1797509464
-  },
-  {
-   "ip": "190.119.41.162",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "PE",
-   "anonymity": "elite",
-   "latency_ms": 4670,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1797509464
-  },
-  {
-   "ip": "190.119.185.157",
-   "port": 999,
-   "protocol": "http",
-   "country": "PE",
-   "anonymity": "transparent",
-   "latency_ms": 4762,
-   "uptime": 4,
-   "checks": 24,
-   "checked_at": 1797509464
-  },
-  {
-   "ip": "138.99.176.254",
-   "port": 999,
-   "protocol": "https",
-   "country": "PE",
-   "anonymity": null,
-   "latency_ms": 5559,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797509464
+   "checked_at": 1797509761
   }
  ]
 }
