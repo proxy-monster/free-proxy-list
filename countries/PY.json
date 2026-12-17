@@ -2,78 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797482469,
+ "updated_at": 1797482766,
  "mode": "checked",
  "filter": {
   "country": "PY"
  },
- "count": 6,
+ "count": 2,
  "proxies": [
+  {
+   "ip": "45.177.16.132",
+   "port": 999,
+   "protocol": "http",
+   "country": "PY",
+   "anonymity": "transparent",
+   "latency_ms": 3711,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797482766
+  },
   {
    "ip": "179.189.219.98",
    "port": 4145,
    "protocol": "socks4",
    "country": "PY",
    "anonymity": "elite",
-   "latency_ms": 1068,
+   "latency_ms": 4150,
    "uptime": 33,
    "checks": 24,
-   "checked_at": 1797482469
-  },
-  {
-   "ip": "45.177.16.134",
-   "port": 999,
-   "protocol": "http",
-   "country": "PY",
-   "anonymity": "transparent",
-   "latency_ms": 1982,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797482469
-  },
-  {
-   "ip": "170.245.132.81",
-   "port": 999,
-   "protocol": "https",
-   "country": "PY",
-   "anonymity": null,
-   "latency_ms": 2140,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797482469
-  },
-  {
-   "ip": "45.177.16.136",
-   "port": 999,
-   "protocol": "https",
-   "country": "PY",
-   "anonymity": "transparent",
-   "latency_ms": 4197,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797482469
-  },
-  {
-   "ip": "170.83.243.40",
-   "port": 9991,
-   "protocol": "https",
-   "country": "PY",
-   "anonymity": null,
-   "latency_ms": 4279,
-   "uptime": 4,
-   "checks": 24,
-   "checked_at": 1797482469
-  },
-  {
-   "ip": "37.230.57.112",
-   "port": 999,
-   "protocol": "https",
-   "country": "PY",
-   "anonymity": null,
-   "latency_ms": 6861,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797482469
+   "checked_at": 1797482766
   }
  ]
 }
