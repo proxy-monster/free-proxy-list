@@ -26,7 +26,7 @@
           {
             "name": "port",
             "description": "Proxy port",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "protocol",
@@ -46,22 +46,22 @@
           {
             "name": "latency_ms",
             "description": "Response time at the last check, in milliseconds",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "uptime",
             "description": "Percentage of recent checks the proxy answered",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "checked_at",
             "description": "Unix time of the last check",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "last_seen",
             "description": "Unix time the proxy was last seen working (may be empty)",
-            "type": "integer"
+            "type": "numeric"
           }
         ]
       }
@@ -79,7 +79,7 @@
           {
             "name": "port",
             "description": "Proxy port",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "protocol",
@@ -99,22 +99,22 @@
           {
             "name": "latency_ms",
             "description": "Response time at the last check, in milliseconds",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "uptime",
             "description": "Percentage of recent checks the proxy answered",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "checked_at",
             "description": "Unix time of the last check",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "last_seen",
             "description": "Unix time the proxy was last seen working (may be empty)",
-            "type": "integer"
+            "type": "numeric"
           }
         ]
       }
@@ -132,7 +132,7 @@
           {
             "name": "port",
             "description": "Proxy port",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "protocol",
@@ -152,22 +152,22 @@
           {
             "name": "latency_ms",
             "description": "Response time at the last check, in milliseconds",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "uptime",
             "description": "Percentage of recent checks the proxy answered",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "checked_at",
             "description": "Unix time of the last check",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "last_seen",
             "description": "Unix time the proxy was last seen working (may be empty)",
-            "type": "integer"
+            "type": "numeric"
           }
         ]
       }
@@ -185,7 +185,7 @@
           {
             "name": "port",
             "description": "Proxy port",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "protocol",
@@ -205,22 +205,22 @@
           {
             "name": "latency_ms",
             "description": "Response time at the last check, in milliseconds",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "uptime",
             "description": "Percentage of recent checks the proxy answered",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "checked_at",
             "description": "Unix time of the last check",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "last_seen",
             "description": "Unix time the proxy was last seen working (may be empty)",
-            "type": "integer"
+            "type": "numeric"
           }
         ]
       }
@@ -238,7 +238,7 @@
           {
             "name": "port",
             "description": "Proxy port",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "protocol",
@@ -258,22 +258,22 @@
           {
             "name": "latency_ms",
             "description": "Response time at the last check, in milliseconds",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "uptime",
             "description": "Percentage of recent checks the proxy answered",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "checked_at",
             "description": "Unix time of the last check",
-            "type": "integer"
+            "type": "numeric"
           },
           {
             "name": "last_seen",
             "description": "Unix time the proxy was last seen working (may be empty)",
-            "type": "integer"
+            "type": "numeric"
           }
         ]
       }
