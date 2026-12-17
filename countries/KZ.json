@@ -2,67 +2,45 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797546064,
+ "updated_at": 1797546373,
  "mode": "checked",
  "filter": {
   "country": "KZ"
  },
- "count": 6,
+ "count": 4,
  "proxies": [
-  {
-   "ip": "95.182.107.210",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "KZ",
-   "anonymity": "elite",
-   "latency_ms": 537,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797546064
-  },
-  {
-   "ip": "37.151.124.215",
-   "port": 3128,
-   "protocol": "https",
-   "country": "KZ",
-   "anonymity": null,
-   "latency_ms": 798,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797546064
-  },
   {
    "ip": "91.229.151.118",
    "port": 8080,
    "protocol": "https",
    "country": "KZ",
-   "anonymity": null,
-   "latency_ms": 2599,
-   "uptime": 21,
+   "anonymity": "transparent",
+   "latency_ms": 833,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797546064
+   "checked_at": 1797546373
+  },
+  {
+   "ip": "46.8.252.11",
+   "port": 8123,
+   "protocol": "https",
+   "country": "KZ",
+   "anonymity": "transparent",
+   "latency_ms": 1959,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797546373
   },
   {
    "ip": "91.185.20.162",
    "port": 8080,
-   "protocol": "http",
-   "country": "KZ",
-   "anonymity": "transparent",
-   "latency_ms": 3139,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797546064
-  },
-  {
-   "ip": "37.221.202.30",
-   "port": 8080,
    "protocol": "https",
    "country": "KZ",
    "anonymity": "transparent",
-   "latency_ms": 3360,
-   "uptime": 17,
+   "latency_ms": 4085,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797546064
+   "checked_at": 1797546373
   },
   {
    "ip": "91.224.74.107",
@@ -70,10 +48,10 @@
    "protocol": "https",
    "country": "KZ",
    "anonymity": null,
-   "latency_ms": 6250,
+   "latency_ms": 6352,
    "uptime": 46,
    "checks": 24,
-   "checked_at": 1797546064
+   "checked_at": 1797546373
   }
  ]
 }
