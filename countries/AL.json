@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797546974,
+ "updated_at": 1797547273,
  "mode": "checked",
  "filter": {
   "country": "AL"
  },
- "count": 5,
+ "count": 4,
  "proxies": [
   {
    "ip": "37.26.86.206",
@@ -15,54 +15,43 @@
    "protocol": "socks4",
    "country": "AL",
    "anonymity": "elite",
-   "latency_ms": 228,
-   "uptime": 38,
+   "latency_ms": 245,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797546974
-  },
-  {
-   "ip": "109.236.45.95",
-   "port": 8989,
-   "protocol": "https",
-   "country": "AL",
-   "anonymity": "transparent",
-   "latency_ms": 1146,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1797546974
-  },
-  {
-   "ip": "66.186.199.33",
-   "port": 8080,
-   "protocol": "https",
-   "country": "AL",
-   "anonymity": null,
-   "latency_ms": 4898,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797546974
+   "checked_at": 1797547273
   },
   {
    "ip": "79.106.79.154",
    "port": 8989,
-   "protocol": "https",
+   "protocol": "http",
    "country": "AL",
-   "anonymity": null,
-   "latency_ms": 4965,
+   "anonymity": "transparent",
+   "latency_ms": 1708,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1797546974
+   "checked_at": 1797547273
   },
   {
-   "ip": "79.106.231.17",
+   "ip": "109.236.45.95",
+   "port": 8989,
+   "protocol": "http",
+   "country": "AL",
+   "anonymity": "transparent",
+   "latency_ms": 2794,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797547273
+  },
+  {
+   "ip": "66.186.199.33",
    "port": 8080,
    "protocol": "http",
    "country": "AL",
    "anonymity": "transparent",
-   "latency_ms": 5597,
-   "uptime": 17,
+   "latency_ms": 4700,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797546974
+   "checked_at": 1797547273
   }
  ]
 }
