@@ -2,23 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797505270,
+ "updated_at": 1797505572,
  "mode": "checked",
  "filter": {
   "country": "FR"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "169.58.121.28",
-   "port": 6666,
-   "protocol": "https",
+   "ip": "137.74.12.203",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "FR",
-   "anonymity": null,
-   "latency_ms": 172,
-   "uptime": 96,
+   "anonymity": "elite",
+   "latency_ms": 156,
+   "uptime": 88,
    "checks": 24,
-   "checked_at": 1797505270
+   "checked_at": 1797505572
   },
   {
    "ip": "141.94.22.37",
@@ -26,32 +26,43 @@
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 301,
+   "latency_ms": 354,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1797505270
-  },
-  {
-   "ip": "137.74.12.203",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "FR",
-   "anonymity": "elite",
-   "latency_ms": 309,
-   "uptime": 88,
-   "checks": 24,
-   "checked_at": 1797505270
+   "checked_at": 1797505572
   },
   {
    "ip": "173.212.207.102",
    "port": 1214,
-   "protocol": "https",
+   "protocol": "http",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 1071,
+   "latency_ms": 376,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1797505270
+   "checked_at": 1797505572
+  },
+  {
+   "ip": "51.94.221.175",
+   "port": 8080,
+   "protocol": "https",
+   "country": "FR",
+   "anonymity": null,
+   "latency_ms": 729,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797505572
+  },
+  {
+   "ip": "207.180.254.198",
+   "port": 8080,
+   "protocol": "http",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 3635,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1797505572
   }
  ]
 }
