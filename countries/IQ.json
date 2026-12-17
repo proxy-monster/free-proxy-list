@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797542173,
+ "updated_at": 1797542470,
  "mode": "checked",
  "filter": {
   "country": "IQ"
  },
- "count": 2,
+ "count": 3,
  "proxies": [
   {
    "ip": "185.166.24.221",
@@ -15,21 +15,32 @@
    "protocol": "http",
    "country": "IQ",
    "anonymity": "transparent",
-   "latency_ms": 2732,
-   "uptime": 33,
+   "latency_ms": 3751,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797542173
+   "checked_at": 1797542470
   },
   {
    "ip": "188.72.43.129",
    "port": 47193,
-   "protocol": "https",
+   "protocol": "http",
    "country": "IQ",
-   "anonymity": null,
-   "latency_ms": 7808,
-   "uptime": 42,
+   "anonymity": "transparent",
+   "latency_ms": 3758,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797542173
+   "checked_at": 1797542470
+  },
+  {
+   "ip": "95.170.205.202",
+   "port": 8080,
+   "protocol": "http",
+   "country": "IQ",
+   "anonymity": "transparent",
+   "latency_ms": 4494,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797542470
   }
  ]
 }
