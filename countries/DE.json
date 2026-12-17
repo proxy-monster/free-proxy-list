@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797537072,
+ "updated_at": 1797537372,
  "mode": "checked",
  "filter": {
   "country": "DE"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
   {
    "ip": "80.74.54.148",
@@ -15,10 +15,10 @@
    "protocol": "http",
    "country": "DE",
    "anonymity": "anonymous",
-   "latency_ms": 111,
+   "latency_ms": 115,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797537072
+   "checked_at": 1797537372
   },
   {
    "ip": "47.91.65.23",
@@ -26,10 +26,10 @@
    "protocol": "http",
    "country": "DE",
    "anonymity": "transparent",
-   "latency_ms": 326,
+   "latency_ms": 405,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797537072
+   "checked_at": 1797537372
   },
   {
    "ip": "91.107.179.68",
@@ -37,21 +37,43 @@
    "protocol": "socks5",
    "country": "DE",
    "anonymity": "elite",
-   "latency_ms": 400,
+   "latency_ms": 500,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1797537072
+   "checked_at": 1797537372
   },
   {
-   "ip": "15.229.149.81",
-   "port": 80,
+   "ip": "104.238.176.200",
+   "port": 10808,
+   "protocol": "https",
+   "country": "DE",
+   "anonymity": "elite",
+   "latency_ms": 6685,
+   "uptime": 79,
+   "checks": 24,
+   "checked_at": 1797537372
+  },
+  {
+   "ip": "51.38.120.110",
+   "port": 10007,
    "protocol": "https",
    "country": "DE",
    "anonymity": null,
-   "latency_ms": 2342,
-   "uptime": 67,
+   "latency_ms": 8314,
+   "uptime": 6,
+   "checks": 16,
+   "checked_at": 1797537372
+  },
+  {
+   "ip": "18.61.230.250",
+   "port": 4372,
+   "protocol": "https",
+   "country": "DE",
+   "anonymity": null,
+   "latency_ms": 8640,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797537072
+   "checked_at": 1797537372
   }
  ]
 }
