@@ -2,56 +2,78 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797487870,
+ "updated_at": 1797488165,
  "mode": "checked",
  "filter": {
   "country": "KE"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "102.0.10.18",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 1707,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797488165
+  },
   {
    "ip": "197.248.100.233",
    "port": 8080,
    "protocol": "https",
    "country": "KE",
    "anonymity": null,
-   "latency_ms": 815,
+   "latency_ms": 1918,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1797487870
-  },
-  {
-   "ip": "102.0.11.70",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KE",
-   "anonymity": "elite",
-   "latency_ms": 1810,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797487870
+   "checked_at": 1797488165
   },
   {
    "ip": "102.210.40.125",
    "port": 8080,
-   "protocol": "http",
-   "country": "KE",
-   "anonymity": "transparent",
-   "latency_ms": 3638,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797487870
-  },
-  {
-   "ip": "197.248.75.221",
-   "port": 8105,
    "protocol": "https",
    "country": "KE",
    "anonymity": null,
-   "latency_ms": 5861,
-   "uptime": 13,
+   "latency_ms": 2205,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797487870
+   "checked_at": 1797488165
+  },
+  {
+   "ip": "41.90.103.85",
+   "port": 8080,
+   "protocol": "http",
+   "country": "KE",
+   "anonymity": "transparent",
+   "latency_ms": 3783,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797488165
+  },
+  {
+   "ip": "102.215.79.167",
+   "port": 8080,
+   "protocol": "http",
+   "country": "KE",
+   "anonymity": "transparent",
+   "latency_ms": 5706,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797488165
+  },
+  {
+   "ip": "102.0.14.242",
+   "port": 8080,
+   "protocol": "http",
+   "country": "KE",
+   "anonymity": "transparent",
+   "latency_ms": 7566,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797488165
   }
  ]
 }
