@@ -2,78 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797528971,
+ "updated_at": 1797529272,
  "mode": "checked",
  "filter": {
   "country": "KH"
  },
- "count": 6,
+ "count": 2,
  "proxies": [
+  {
+   "ip": "111.118.152.207",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KH",
+   "anonymity": "elite",
+   "latency_ms": 2442,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797529272
+  },
   {
    "ip": "49.156.44.117",
    "port": 8080,
    "protocol": "https",
    "country": "KH",
    "anonymity": "transparent",
-   "latency_ms": 1745,
+   "latency_ms": 2963,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1797528971
-  },
-  {
-   "ip": "122.252.179.66",
-   "port": 5678,
-   "protocol": "socks4",
-   "country": "KH",
-   "anonymity": "elite",
-   "latency_ms": 1997,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797528971
-  },
-  {
-   "ip": "175.100.74.26",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KH",
-   "anonymity": "elite",
-   "latency_ms": 2070,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797528971
-  },
-  {
-   "ip": "203.189.155.68",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KH",
-   "anonymity": "elite",
-   "latency_ms": 2303,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797528971
-  },
-  {
-   "ip": "36.37.251.137",
-   "port": 8080,
-   "protocol": "https",
-   "country": "KH",
-   "anonymity": null,
-   "latency_ms": 4032,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797528971
-  },
-  {
-   "ip": "103.239.54.84",
-   "port": 8080,
-   "protocol": "https",
-   "country": "KH",
-   "anonymity": "elite",
-   "latency_ms": 4167,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797528971
+   "checked_at": 1797529272
   }
  ]
 }
