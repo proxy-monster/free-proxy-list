@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797507069,
+ "updated_at": 1797507372,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 5,
+ "count": 4,
  "proxies": [
   {
-   "ip": "102.217.139.31",
-   "port": 8180,
+   "ip": "160.226.220.30",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 886,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797507372
+  },
+  {
+   "ip": "102.222.240.10",
+   "port": 9999,
    "protocol": "http",
    "country": "ZA",
    "anonymity": "transparent",
-   "latency_ms": 793,
-   "uptime": 21,
+   "latency_ms": 1558,
+   "uptime": 17,
    "checks": 24,
-   "checked_at": 1797507069
+   "checked_at": 1797507372
   },
   {
    "ip": "196.223.129.21",
@@ -26,43 +37,21 @@
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 2734,
+   "latency_ms": 3800,
    "uptime": 63,
    "checks": 24,
-   "checked_at": 1797507069
-  },
-  {
-   "ip": "160.226.165.228",
-   "port": 8080,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 3896,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797507069
+   "checked_at": 1797507372
   },
   {
    "ip": "156.155.50.93",
    "port": 8080,
-   "protocol": "http",
+   "protocol": "https",
    "country": "ZA",
-   "anonymity": "transparent",
-   "latency_ms": 6559,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1797507069
-  },
-  {
-   "ip": "196.216.133.18",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "ZA",
-   "anonymity": "elite",
-   "latency_ms": 6781,
+   "anonymity": null,
+   "latency_ms": 5944,
    "uptime": 33,
    "checks": 24,
-   "checked_at": 1797507069
+   "checked_at": 1797507372
   }
  ]
 }
