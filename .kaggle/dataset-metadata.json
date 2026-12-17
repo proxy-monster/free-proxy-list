@@ -2,14 +2,284 @@
   "title": "Free Proxy List: HTTP, HTTPS, SOCKS4, SOCKS5",
   "subtitle": "Public proxies tested by proxy.monster, with country, anonymity, latency, uptime",
   "id": "KAGGLE_USERNAME/free-proxy-list",
-  "licenses": [{ "name": "other" }],
-  "keywords": ["internet", "computer science", "networking", "tabular"],
-  "resources": [
-    { "path": "all.csv", "description": "Every working proxy at the time of the snapshot: ip, port, protocol, country (ISO code), anonymity (elite, anonymous, transparent), latency_ms, uptime (% of recent checks answered), checked_at and last_seen (Unix time)." },
-    { "path": "http.csv", "description": "HTTP proxies only (same columns)." },
-    { "path": "https.csv", "description": "HTTPS proxies only (same columns)." },
-    { "path": "socks4.csv", "description": "SOCKS4 proxies only (same columns)." },
-    { "path": "socks5.csv", "description": "SOCKS5 proxies only (same columns)." }
+  "licenses": [
+    {
+      "name": "other"
+    }
   ],
-  "description": "Public proxies collected from the internet and tested by [proxy.monster](https://proxy.monster/free-proxy-list/?utm_source=kaggle&utm_medium=dataset&utm_campaign=free-proxy-list): only the proxies that answered the last check, with protocol, country, anonymity, latency and uptime.\n\n**Warning: these proxies are run by strangers, not by proxy.monster.** Whoever runs a public proxy can see, log and change unencrypted traffic. Never send a password, a card number or a login through them. Most stop answering within hours: use the files for research, statistics and quick tests on public pages.\n\n## Columns\n\n- `ip`, `port`: proxy address\n- `protocol`: http, https, socks4, socks5\n- `country`: ISO 3166-1 alpha-2 code of the exit IP (empty when unknown)\n- `anonymity`: elite, anonymous or transparent (empty when unknown)\n- `latency_ms`: response time at the last check\n- `uptime`: % of recent checks the proxy answered\n- `checked_at`, `last_seen`: Unix time\n\n## Source and updates\n\nDaily snapshot of https://github.com/proxy-monster/free-proxy-list, which is rebuilt every few minutes. Live list and free API (no key): https://proxy.monster/free-proxy-list/ . Also on Hugging Face: https://huggingface.co/datasets/proxy-monster/free-proxy-list\n\n## License\n\nMIT, without any guarantee: the files show what the checker saw at the time of the snapshot.\n\nNeed proxies that stay up? proxy.monster runs private residential, ISP, datacenter and IPv6 proxies: https://proxy.monster/?utm_source=kaggle&utm_medium=dataset&utm_campaign=free-proxy-list"
+  "keywords": [
+    "internet",
+    "computer science",
+    "networking",
+    "tabular"
+  ],
+  "resources": [
+    {
+      "path": "all.csv",
+      "description": "Every working proxy at the time of the snapshot: ip, port, protocol, country (ISO code), anonymity (elite, anonymous, transparent), latency_ms, uptime (% of recent checks answered), checked_at and last_seen (Unix time).",
+      "schema": {
+        "fields": [
+          {
+            "name": "ip",
+            "description": "Proxy IPv4 address",
+            "type": "string"
+          },
+          {
+            "name": "port",
+            "description": "Proxy port",
+            "type": "integer"
+          },
+          {
+            "name": "protocol",
+            "description": "http, https, socks4 or socks5",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "ISO 3166-1 alpha-2 code of the exit IP, empty when unknown",
+            "type": "string"
+          },
+          {
+            "name": "anonymity",
+            "description": "elite, anonymous or transparent, empty when unknown",
+            "type": "string"
+          },
+          {
+            "name": "latency_ms",
+            "description": "Response time at the last check, in milliseconds",
+            "type": "integer"
+          },
+          {
+            "name": "uptime",
+            "description": "Percentage of recent checks the proxy answered",
+            "type": "integer"
+          },
+          {
+            "name": "checked_at",
+            "description": "Unix time of the last check",
+            "type": "integer"
+          },
+          {
+            "name": "last_seen",
+            "description": "Unix time the proxy was last seen working (may be empty)",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "path": "http.csv",
+      "description": "HTTP proxies only (same columns).",
+      "schema": {
+        "fields": [
+          {
+            "name": "ip",
+            "description": "Proxy IPv4 address",
+            "type": "string"
+          },
+          {
+            "name": "port",
+            "description": "Proxy port",
+            "type": "integer"
+          },
+          {
+            "name": "protocol",
+            "description": "http, https, socks4 or socks5",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "ISO 3166-1 alpha-2 code of the exit IP, empty when unknown",
+            "type": "string"
+          },
+          {
+            "name": "anonymity",
+            "description": "elite, anonymous or transparent, empty when unknown",
+            "type": "string"
+          },
+          {
+            "name": "latency_ms",
+            "description": "Response time at the last check, in milliseconds",
+            "type": "integer"
+          },
+          {
+            "name": "uptime",
+            "description": "Percentage of recent checks the proxy answered",
+            "type": "integer"
+          },
+          {
+            "name": "checked_at",
+            "description": "Unix time of the last check",
+            "type": "integer"
+          },
+          {
+            "name": "last_seen",
+            "description": "Unix time the proxy was last seen working (may be empty)",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "path": "https.csv",
+      "description": "HTTPS proxies only (same columns).",
+      "schema": {
+        "fields": [
+          {
+            "name": "ip",
+            "description": "Proxy IPv4 address",
+            "type": "string"
+          },
+          {
+            "name": "port",
+            "description": "Proxy port",
+            "type": "integer"
+          },
+          {
+            "name": "protocol",
+            "description": "http, https, socks4 or socks5",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "ISO 3166-1 alpha-2 code of the exit IP, empty when unknown",
+            "type": "string"
+          },
+          {
+            "name": "anonymity",
+            "description": "elite, anonymous or transparent, empty when unknown",
+            "type": "string"
+          },
+          {
+            "name": "latency_ms",
+            "description": "Response time at the last check, in milliseconds",
+            "type": "integer"
+          },
+          {
+            "name": "uptime",
+            "description": "Percentage of recent checks the proxy answered",
+            "type": "integer"
+          },
+          {
+            "name": "checked_at",
+            "description": "Unix time of the last check",
+            "type": "integer"
+          },
+          {
+            "name": "last_seen",
+            "description": "Unix time the proxy was last seen working (may be empty)",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "path": "socks4.csv",
+      "description": "SOCKS4 proxies only (same columns).",
+      "schema": {
+        "fields": [
+          {
+            "name": "ip",
+            "description": "Proxy IPv4 address",
+            "type": "string"
+          },
+          {
+            "name": "port",
+            "description": "Proxy port",
+            "type": "integer"
+          },
+          {
+            "name": "protocol",
+            "description": "http, https, socks4 or socks5",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "ISO 3166-1 alpha-2 code of the exit IP, empty when unknown",
+            "type": "string"
+          },
+          {
+            "name": "anonymity",
+            "description": "elite, anonymous or transparent, empty when unknown",
+            "type": "string"
+          },
+          {
+            "name": "latency_ms",
+            "description": "Response time at the last check, in milliseconds",
+            "type": "integer"
+          },
+          {
+            "name": "uptime",
+            "description": "Percentage of recent checks the proxy answered",
+            "type": "integer"
+          },
+          {
+            "name": "checked_at",
+            "description": "Unix time of the last check",
+            "type": "integer"
+          },
+          {
+            "name": "last_seen",
+            "description": "Unix time the proxy was last seen working (may be empty)",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "path": "socks5.csv",
+      "description": "SOCKS5 proxies only (same columns).",
+      "schema": {
+        "fields": [
+          {
+            "name": "ip",
+            "description": "Proxy IPv4 address",
+            "type": "string"
+          },
+          {
+            "name": "port",
+            "description": "Proxy port",
+            "type": "integer"
+          },
+          {
+            "name": "protocol",
+            "description": "http, https, socks4 or socks5",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "ISO 3166-1 alpha-2 code of the exit IP, empty when unknown",
+            "type": "string"
+          },
+          {
+            "name": "anonymity",
+            "description": "elite, anonymous or transparent, empty when unknown",
+            "type": "string"
+          },
+          {
+            "name": "latency_ms",
+            "description": "Response time at the last check, in milliseconds",
+            "type": "integer"
+          },
+          {
+            "name": "uptime",
+            "description": "Percentage of recent checks the proxy answered",
+            "type": "integer"
+          },
+          {
+            "name": "checked_at",
+            "description": "Unix time of the last check",
+            "type": "integer"
+          },
+          {
+            "name": "last_seen",
+            "description": "Unix time the proxy was last seen working (may be empty)",
+            "type": "integer"
+          }
+        ]
+      }
+    }
+  ],
+  "description": "Public proxies collected from the internet and tested by [proxy.monster](https://proxy.monster/free-proxy-list/?utm_source=kaggle&utm_medium=dataset&utm_campaign=free-proxy-list): only the proxies that answered the last check, with protocol, country, anonymity, latency and uptime.\n\n**Warning: these proxies are run by strangers, not by proxy.monster.** Whoever runs a public proxy can see, log and change unencrypted traffic. Never send a password, a card number or a login through them. Most stop answering within hours: use the files for research, statistics and quick tests on public pages.\n\n## Columns\n\n- `ip`, `port`: proxy address\n- `protocol`: http, https, socks4, socks5\n- `country`: ISO 3166-1 alpha-2 code of the exit IP (empty when unknown)\n- `anonymity`: elite, anonymous or transparent (empty when unknown)\n- `latency_ms`: response time at the last check\n- `uptime`: % of recent checks the proxy answered\n- `checked_at`, `last_seen`: Unix time\n\n## Source and updates\n\nDaily snapshot of https://github.com/proxy-monster/free-proxy-list, which is rebuilt every few minutes. Live list and free API (no key): https://proxy.monster/free-proxy-list/ . Also on Hugging Face: https://huggingface.co/datasets/proxy-monster/free-proxy-list\n\n## License\n\nMIT, without any guarantee: the files show what the checker saw at the time of the snapshot.\n\nNeed proxies that stay up? proxy.monster runs private residential, ISP, datacenter and IPv6 proxies: https://proxy.monster/?utm_source=kaggle&utm_medium=dataset&utm_campaign=free-proxy-list",
+  "expectedUpdateFrequency": "daily"
 }

@@ -54,3 +54,4 @@ jobs:
           sed "s/KAGGLE_USERNAME/${KAGGLE_USERNAME}/" .kaggle/dataset-metadata.json > kg/dataset-metadata.json
           kaggle datasets version -p kg -m "Daily snapshot ${GITHUB_SHA::7}" \
             || kaggle datasets create -p kg --public
+          kaggle datasets metadata --update -p kg "$(python -c 'import json;print(json.load(open("kg/dataset-metadata.json"))["id"])')"
