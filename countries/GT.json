@@ -2,56 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797474068,
+ "updated_at": 1797474360,
  "mode": "checked",
  "filter": {
   "country": "GT"
  },
- "count": 4,
+ "count": 2,
  "proxies": [
   {
-   "ip": "181.119.103.237",
+   "ip": "38.41.225.174",
+   "port": 8888,
+   "protocol": "socks4",
+   "country": "GT",
+   "anonymity": "elite",
+   "latency_ms": 816,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1797474360
+  },
+  {
+   "ip": "138.118.106.237",
    "port": 999,
    "protocol": "https",
    "country": "GT",
    "anonymity": null,
-   "latency_ms": 1660,
-   "uptime": 42,
+   "latency_ms": 3947,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797474068
-  },
-  {
-   "ip": "45.5.119.17",
-   "port": 999,
-   "protocol": "http",
-   "country": "GT",
-   "anonymity": "transparent",
-   "latency_ms": 3315,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797474068
-  },
-  {
-   "ip": "200.119.141.114",
-   "port": 999,
-   "protocol": "http",
-   "country": "GT",
-   "anonymity": "transparent",
-   "latency_ms": 3725,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797474068
-  },
-  {
-   "ip": "143.208.59.2",
-   "port": 999,
-   "protocol": "http",
-   "country": "GT",
-   "anonymity": "elite",
-   "latency_ms": 8749,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797474068
+   "checked_at": 1797474360
   }
  ]
 }
