@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797532268,
+ "updated_at": 1797532564,
  "mode": "checked",
  "filter": {
   "country": "AR"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "168.194.34.196",
-   "port": 9001,
-   "protocol": "https",
+   "ip": "190.122.144.23",
+   "port": 5678,
+   "protocol": "socks4",
    "country": "AR",
-   "anonymity": null,
-   "latency_ms": 2078,
-   "uptime": 29,
+   "anonymity": "elite",
+   "latency_ms": 888,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797532268
+   "checked_at": 1797532564
   },
   {
-   "ip": "190.188.131.87",
+   "ip": "143.105.96.149",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "AR",
+   "anonymity": "elite",
+   "latency_ms": 2241,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797532564
+  },
+  {
+   "ip": "201.190.178.191",
    "port": 8080,
    "protocol": "https",
    "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 2312,
-   "uptime": 17,
+   "anonymity": null,
+   "latency_ms": 2980,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797532268
+   "checked_at": 1797532564
   },
   {
-   "ip": "190.104.252.14",
+   "ip": "200.110.218.12",
    "port": 999,
-   "protocol": "http",
+   "protocol": "https",
    "country": "AR",
    "anonymity": "transparent",
-   "latency_ms": 4731,
-   "uptime": 17,
+   "latency_ms": 6200,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797532268
+   "checked_at": 1797532564
   },
   {
-   "ip": "132.255.8.213",
+   "ip": "179.60.219.74",
    "port": 999,
-   "protocol": "http",
+   "protocol": "https",
    "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 9355,
-   "uptime": 4,
+   "anonymity": null,
+   "latency_ms": 8033,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797532268
+   "checked_at": 1797532564
   }
  ]
 }
