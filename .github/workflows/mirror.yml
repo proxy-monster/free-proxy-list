@@ -1,0 +1,56 @@
+name: Mirror to Hugging Face and Kaggle
+
+# Daily snapshot of the list to
+#   https://huggingface.co/datasets/proxy-monster/free-proxy-list
+#   https://www.kaggle.com/datasets/<KAGGLE_USERNAME>/free-proxy-list
+# Secrets: HF_TOKEN (write token), KAGGLE_USERNAME, KAGGLE_KEY. A missing secret skips that target.
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      HF_REPO: proxy-monster/free-proxy-list
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q huggingface_hub kaggle
+      - name: Stage the files
+        run: |
+          mkdir -p out
+          cp -r all.csv all.json all.txt LICENSE protocols countries anonymity out/
+          cp .hf/README.md out/README.md
+      - name: Hugging Face
+        if: env.HF_TOKEN != ''
+        run: |
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          api.create_repo(os.environ["HF_REPO"], repo_type="dataset", exist_ok=True)
+          api.upload_folder(folder_path="out", repo_id=os.environ["HF_REPO"], repo_type="dataset",
+                            delete_patterns=["countries/*", "anonymity/*", "protocols/*"],
+                            commit_message="Daily snapshot from github.com/proxy-monster/free-proxy-list@" + os.environ["GITHUB_SHA"][:7])
+          PY
+      - name: Kaggle
+        if: env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != ''
+        run: |
+          mkdir -p kg
+          cp all.csv kg/ && cp protocols/*.csv kg/
+          sed "s/KAGGLE_USERNAME/${KAGGLE_USERNAME}/" .kaggle/dataset-metadata.json > kg/dataset-metadata.json
+          kaggle datasets version -p kg -m "Daily snapshot ${GITHUB_SHA::7}" \
+            || kaggle datasets create -p kg --public
