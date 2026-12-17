@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797499270,
+ "updated_at": 1797499570,
  "mode": "checked",
  "filter": {
   "country": "HU"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
   {
    "ip": "84.2.239.42",
@@ -15,10 +15,43 @@
    "protocol": "socks4",
    "country": "HU",
    "anonymity": "elite",
-   "latency_ms": 382,
+   "latency_ms": 342,
    "uptime": 75,
    "checks": 24,
-   "checked_at": 1797499270
+   "checked_at": 1797499570
+  },
+  {
+   "ip": "86.101.58.81",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "HU",
+   "anonymity": "elite",
+   "latency_ms": 343,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797499570
+  },
+  {
+   "ip": "46.107.230.122",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "HU",
+   "anonymity": "elite",
+   "latency_ms": 395,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1797499570
+  },
+  {
+   "ip": "185.152.180.248",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "HU",
+   "anonymity": "elite",
+   "latency_ms": 414,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1797499570
   },
   {
    "ip": "178.48.13.177",
@@ -26,21 +59,21 @@
    "protocol": "socks4",
    "country": "HU",
    "anonymity": "elite",
-   "latency_ms": 557,
+   "latency_ms": 445,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1797499270
+   "checked_at": 1797499570
   },
   {
-   "ip": "86.101.56.237",
-   "port": 1080,
-   "protocol": "socks5",
+   "ip": "89.135.59.65",
+   "port": 8090,
+   "protocol": "http",
    "country": "HU",
-   "anonymity": "elite",
-   "latency_ms": 1861,
-   "uptime": 17,
+   "anonymity": "transparent",
+   "latency_ms": 5513,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797499270
+   "checked_at": 1797499570
   }
  ]
 }
