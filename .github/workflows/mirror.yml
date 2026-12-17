@@ -54,4 +54,13 @@ jobs:
           sed "s/KAGGLE_USERNAME/${KAGGLE_USERNAME}/" .kaggle/dataset-metadata.json > kg/dataset-metadata.json
           kaggle datasets version -p kg -m "Daily snapshot ${GITHUB_SHA::7}" \
             || kaggle datasets create -p kg --public
-          kaggle datasets metadata --update -p kg "$(python -c 'import json;print(json.load(open("kg/dataset-metadata.json"))["id"])')"
+          mkdir -p kgmeta && cp .kaggle/cover.png kgmeta/
+          python - <<'PY2'
+          import json, os
+          m = json.load(open("kg/dataset-metadata.json"))
+          full = {"CC-BY-4.0": "Attribution 4.0 International (CC BY 4.0)"}
+          m["licenses"] = [{"name": full.get(l["name"], l["name"])} for l in m["licenses"]]
+          m["image"] = "cover.png"
+          json.dump(m, open("kgmeta/dataset-metadata.json", "w"))
+          PY2
+          kaggle datasets metadata --update -p kgmeta "$(python -c 'import json;print(json.load(open("kg/dataset-metadata.json"))["id"])')"
