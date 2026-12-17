@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797485167,
+ "updated_at": 1797485469,
  "mode": "checked",
  "filter": {
   "country": "TW"
  },
- "count": 2,
+ "count": 3,
  "proxies": [
   {
-   "ip": "220.132.41.160",
-   "port": 1088,
+   "ip": "211.22.151.163",
+   "port": 60909,
    "protocol": "socks4",
    "country": "TW",
    "anonymity": "elite",
-   "latency_ms": 1781,
-   "uptime": 42,
+   "latency_ms": 2463,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797485167
+   "checked_at": 1797485469
+  },
+  {
+   "ip": "61.216.156.222",
+   "port": 60808,
+   "protocol": "https",
+   "country": "TW",
+   "anonymity": null,
+   "latency_ms": 3333,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797485469
   },
   {
    "ip": "34.81.160.132",
@@ -26,10 +37,10 @@
    "protocol": "http",
    "country": "TW",
    "anonymity": "elite",
-   "latency_ms": 3907,
-   "uptime": 58,
+   "latency_ms": 3898,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1797485167
+   "checked_at": 1797485469
   }
  ]
 }
