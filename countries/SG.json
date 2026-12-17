@@ -2,45 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797481867,
+ "updated_at": 1797482170,
  "mode": "checked",
  "filter": {
   "country": "SG"
  },
- "count": 11,
+ "count": 10,
  "proxies": [
+  {
+   "ip": "8.219.97.248",
+   "port": 80,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 1155,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1797482170
+  },
   {
    "ip": "51.79.207.21",
    "port": 8080,
    "protocol": "https",
    "country": "SG",
    "anonymity": "transparent",
-   "latency_ms": 882,
+   "latency_ms": 1252,
    "uptime": 83,
    "checks": 24,
-   "checked_at": 1797481867
-  },
-  {
-   "ip": "47.236.86.147",
-   "port": 443,
-   "protocol": "http",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 1234,
-   "uptime": 58,
-   "checks": 24,
-   "checked_at": 1797481867
-  },
-  {
-   "ip": "8.219.97.248",
-   "port": 80,
-   "protocol": "http",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 1342,
-   "uptime": 71,
-   "checks": 24,
-   "checked_at": 1797481867
+   "checked_at": 1797482170
   },
   {
    "ip": "212.58.132.5",
@@ -48,54 +37,43 @@
    "protocol": "socks5",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 1714,
+   "latency_ms": 2726,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797481867
+   "checked_at": 1797482170
   },
   {
    "ip": "111.119.162.248",
-   "port": 10995,
-   "protocol": "https",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 2655,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797481867
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10995,
+   "port": 10992,
    "protocol": "socks4",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 3841,
-   "uptime": 17,
+   "latency_ms": 4844,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797481867
-  },
-  {
-   "ip": "43.160.245.155",
-   "port": 8080,
-   "protocol": "socks4",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 7165,
-   "uptime": 54,
-   "checks": 24,
-   "checked_at": 1797481867
+   "checked_at": 1797482170
   },
   {
    "ip": "111.119.162.248",
    "port": 10910,
-   "protocol": "socks4",
+   "protocol": "https",
    "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 7698,
-   "uptime": 46,
+   "anonymity": null,
+   "latency_ms": 5549,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1797481867
+   "checked_at": 1797482170
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10992,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": null,
+   "latency_ms": 5867,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1797482170
   },
   {
    "ip": "111.119.162.248",
@@ -103,21 +81,21 @@
    "protocol": "http",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 7772,
-   "uptime": 38,
+   "latency_ms": 6547,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797481867
+   "checked_at": 1797482170
   },
   {
-   "ip": "111.119.162.248",
-   "port": 10910,
-   "protocol": "https",
+   "ip": "43.160.245.155",
+   "port": 8080,
+   "protocol": "socks4",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 9648,
+   "latency_ms": 6664,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1797481867
+   "checked_at": 1797482170
   },
   {
    "ip": "128.199.244.92",
@@ -125,10 +103,21 @@
    "protocol": "https",
    "country": "SG",
    "anonymity": null,
-   "latency_ms": 9810,
+   "latency_ms": 8394,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1797481867
+   "checked_at": 1797482170
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10909,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": null,
+   "latency_ms": 9090,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797482170
   }
  ]
 }
