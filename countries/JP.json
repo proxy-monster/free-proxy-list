@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797490566,
+ "updated_at": 1797490870,
  "mode": "checked",
  "filter": {
   "country": "JP"
  },
- "count": 10,
+ "count": 12,
  "proxies": [
   {
    "ip": "54.92.66.126",
@@ -15,10 +15,21 @@
    "protocol": "http",
    "country": "JP",
    "anonymity": "transparent",
-   "latency_ms": 988,
+   "latency_ms": 1002,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797490566
+   "checked_at": 1797490870
+  },
+  {
+   "ip": "43.167.221.153",
+   "port": 8080,
+   "protocol": "http",
+   "country": "JP",
+   "anonymity": "elite",
+   "latency_ms": 1040,
+   "uptime": 96,
+   "checks": 24,
+   "checked_at": 1797490870
   },
   {
    "ip": "47.79.33.142",
@@ -26,21 +37,10 @@
    "protocol": "http",
    "country": "JP",
    "anonymity": "transparent",
-   "latency_ms": 1004,
+   "latency_ms": 1336,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1797490566
-  },
-  {
-   "ip": "150.230.202.20",
-   "port": 21000,
-   "protocol": "http",
-   "country": "JP",
-   "anonymity": "elite",
-   "latency_ms": 1067,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797490566
+   "checked_at": 1797490870
   },
   {
    "ip": "116.80.93.114",
@@ -48,10 +48,10 @@
    "protocol": "https",
    "country": "JP",
    "anonymity": "transparent",
-   "latency_ms": 1445,
+   "latency_ms": 1354,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797490566
+   "checked_at": 1797490870
   },
   {
    "ip": "116.80.96.102",
@@ -59,21 +59,10 @@
    "protocol": "https",
    "country": "JP",
    "anonymity": "transparent",
-   "latency_ms": 1479,
+   "latency_ms": 1381,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1797490566
-  },
-  {
-   "ip": "205.177.85.130",
-   "port": 39593,
-   "protocol": "socks4",
-   "country": "JP",
-   "anonymity": "elite",
-   "latency_ms": 1516,
-   "uptime": 54,
-   "checks": 24,
-   "checked_at": 1797490566
+   "checked_at": 1797490870
   },
   {
    "ip": "8.209.255.13",
@@ -81,32 +70,65 @@
    "protocol": "http",
    "country": "JP",
    "anonymity": "transparent",
-   "latency_ms": 1732,
+   "latency_ms": 1769,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1797490566
+   "checked_at": 1797490870
   },
   {
-   "ip": "43.167.221.153",
-   "port": 8080,
-   "protocol": "https",
+   "ip": "150.230.202.20",
+   "port": 21000,
+   "protocol": "http",
    "country": "JP",
    "anonymity": "elite",
-   "latency_ms": 2810,
-   "uptime": 96,
+   "latency_ms": 1991,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797490566
+   "checked_at": 1797490870
   },
   {
-   "ip": "116.80.96.95",
+   "ip": "116.80.96.107",
+   "port": 3172,
+   "protocol": "http",
+   "country": "JP",
+   "anonymity": "transparent",
+   "latency_ms": 2049,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1797490870
+  },
+  {
+   "ip": "101.36.104.239",
+   "port": 10808,
+   "protocol": "socks5",
+   "country": "JP",
+   "anonymity": "elite",
+   "latency_ms": 2163,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1797490870
+  },
+  {
+   "ip": "205.177.85.130",
+   "port": 39593,
+   "protocol": "socks4",
+   "country": "JP",
+   "anonymity": "elite",
+   "latency_ms": 2438,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1797490870
+  },
+  {
+   "ip": "116.80.93.161",
    "port": 3172,
    "protocol": "https",
    "country": "JP",
-   "anonymity": "transparent",
-   "latency_ms": 4608,
-   "uptime": 67,
+   "anonymity": null,
+   "latency_ms": 2456,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1797490566
+   "checked_at": 1797490870
   },
   {
    "ip": "140.238.32.108",
@@ -114,10 +136,10 @@
    "protocol": "https",
    "country": "JP",
    "anonymity": "elite",
-   "latency_ms": 6236,
-   "uptime": 50,
+   "latency_ms": 5773,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1797490566
+   "checked_at": 1797490870
   }
  ]
 }
