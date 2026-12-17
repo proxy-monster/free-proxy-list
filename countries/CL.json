@@ -2,45 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797539470,
+ "updated_at": 1797539775,
  "mode": "checked",
  "filter": {
   "country": "CL"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
   {
    "ip": "45.166.73.129",
    "port": 999,
+   "protocol": "https",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 2287,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1797539775
+  },
+  {
+   "ip": "167.249.30.17",
+   "port": 8080,
+   "protocol": "https",
+   "country": "CL",
+   "anonymity": "elite",
+   "latency_ms": 4289,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797539775
+  },
+  {
+   "ip": "45.160.14.33",
+   "port": 999,
    "protocol": "http",
    "country": "CL",
    "anonymity": "transparent",
-   "latency_ms": 947,
-   "uptime": 54,
+   "latency_ms": 4677,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1797539470
+   "checked_at": 1797539775
   },
   {
    "ip": "45.181.123.177",
    "port": 999,
    "protocol": "https",
    "country": "CL",
-   "anonymity": "transparent",
-   "latency_ms": 3407,
-   "uptime": 17,
+   "anonymity": null,
+   "latency_ms": 5690,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797539470
+   "checked_at": 1797539775
   },
   {
-   "ip": "45.160.14.33",
+   "ip": "186.67.94.10",
    "port": 999,
    "protocol": "https",
    "country": "CL",
    "anonymity": null,
-   "latency_ms": 4857,
-   "uptime": 25,
+   "latency_ms": 6210,
+   "uptime": 4,
    "checks": 24,
-   "checked_at": 1797539470
+   "checked_at": 1797539775
   },
   {
    "ip": "204.199.139.72",
@@ -48,10 +70,10 @@
    "protocol": "https",
    "country": "CL",
    "anonymity": null,
-   "latency_ms": 5718,
-   "uptime": 25,
+   "latency_ms": 7290,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1797539470
+   "checked_at": 1797539775
   }
  ]
 }
