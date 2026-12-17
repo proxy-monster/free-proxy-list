@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797472565,
+ "updated_at": 1797472868,
  "mode": "checked",
  "filter": {
   "country": "CA"
@@ -10,15 +10,37 @@
  "count": 5,
  "proxies": [
   {
-   "ip": "38.188.49.182",
-   "port": 1080,
-   "protocol": "socks5",
+   "ip": "184.70.113.34",
+   "port": 3128,
+   "protocol": "https",
+   "country": "CA",
+   "anonymity": "transparent",
+   "latency_ms": 1701,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797472868
+  },
+  {
+   "ip": "54.39.158.138",
+   "port": 3128,
+   "protocol": "https",
+   "country": "CA",
+   "anonymity": "anonymous",
+   "latency_ms": 4683,
+   "uptime": 96,
+   "checks": 24,
+   "checked_at": 1797472868
+  },
+  {
+   "ip": "149.248.18.106",
+   "port": 1081,
+   "protocol": "socks4",
    "country": "CA",
    "anonymity": "elite",
-   "latency_ms": 3914,
-   "uptime": 8,
+   "latency_ms": 4919,
+   "uptime": 17,
    "checks": 24,
-   "checked_at": 1797472565
+   "checked_at": 1797472868
   },
   {
    "ip": "65.21.252.66",
@@ -26,43 +48,21 @@
    "protocol": "socks5",
    "country": "CA",
    "anonymity": "elite",
-   "latency_ms": 5621,
-   "uptime": 17,
+   "latency_ms": 5443,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797472565
+   "checked_at": 1797472868
   },
   {
-   "ip": "209.97.204.27",
-   "port": 8080,
+   "ip": "68.183.202.94",
+   "port": 8888,
    "protocol": "https",
    "country": "CA",
-   "anonymity": null,
-   "latency_ms": 7030,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797472565
-  },
-  {
-   "ip": "54.39.158.138",
-   "port": 3128,
-   "protocol": "http",
-   "country": "CA",
    "anonymity": "anonymous",
-   "latency_ms": 7693,
-   "uptime": 96,
+   "latency_ms": 5804,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797472565
-  },
-  {
-   "ip": "148.72.173.18",
-   "port": 30105,
-   "protocol": "http",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 9050,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797472565
+   "checked_at": 1797472868
   }
  ]
 }
