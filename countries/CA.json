@@ -2,89 +2,45 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797496869,
+ "updated_at": 1797497167,
  "mode": "checked",
  "filter": {
   "country": "CA"
  },
- "count": 7,
+ "count": 3,
  "proxies": [
-  {
-   "ip": "70.38.101.182",
-   "port": 40000,
-   "protocol": "https",
-   "country": "CA",
-   "anonymity": null,
-   "latency_ms": 495,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797496869
-  },
   {
    "ip": "51.79.71.106",
    "port": 8080,
    "protocol": "https",
    "country": "CA",
    "anonymity": "transparent",
-   "latency_ms": 754,
+   "latency_ms": 759,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1797496869
-  },
-  {
-   "ip": "70.38.101.182",
-   "port": 40000,
-   "protocol": "socks5",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 844,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797496869
+   "checked_at": 1797497167
   },
   {
    "ip": "85.143.71.188",
    "port": 10808,
-   "protocol": "https",
+   "protocol": "http",
    "country": "CA",
-   "anonymity": null,
-   "latency_ms": 6381,
+   "anonymity": "elite",
+   "latency_ms": 2646,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1797496869
+   "checked_at": 1797497167
   },
   {
    "ip": "54.39.158.138",
    "port": 3128,
-   "protocol": "https",
+   "protocol": "http",
    "country": "CA",
-   "anonymity": null,
-   "latency_ms": 6661,
+   "anonymity": "anonymous",
+   "latency_ms": 8602,
    "uptime": 83,
    "checks": 24,
-   "checked_at": 1797496869
-  },
-  {
-   "ip": "149.248.18.106",
-   "port": 1081,
-   "protocol": "socks5",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 7367,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797496869
-  },
-  {
-   "ip": "85.143.71.188",
-   "port": 10808,
-   "protocol": "socks5",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 8091,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1797496869
+   "checked_at": 1797497167
   }
  ]
 }
