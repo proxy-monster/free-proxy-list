@@ -2,45 +2,100 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797480662,
+ "updated_at": 1797480963,
  "mode": "checked",
  "filter": {
   "country": "AL"
  },
- "count": 3,
+ "count": 8,
  "proxies": [
   {
    "ip": "79.106.229.115",
    "port": 8989,
-   "protocol": "https",
+   "protocol": "http",
    "country": "AL",
    "anonymity": "transparent",
-   "latency_ms": 721,
+   "latency_ms": 252,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797480963
+  },
+  {
+   "ip": "80.78.74.66",
+   "port": 65530,
+   "protocol": "socks4",
+   "country": "AL",
+   "anonymity": "elite",
+   "latency_ms": 260,
    "uptime": 46,
    "checks": 24,
-   "checked_at": 1797480662
+   "checked_at": 1797480963
   },
   {
    "ip": "79.106.79.154",
    "port": 8989,
    "protocol": "https",
    "country": "AL",
-   "anonymity": null,
-   "latency_ms": 1319,
-   "uptime": 71,
+   "anonymity": "transparent",
+   "latency_ms": 950,
+   "uptime": 75,
    "checks": 24,
-   "checked_at": 1797480662
+   "checked_at": 1797480963
+  },
+  {
+   "ip": "109.236.45.95",
+   "port": 8989,
+   "protocol": "https",
+   "country": "AL",
+   "anonymity": "transparent",
+   "latency_ms": 1997,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1797480963
+  },
+  {
+   "ip": "185.196.182.22",
+   "port": 8080,
+   "protocol": "https",
+   "country": "AL",
+   "anonymity": null,
+   "latency_ms": 2121,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797480963
+  },
+  {
+   "ip": "80.78.78.106",
+   "port": 65530,
+   "protocol": "socks4",
+   "country": "AL",
+   "anonymity": "elite",
+   "latency_ms": 3319,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1797480963
+  },
+  {
+   "ip": "185.196.182.29",
+   "port": 8080,
+   "protocol": "https",
+   "country": "AL",
+   "anonymity": null,
+   "latency_ms": 3954,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797480963
   },
   {
    "ip": "77.242.21.133",
    "port": 8080,
-   "protocol": "http",
+   "protocol": "https",
    "country": "AL",
-   "anonymity": "transparent",
-   "latency_ms": 4187,
-   "uptime": 21,
+   "anonymity": null,
+   "latency_ms": 8031,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797480662
+   "checked_at": 1797480963
   }
  ]
 }
