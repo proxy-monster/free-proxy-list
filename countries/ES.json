@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797611780,
+ "updated_at": 1797612077,
  "mode": "checked",
  "filter": {
   "country": "ES"
  },
- "count": 5,
+ "count": 4,
  "proxies": [
   {
    "ip": "195.114.209.50",
@@ -15,10 +15,21 @@
    "protocol": "http",
    "country": "ES",
    "anonymity": "elite",
-   "latency_ms": 132,
+   "latency_ms": 148,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797611780
+   "checked_at": 1797612077
+  },
+  {
+   "ip": "57.128.231.218",
+   "port": 1000,
+   "protocol": "socks5",
+   "country": "ES",
+   "anonymity": "elite",
+   "latency_ms": 487,
+   "uptime": 100,
+   "checks": 4,
+   "checked_at": 1797612077
   },
   {
    "ip": "57.128.231.218",
@@ -26,43 +37,21 @@
    "protocol": "socks4",
    "country": "ES",
    "anonymity": "elite",
-   "latency_ms": 669,
+   "latency_ms": 557,
    "uptime": 100,
-   "checks": 3,
-   "checked_at": 1797611780
+   "checks": 4,
+   "checked_at": 1797612077
   },
   {
-   "ip": "57.128.231.218",
-   "port": 1000,
-   "protocol": "socks5",
+   "ip": "185.130.219.10",
+   "port": 4153,
+   "protocol": "socks4",
    "country": "ES",
    "anonymity": "elite",
-   "latency_ms": 1768,
-   "uptime": 100,
-   "checks": 3,
-   "checked_at": 1797611780
-  },
-  {
-   "ip": "45.13.185.217",
-   "port": 3128,
-   "protocol": "https",
-   "country": "ES",
-   "anonymity": "transparent",
-   "latency_ms": 7884,
-   "uptime": 46,
+   "latency_ms": 1403,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797611780
-  },
-  {
-   "ip": "45.150.33.190",
-   "port": 11080,
-   "protocol": "socks5",
-   "country": "ES",
-   "anonymity": "elite",
-   "latency_ms": 7933,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797611780
+   "checked_at": 1797612077
   }
  ]
 }
