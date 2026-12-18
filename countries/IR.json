@@ -2,23 +2,45 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797559869,
+ "updated_at": 1797560167,
  "mode": "checked",
  "filter": {
   "country": "IR"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "93.118.148.135",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "IR",
+   "anonymity": "elite",
+   "latency_ms": 690,
+   "uptime": 67,
+   "checks": 24,
+   "checked_at": 1797560167
+  },
   {
    "ip": "78.38.67.210",
    "port": 3636,
    "protocol": "socks4",
    "country": "IR",
    "anonymity": "elite",
-   "latency_ms": 701,
+   "latency_ms": 744,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1797559869
+   "checked_at": 1797560167
+  },
+  {
+   "ip": "78.39.253.49",
+   "port": 8080,
+   "protocol": "http",
+   "country": "IR",
+   "anonymity": "transparent",
+   "latency_ms": 2976,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797560167
   },
   {
    "ip": "81.91.157.133",
@@ -26,21 +48,32 @@
    "protocol": "socks4",
    "country": "IR",
    "anonymity": "elite",
-   "latency_ms": 873,
-   "uptime": 38,
+   "latency_ms": 4366,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797559869
+   "checked_at": 1797560167
   },
   {
-   "ip": "85.185.48.55",
-   "port": 1080,
-   "protocol": "socks5",
+   "ip": "188.136.154.199",
+   "port": 7060,
+   "protocol": "http",
    "country": "IR",
-   "anonymity": "elite",
-   "latency_ms": 1348,
+   "anonymity": "transparent",
+   "latency_ms": 6902,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797560167
+  },
+  {
+   "ip": "77.104.76.230",
+   "port": 9001,
+   "protocol": "http",
+   "country": "IR",
+   "anonymity": "transparent",
+   "latency_ms": 7401,
    "uptime": 25,
    "checks": 24,
-   "checked_at": 1797559869
+   "checked_at": 1797560167
   }
  ]
 }

@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797559869,
+ "updated_at": 1797560167,
  "mode": "checked",
  "filter": {
   "country": "NG"
@@ -10,15 +10,26 @@
  "count": 5,
  "proxies": [
   {
-   "ip": "154.113.198.17",
-   "port": 5678,
+   "ip": "102.36.231.77",
+   "port": 1080,
    "protocol": "socks4",
    "country": "NG",
    "anonymity": "elite",
-   "latency_ms": 1884,
-   "uptime": 17,
+   "latency_ms": 914,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797559869
+   "checked_at": 1797560167
+  },
+  {
+   "ip": "102.220.189.17",
+   "port": 8080,
+   "protocol": "https",
+   "country": "NG",
+   "anonymity": "transparent",
+   "latency_ms": 2770,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797560167
   },
   {
    "ip": "196.1.182.130",
@@ -26,10 +37,21 @@
    "protocol": "socks4",
    "country": "NG",
    "anonymity": "elite",
-   "latency_ms": 1897,
+   "latency_ms": 4903,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1797559869
+   "checked_at": 1797560167
+  },
+  {
+   "ip": "102.220.189.201",
+   "port": 8080,
+   "protocol": "https",
+   "country": "NG",
+   "anonymity": null,
+   "latency_ms": 5294,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797560167
   },
   {
    "ip": "102.134.19.170",
@@ -37,32 +59,10 @@
    "protocol": "http",
    "country": "NG",
    "anonymity": "transparent",
-   "latency_ms": 5798,
+   "latency_ms": 5515,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1797559869
-  },
-  {
-   "ip": "102.36.133.62",
-   "port": 8080,
-   "protocol": "http",
-   "country": "NG",
-   "anonymity": "transparent",
-   "latency_ms": 6354,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797559869
-  },
-  {
-   "ip": "155.93.96.210",
-   "port": 8080,
-   "protocol": "http",
-   "country": "NG",
-   "anonymity": "transparent",
-   "latency_ms": 7125,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1797559869
+   "checked_at": 1797560167
   }
  ]
 }
