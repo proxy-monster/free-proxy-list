@@ -2,23 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797574572,
+ "updated_at": 1797574869,
  "mode": "checked",
  "filter": {
   "country": "GB"
  },
- "count": 2,
+ "count": 7,
  "proxies": [
   {
-   "ip": "111.119.162.248",
-   "port": 10900,
-   "protocol": "http",
+   "ip": "57.128.249.250",
+   "port": 9052,
+   "protocol": "socks4",
    "country": "GB",
    "anonymity": "elite",
-   "latency_ms": 8153,
-   "uptime": 8,
+   "latency_ms": 389,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1797574572
+   "checked_at": 1797574869
+  },
+  {
+   "ip": "57.128.249.250",
+   "port": 9052,
+   "protocol": "socks5",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 472,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797574869
+  },
+  {
+   "ip": "157.90.113.23",
+   "port": 9052,
+   "protocol": "socks5",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 944,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1797574869
+  },
+  {
+   "ip": "157.90.113.23",
+   "port": 9052,
+   "protocol": "socks4",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 1512,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797574869
   },
   {
    "ip": "111.119.162.248",
@@ -26,10 +59,32 @@
    "protocol": "socks5",
    "country": "GB",
    "anonymity": "elite",
-   "latency_ms": 8513,
+   "latency_ms": 6766,
    "uptime": 8,
    "checks": 24,
-   "checked_at": 1797574572
+   "checked_at": 1797574869
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10900,
+   "protocol": "http",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 9287,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797574869
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10900,
+   "protocol": "socks4",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 9807,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797574869
   }
  ]
 }
