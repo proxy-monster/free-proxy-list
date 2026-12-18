@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797606977,
+ "updated_at": 1797607277,
  "mode": "checked",
  "filter": {
   "country": "IQ"
  },
- "count": 6,
+ "count": 4,
  "proxies": [
   {
-   "ip": "109.224.12.170",
-   "port": 52015,
+   "ip": "65.20.154.62",
+   "port": 28080,
+   "protocol": "https",
+   "country": "IQ",
+   "anonymity": "transparent",
+   "latency_ms": 683,
+   "uptime": 75,
+   "checks": 24,
+   "checked_at": 1797607277
+  },
+  {
+   "ip": "109.224.22.34",
+   "port": 51372,
    "protocol": "socks4",
    "country": "IQ",
    "anonymity": "elite",
-   "latency_ms": 464,
-   "uptime": 33,
+   "latency_ms": 1388,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797606977
+   "checked_at": 1797607277
   },
   {
    "ip": "62.201.233.59",
@@ -26,32 +37,10 @@
    "protocol": "socks4",
    "country": "IQ",
    "anonymity": "elite",
-   "latency_ms": 509,
+   "latency_ms": 1513,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1797606977
-  },
-  {
-   "ip": "65.20.154.62",
-   "port": 28080,
-   "protocol": "https",
-   "country": "IQ",
-   "anonymity": "transparent",
-   "latency_ms": 1481,
-   "uptime": 71,
-   "checks": 24,
-   "checked_at": 1797606977
-  },
-  {
-   "ip": "185.95.186.165",
-   "port": 48293,
-   "protocol": "socks4",
-   "country": "IQ",
-   "anonymity": "elite",
-   "latency_ms": 3593,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797606977
+   "checked_at": 1797607277
   },
   {
    "ip": "188.72.43.129",
@@ -59,21 +48,10 @@
    "protocol": "https",
    "country": "IQ",
    "anonymity": null,
-   "latency_ms": 4647,
+   "latency_ms": 5131,
    "uptime": 38,
    "checks": 24,
-   "checked_at": 1797606977
-  },
-  {
-   "ip": "185.166.24.221",
-   "port": 1981,
-   "protocol": "https",
-   "country": "IQ",
-   "anonymity": null,
-   "latency_ms": 6763,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797606977
+   "checked_at": 1797607277
   }
  ]
 }
