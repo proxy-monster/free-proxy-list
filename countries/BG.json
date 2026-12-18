@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797597971,
+ "updated_at": 1797598273,
  "mode": "checked",
  "filter": {
   "country": "BG"
  },
- "count": 6,
+ "count": 5,
  "proxies": [
   {
    "ip": "88.213.214.254",
@@ -15,32 +15,43 @@
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 421,
+   "latency_ms": 388,
    "uptime": 33,
    "checks": 24,
-   "checked_at": 1797597971
+   "checked_at": 1797598273
   },
   {
-   "ip": "109.160.97.49",
-   "port": 4145,
+   "ip": "195.151.240.233",
+   "port": 10808,
+   "protocol": "socks5",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 742,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1797598273
+  },
+  {
+   "ip": "195.151.240.233",
+   "port": 10808,
+   "protocol": "https",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 757,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1797598273
+  },
+  {
+   "ip": "212.50.19.150",
+   "port": 4153,
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 599,
-   "uptime": 25,
+   "latency_ms": 1224,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797597971
-  },
-  {
-   "ip": "79.110.118.15",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "BG",
-   "anonymity": "elite",
-   "latency_ms": 730,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797597971
+   "checked_at": 1797598273
   },
   {
    "ip": "213.149.156.87",
@@ -48,32 +59,10 @@
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 734,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797597971
-  },
-  {
-   "ip": "212.5.132.74",
-   "port": 5678,
-   "protocol": "socks4",
-   "country": "BG",
-   "anonymity": "elite",
-   "latency_ms": 1012,
+   "latency_ms": 3505,
    "uptime": 25,
    "checks": 24,
-   "checked_at": 1797597971
-  },
-  {
-   "ip": "85.187.224.21",
-   "port": 8080,
-   "protocol": "http",
-   "country": "BG",
-   "anonymity": "transparent",
-   "latency_ms": 9013,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797597971
+   "checked_at": 1797598273
   }
  ]
 }
