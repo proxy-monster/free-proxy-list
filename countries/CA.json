@@ -2,34 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797581476,
+ "updated_at": 1797581770,
  "mode": "checked",
  "filter": {
   "country": "CA"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
-  {
-   "ip": "54.39.158.138",
-   "port": 3128,
-   "protocol": "https",
-   "country": "CA",
-   "anonymity": "anonymous",
-   "latency_ms": 527,
-   "uptime": 54,
-   "checks": 24,
-   "checked_at": 1797581476
-  },
   {
    "ip": "51.79.71.106",
    "port": 8080,
    "protocol": "https",
    "country": "CA",
    "anonymity": "transparent",
-   "latency_ms": 756,
+   "latency_ms": 706,
    "uptime": 63,
    "checks": 24,
-   "checked_at": 1797581476
+   "checked_at": 1797581770
   },
   {
    "ip": "193.202.11.126",
@@ -37,32 +26,54 @@
    "protocol": "https",
    "country": "CA",
    "anonymity": "elite",
-   "latency_ms": 2856,
+   "latency_ms": 1444,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1797581476
+   "checked_at": 1797581770
+  },
+  {
+   "ip": "50.67.100.178",
+   "port": 8080,
+   "protocol": "socks4",
+   "country": "CA",
+   "anonymity": "elite",
+   "latency_ms": 1727,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797581770
   },
   {
    "ip": "209.97.204.2",
    "port": 8080,
    "protocol": "https",
    "country": "CA",
-   "anonymity": null,
-   "latency_ms": 4726,
-   "uptime": 21,
+   "anonymity": "transparent",
+   "latency_ms": 5383,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797581476
+   "checked_at": 1797581770
   },
   {
-   "ip": "70.38.101.182",
-   "port": 40000,
-   "protocol": "https",
+   "ip": "54.39.158.138",
+   "port": 3128,
+   "protocol": "http",
    "country": "CA",
-   "anonymity": null,
-   "latency_ms": 5364,
-   "uptime": 29,
+   "anonymity": "anonymous",
+   "latency_ms": 6251,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1797581476
+   "checked_at": 1797581770
+  },
+  {
+   "ip": "104.223.85.184",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "CA",
+   "anonymity": "elite",
+   "latency_ms": 7579,
+   "uptime": 4,
+   "checks": 24,
+   "checked_at": 1797581770
   }
  ]
 }
