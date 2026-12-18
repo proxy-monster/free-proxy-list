@@ -2,78 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797597669,
+ "updated_at": 1797597971,
  "mode": "checked",
  "filter": {
   "country": "PE"
  },
- "count": 6,
+ "count": 4,
  "proxies": [
   {
-   "ip": "8.242.96.170",
+   "ip": "38.252.215.196",
    "port": 999,
    "protocol": "http",
    "country": "PE",
    "anonymity": "transparent",
-   "latency_ms": 774,
-   "uptime": 8,
+   "latency_ms": 2504,
+   "uptime": 4,
    "checks": 24,
-   "checked_at": 1797597669
+   "checked_at": 1797597971
   },
   {
-   "ip": "200.62.236.154",
-   "port": 999,
-   "protocol": "http",
+   "ip": "190.43.92.37",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "PE",
-   "anonymity": "transparent",
-   "latency_ms": 990,
-   "uptime": 21,
+   "anonymity": "elite",
+   "latency_ms": 2542,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797597669
+   "checked_at": 1797597971
+  },
+  {
+   "ip": "138.99.176.161",
+   "port": 999,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": null,
+   "latency_ms": 5022,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797597971
   },
   {
    "ip": "201.230.121.86",
    "port": 999,
-   "protocol": "http",
-   "country": "PE",
-   "anonymity": "transparent",
-   "latency_ms": 4444,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797597669
-  },
-  {
-   "ip": "170.81.243.80",
-   "port": 999,
    "protocol": "https",
    "country": "PE",
    "anonymity": null,
-   "latency_ms": 4823,
-   "uptime": 4,
+   "latency_ms": 6097,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797597669
-  },
-  {
-   "ip": "38.226.245.127",
-   "port": 3128,
-   "protocol": "http",
-   "country": "PE",
-   "anonymity": "transparent",
-   "latency_ms": 6440,
-   "uptime": 75,
-   "checks": 24,
-   "checked_at": 1797597669
-  },
-  {
-   "ip": "209.14.109.213",
-   "port": 999,
-   "protocol": "https",
-   "country": "PE",
-   "anonymity": null,
-   "latency_ms": 8072,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797597669
+   "checked_at": 1797597971
   }
  ]
 }
