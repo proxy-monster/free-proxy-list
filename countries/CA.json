@@ -2,34 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797601566,
+ "updated_at": 1797601877,
  "mode": "checked",
  "filter": {
   "country": "CA"
  },
- "count": 5,
+ "count": 4,
  "proxies": [
-  {
-   "ip": "54.39.158.138",
-   "port": 3128,
-   "protocol": "https",
-   "country": "CA",
-   "anonymity": "anonymous",
-   "latency_ms": 500,
-   "uptime": 67,
-   "checks": 24,
-   "checked_at": 1797601566
-  },
   {
    "ip": "51.79.71.106",
    "port": 8080,
    "protocol": "https",
    "country": "CA",
    "anonymity": "transparent",
-   "latency_ms": 768,
+   "latency_ms": 753,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797601566
+   "checked_at": 1797601877
+  },
+  {
+   "ip": "193.202.11.126",
+   "port": 20000,
+   "protocol": "http",
+   "country": "CA",
+   "anonymity": "elite",
+   "latency_ms": 3332,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1797601877
   },
   {
    "ip": "38.188.49.154",
@@ -37,32 +37,21 @@
    "protocol": "socks5",
    "country": "CA",
    "anonymity": "elite",
-   "latency_ms": 6335,
-   "uptime": 8,
+   "latency_ms": 5458,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1797601566
+   "checked_at": 1797601877
   },
   {
-   "ip": "149.248.18.106",
-   "port": 1081,
-   "protocol": "socks4",
+   "ip": "54.39.158.138",
+   "port": 3128,
+   "protocol": "https",
    "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 6983,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797601566
-  },
-  {
-   "ip": "51.161.7.159",
-   "port": 9000,
-   "protocol": "http",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 7899,
+   "anonymity": null,
+   "latency_ms": 7388,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1797601566
+   "checked_at": 1797601877
   }
  ]
 }
