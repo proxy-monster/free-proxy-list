@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797569164,
+ "updated_at": 1797569475,
  "mode": "checked",
  "filter": {
   "country": "AL"
@@ -10,26 +10,26 @@
  "count": 2,
  "proxies": [
   {
-   "ip": "109.236.45.95",
-   "port": 8989,
-   "protocol": "https",
-   "country": "AL",
-   "anonymity": null,
-   "latency_ms": 463,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797569164
-  },
-  {
    "ip": "79.106.79.154",
    "port": 8989,
-   "protocol": "https",
+   "protocol": "http",
    "country": "AL",
    "anonymity": "transparent",
-   "latency_ms": 2074,
+   "latency_ms": 3854,
    "uptime": 83,
    "checks": 24,
-   "checked_at": 1797569164
+   "checked_at": 1797569475
+  },
+  {
+   "ip": "79.106.44.66",
+   "port": 2095,
+   "protocol": "http",
+   "country": "AL",
+   "anonymity": "transparent",
+   "latency_ms": 5911,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797569475
   }
  ]
 }
