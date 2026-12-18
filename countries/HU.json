@@ -2,34 +2,45 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797554468,
+ "updated_at": 1797554771,
  "mode": "checked",
  "filter": {
   "country": "HU"
  },
- "count": 6,
+ "count": 4,
  "proxies": [
+  {
+   "ip": "178.48.13.177",
+   "port": 80,
+   "protocol": "socks4",
+   "country": "HU",
+   "anonymity": "elite",
+   "latency_ms": 443,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1797554771
+  },
   {
    "ip": "94.21.0.246",
    "port": 1080,
    "protocol": "socks5",
    "country": "HU",
    "anonymity": "elite",
-   "latency_ms": 285,
-   "uptime": 29,
+   "latency_ms": 1344,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797554468
+   "checked_at": 1797554771
   },
   {
-   "ip": "46.107.230.122",
+   "ip": "80.98.239.126",
    "port": 1080,
-   "protocol": "socks4",
+   "protocol": "socks5",
    "country": "HU",
    "anonymity": "elite",
-   "latency_ms": 327,
-   "uptime": 38,
+   "latency_ms": 2462,
+   "uptime": 17,
    "checks": 24,
-   "checked_at": 1797554468
+   "checked_at": 1797554771
   },
   {
    "ip": "89.134.180.28",
@@ -37,43 +48,10 @@
    "protocol": "socks4",
    "country": "HU",
    "anonymity": "elite",
-   "latency_ms": 776,
+   "latency_ms": 2959,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1797554468
-  },
-  {
-   "ip": "89.134.180.227",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "HU",
-   "anonymity": "elite",
-   "latency_ms": 4106,
-   "uptime": 71,
-   "checks": 24,
-   "checked_at": 1797554468
-  },
-  {
-   "ip": "86.101.58.81",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "HU",
-   "anonymity": "elite",
-   "latency_ms": 4108,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797554468
-  },
-  {
-   "ip": "89.135.59.71",
-   "port": 8090,
-   "protocol": "https",
-   "country": "HU",
-   "anonymity": "transparent",
-   "latency_ms": 7318,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1797554468
+   "checked_at": 1797554771
   }
  ]
 }
