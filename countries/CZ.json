@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797552970,
+ "updated_at": 1797553270,
  "mode": "checked",
  "filter": {
   "country": "CZ"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
   {
-   "ip": "185.73.103.23",
-   "port": 3128,
-   "protocol": "http",
+   "ip": "176.62.237.107",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "CZ",
-   "anonymity": "transparent",
-   "latency_ms": 1785,
-   "uptime": 46,
+   "anonymity": "elite",
+   "latency_ms": 247,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797552970
+   "checked_at": 1797553270
+  },
+  {
+   "ip": "89.239.8.172",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "CZ",
+   "anonymity": "elite",
+   "latency_ms": 1332,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797553270
   },
   {
    "ip": "77.240.102.149",
@@ -26,32 +37,43 @@
    "protocol": "https",
    "country": "CZ",
    "anonymity": "transparent",
-   "latency_ms": 3063,
+   "latency_ms": 1460,
    "uptime": 63,
    "checks": 24,
-   "checked_at": 1797552970
+   "checked_at": 1797553270
   },
   {
-   "ip": "176.62.237.44",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "185.73.103.23",
+   "port": 3128,
+   "protocol": "http",
    "country": "CZ",
-   "anonymity": "elite",
-   "latency_ms": 3262,
-   "uptime": 33,
+   "anonymity": "transparent",
+   "latency_ms": 3819,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797552970
+   "checked_at": 1797553270
+  },
+  {
+   "ip": "85.207.11.133",
+   "port": 3128,
+   "protocol": "https",
+   "country": "CZ",
+   "anonymity": null,
+   "latency_ms": 5010,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797553270
   },
   {
    "ip": "188.119.98.126",
    "port": 9999,
-   "protocol": "https",
+   "protocol": "http",
    "country": "CZ",
-   "anonymity": null,
-   "latency_ms": 6132,
-   "uptime": 25,
+   "anonymity": "transparent",
+   "latency_ms": 7356,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1797552970
+   "checked_at": 1797553270
   }
  ]
 }
