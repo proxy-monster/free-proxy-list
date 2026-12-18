@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797615674,
+ "updated_at": 1797615975,
  "mode": "checked",
  "filter": {
   "country": "KR"
@@ -10,15 +10,26 @@
  "count": 5,
  "proxies": [
   {
+   "ip": "114.108.177.104",
+   "port": 60984,
+   "protocol": "socks4",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 1201,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797615975
+  },
+  {
    "ip": "8.213.151.128",
    "port": 3128,
    "protocol": "http",
    "country": "KR",
    "anonymity": "transparent",
-   "latency_ms": 1641,
+   "latency_ms": 1547,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797615674
+   "checked_at": 1797615975
   },
   {
    "ip": "183.106.215.208",
@@ -26,32 +37,10 @@
    "protocol": "socks4",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 1666,
+   "latency_ms": 2314,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1797615674
-  },
-  {
-   "ip": "115.139.106.254",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KR",
-   "anonymity": "elite",
-   "latency_ms": 1766,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1797615674
-  },
-  {
-   "ip": "183.106.215.208",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KR",
-   "anonymity": "elite",
-   "latency_ms": 1942,
-   "uptime": 75,
-   "checks": 24,
-   "checked_at": 1797615674
+   "checked_at": 1797615975
   },
   {
    "ip": "121.169.46.116",
@@ -59,10 +48,21 @@
    "protocol": "socks5",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 6545,
-   "uptime": 71,
+   "latency_ms": 6538,
+   "uptime": 75,
    "checks": 24,
-   "checked_at": 1797615674
+   "checked_at": 1797615975
+  },
+  {
+   "ip": "183.106.215.208",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 7943,
+   "uptime": 75,
+   "checks": 24,
+   "checked_at": 1797615975
   }
  ]
 }
