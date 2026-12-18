@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797603375,
+ "updated_at": 1797603668,
  "mode": "checked",
  "filter": {
   "country": "IQ"
  },
- "count": 2,
+ "count": 7,
  "proxies": [
   {
-   "ip": "65.20.154.62",
-   "port": 28080,
-   "protocol": "https",
+   "ip": "109.224.12.170",
+   "port": 52015,
+   "protocol": "socks4",
    "country": "IQ",
-   "anonymity": "transparent",
-   "latency_ms": 4229,
-   "uptime": 58,
+   "anonymity": "elite",
+   "latency_ms": 471,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797603375
+   "checked_at": 1797603668
+  },
+  {
+   "ip": "62.201.233.59",
+   "port": 4145,
+   "protocol": "socks4",
+   "country": "IQ",
+   "anonymity": "elite",
+   "latency_ms": 502,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797603668
   },
   {
    "ip": "62.201.212.198",
@@ -26,10 +37,54 @@
    "protocol": "socks4",
    "country": "IQ",
    "anonymity": "elite",
-   "latency_ms": 5107,
+   "latency_ms": 1114,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797603668
+  },
+  {
+   "ip": "65.20.154.62",
+   "port": 28080,
+   "protocol": "http",
+   "country": "IQ",
+   "anonymity": "transparent",
+   "latency_ms": 2543,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1797603668
+  },
+  {
+   "ip": "185.95.186.140",
+   "port": 8080,
+   "protocol": "http",
+   "country": "IQ",
+   "anonymity": "transparent",
+   "latency_ms": 3412,
+   "uptime": 4,
+   "checks": 24,
+   "checked_at": 1797603668
+  },
+  {
+   "ip": "31.24.252.97",
+   "port": 8080,
+   "protocol": "http",
+   "country": "IQ",
+   "anonymity": "transparent",
+   "latency_ms": 4202,
    "uptime": 29,
    "checks": 24,
-   "checked_at": 1797603375
+   "checked_at": 1797603668
+  },
+  {
+   "ip": "62.201.217.194",
+   "port": 8080,
+   "protocol": "http",
+   "country": "IQ",
+   "anonymity": "transparent",
+   "latency_ms": 6400,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797603668
   }
  ]
 }

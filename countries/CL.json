@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797603375,
+ "updated_at": 1797603668,
  "mode": "checked",
  "filter": {
   "country": "CL"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "45.225.205.224",
-   "port": 999,
-   "protocol": "http",
+   "ip": "152.231.81.19",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "CL",
-   "anonymity": "transparent",
-   "latency_ms": 2977,
-   "uptime": 8,
+   "anonymity": "elite",
+   "latency_ms": 1153,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797603375
+   "checked_at": 1797603668
   },
   {
-   "ip": "200.39.139.65",
-   "port": 999,
+   "ip": "190.93.229.49",
+   "port": 18080,
    "protocol": "https",
    "country": "CL",
-   "anonymity": "transparent",
-   "latency_ms": 3770,
-   "uptime": 38,
+   "anonymity": null,
+   "latency_ms": 5003,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797603375
+   "checked_at": 1797603668
   },
   {
-   "ip": "45.225.207.163",
+   "ip": "45.180.26.1",
    "port": 999,
    "protocol": "http",
    "country": "CL",
    "anonymity": "transparent",
-   "latency_ms": 3888,
-   "uptime": 8,
+   "latency_ms": 5160,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797603375
+   "checked_at": 1797603668
   },
   {
-   "ip": "45.181.123.185",
+   "ip": "167.249.29.218",
    "port": 999,
    "protocol": "https",
    "country": "CL",
    "anonymity": null,
-   "latency_ms": 5389,
-   "uptime": 21,
+   "latency_ms": 5283,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797603375
+   "checked_at": 1797603668
+  },
+  {
+   "ip": "45.4.2.24",
+   "port": 999,
+   "protocol": "https",
+   "country": "CL",
+   "anonymity": null,
+   "latency_ms": 8501,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797603668
   }
  ]
 }
