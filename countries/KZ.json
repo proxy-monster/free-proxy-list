@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797631279,
+ "updated_at": 1797631575,
  "mode": "checked",
  "filter": {
   "country": "KZ"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
    "ip": "95.182.107.210",
@@ -15,10 +15,21 @@
    "protocol": "socks4",
    "country": "KZ",
    "anonymity": "elite",
-   "latency_ms": 522,
+   "latency_ms": 532,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1797631279
+   "checked_at": 1797631575
+  },
+  {
+   "ip": "109.248.131.121",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "KZ",
+   "anonymity": "elite",
+   "latency_ms": 564,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797631575
   },
   {
    "ip": "194.58.42.230",
@@ -26,32 +37,32 @@
    "protocol": "https",
    "country": "KZ",
    "anonymity": "transparent",
-   "latency_ms": 896,
-   "uptime": 29,
+   "latency_ms": 915,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797631279
+   "checked_at": 1797631575
   },
   {
-   "ip": "37.151.124.210",
+   "ip": "91.224.74.107",
    "port": 3128,
-   "protocol": "http",
+   "protocol": "https",
    "country": "KZ",
-   "anonymity": "elite",
-   "latency_ms": 4272,
-   "uptime": 17,
+   "anonymity": null,
+   "latency_ms": 4428,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1797631279
+   "checked_at": 1797631575
   },
   {
-   "ip": "37.221.202.30",
+   "ip": "91.185.20.162",
    "port": 8080,
    "protocol": "https",
    "country": "KZ",
    "anonymity": null,
-   "latency_ms": 4710,
-   "uptime": 29,
+   "latency_ms": 5201,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797631279
+   "checked_at": 1797631575
   }
  ]
 }
