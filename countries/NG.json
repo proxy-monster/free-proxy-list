@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797590771,
+ "updated_at": 1797591075,
  "mode": "checked",
  "filter": {
   "country": "NG"
@@ -10,15 +10,48 @@
  "count": 5,
  "proxies": [
   {
+   "ip": "102.69.146.59",
+   "port": 7080,
+   "protocol": "socks5",
+   "country": "NG",
+   "anonymity": "elite",
+   "latency_ms": 1381,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797591075
+  },
+  {
+   "ip": "102.220.189.17",
+   "port": 8080,
+   "protocol": "https",
+   "country": "NG",
+   "anonymity": null,
+   "latency_ms": 3760,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797591075
+  },
+  {
    "ip": "197.156.240.66",
    "port": 5678,
    "protocol": "socks4",
    "country": "NG",
    "anonymity": "elite",
-   "latency_ms": 2081,
-   "uptime": 75,
+   "latency_ms": 5040,
+   "uptime": 79,
    "checks": 24,
-   "checked_at": 1797590771
+   "checked_at": 1797591075
+  },
+  {
+   "ip": "41.203.76.166",
+   "port": 8080,
+   "protocol": "https",
+   "country": "NG",
+   "anonymity": null,
+   "latency_ms": 6686,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797591075
   },
   {
    "ip": "102.220.189.201",
@@ -26,43 +59,10 @@
    "protocol": "http",
    "country": "NG",
    "anonymity": "transparent",
-   "latency_ms": 2980,
+   "latency_ms": 7066,
    "uptime": 17,
    "checks": 24,
-   "checked_at": 1797590771
-  },
-  {
-   "ip": "102.220.189.17",
-   "port": 8080,
-   "protocol": "http",
-   "country": "NG",
-   "anonymity": "transparent",
-   "latency_ms": 3964,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797590771
-  },
-  {
-   "ip": "102.69.146.59",
-   "port": 7080,
-   "protocol": "socks5",
-   "country": "NG",
-   "anonymity": "elite",
-   "latency_ms": 4528,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797590771
-  },
-  {
-   "ip": "129.222.204.27",
-   "port": 10000,
-   "protocol": "http",
-   "country": "NG",
-   "anonymity": "transparent",
-   "latency_ms": 5247,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797590771
+   "checked_at": 1797591075
   }
  ]
 }
