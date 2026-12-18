@@ -2,56 +2,78 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797608177,
+ "updated_at": 1797608476,
  "mode": "checked",
  "filter": {
   "country": "MN"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
-  {
-   "ip": "202.131.235.138",
-   "port": 4153,
-   "protocol": "socks4",
-   "country": "MN",
-   "anonymity": "elite",
-   "latency_ms": 1050,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797608177
-  },
   {
    "ip": "49.0.156.20",
    "port": 32000,
    "protocol": "socks4",
    "country": "MN",
    "anonymity": "elite",
-   "latency_ms": 1107,
-   "uptime": 38,
+   "latency_ms": 1696,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797608177
+   "checked_at": 1797608476
+  },
+  {
+   "ip": "43.242.241.47",
+   "port": 8080,
+   "protocol": "http",
+   "country": "MN",
+   "anonymity": "transparent",
+   "latency_ms": 1838,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797608476
+  },
+  {
+   "ip": "202.21.115.178",
+   "port": 8080,
+   "protocol": "http",
+   "country": "MN",
+   "anonymity": "transparent",
+   "latency_ms": 3919,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797608476
   },
   {
    "ip": "202.179.2.250",
    "port": 8080,
-   "protocol": "https",
+   "protocol": "http",
    "country": "MN",
    "anonymity": "transparent",
-   "latency_ms": 4633,
-   "uptime": 25,
+   "latency_ms": 4042,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1797608177
+   "checked_at": 1797608476
+  },
+  {
+   "ip": "203.174.26.129",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "MN",
+   "anonymity": "elite",
+   "latency_ms": 4111,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797608476
   },
   {
    "ip": "103.11.193.67",
    "port": 8080,
    "protocol": "https",
    "country": "MN",
-   "anonymity": "transparent",
-   "latency_ms": 5628,
-   "uptime": 33,
+   "anonymity": null,
+   "latency_ms": 5646,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797608177
+   "checked_at": 1797608476
   }
  ]
 }
