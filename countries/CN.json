@@ -2,23 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797595879,
+ "updated_at": 1797596167,
  "mode": "checked",
  "filter": {
   "country": "CN"
  },
- "count": 4,
+ "count": 7,
  "proxies": [
   {
-   "ip": "54.222.174.194",
-   "port": 80,
+   "ip": "39.106.170.168",
+   "port": 8080,
    "protocol": "http",
    "country": "CN",
    "anonymity": "elite",
-   "latency_ms": 1004,
-   "uptime": 92,
+   "latency_ms": 840,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1797595879
+   "checked_at": 1797596167
   },
   {
    "ip": "139.227.221.198",
@@ -26,10 +26,21 @@
    "protocol": "http",
    "country": "CN",
    "anonymity": "elite",
-   "latency_ms": 1031,
+   "latency_ms": 850,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797595879
+   "checked_at": 1797596167
+  },
+  {
+   "ip": "8.130.52.254",
+   "port": 21056,
+   "protocol": "http",
+   "country": "CN",
+   "anonymity": "anonymous",
+   "latency_ms": 1093,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797596167
   },
   {
    "ip": "119.51.65.228",
@@ -37,10 +48,10 @@
    "protocol": "http",
    "country": "CN",
    "anonymity": "elite",
-   "latency_ms": 1561,
+   "latency_ms": 1568,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797595879
+   "checked_at": 1797596167
   },
   {
    "ip": "153.0.171.163",
@@ -48,10 +59,32 @@
    "protocol": "http",
    "country": "CN",
    "anonymity": "elite",
-   "latency_ms": 2035,
+   "latency_ms": 1977,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797595879
+   "checked_at": 1797596167
+  },
+  {
+   "ip": "106.14.104.209",
+   "port": 8080,
+   "protocol": "http",
+   "country": "CN",
+   "anonymity": "elite",
+   "latency_ms": 6702,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797596167
+  },
+  {
+   "ip": "111.201.101.131",
+   "port": 8888,
+   "protocol": "https",
+   "country": "CN",
+   "anonymity": null,
+   "latency_ms": 7226,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797596167
   }
  ]
 }
