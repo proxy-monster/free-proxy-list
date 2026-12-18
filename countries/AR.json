@@ -2,23 +2,45 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797596771,
+ "updated_at": 1797597077,
  "mode": "checked",
  "filter": {
   "country": "AR"
  },
- "count": 12,
+ "count": 8,
  "proxies": [
   {
-   "ip": "190.122.144.23",
-   "port": 5678,
+   "ip": "198.12.33.248",
+   "port": 1080,
    "protocol": "socks4",
    "country": "AR",
    "anonymity": "elite",
-   "latency_ms": 932,
-   "uptime": 46,
+   "latency_ms": 1002,
+   "uptime": 82,
+   "checks": 17,
+   "checked_at": 1797597077
+  },
+  {
+   "ip": "200.16.211.68",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "AR",
+   "anonymity": "elite",
+   "latency_ms": 1103,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797596771
+   "checked_at": 1797597077
+  },
+  {
+   "ip": "168.196.24.29",
+   "port": 60606,
+   "protocol": "socks4",
+   "country": "AR",
+   "anonymity": "elite",
+   "latency_ms": 1501,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797597077
   },
   {
    "ip": "200.16.211.78",
@@ -26,76 +48,32 @@
    "protocol": "socks4",
    "country": "AR",
    "anonymity": "elite",
-   "latency_ms": 2144,
-   "uptime": 38,
+   "latency_ms": 2176,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797596771
+   "checked_at": 1797597077
   },
   {
-   "ip": "198.12.33.248",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "AR",
-   "anonymity": "elite",
-   "latency_ms": 2255,
-   "uptime": 81,
-   "checks": 16,
-   "checked_at": 1797596771
-  },
-  {
-   "ip": "190.120.185.8",
-   "port": 999,
-   "protocol": "http",
-   "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 2882,
-   "uptime": 4,
-   "checks": 24,
-   "checked_at": 1797596771
-  },
-  {
-   "ip": "181.209.106.74",
-   "port": 8080,
-   "protocol": "http",
-   "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 3415,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797596771
-  },
-  {
-   "ip": "190.122.91.130",
+   "ip": "190.123.83.137",
    "port": 999,
    "protocol": "https",
    "country": "AR",
-   "anonymity": null,
-   "latency_ms": 3803,
-   "uptime": 17,
+   "anonymity": "transparent",
+   "latency_ms": 3962,
+   "uptime": 92,
    "checks": 24,
-   "checked_at": 1797596771
+   "checked_at": 1797597077
   },
   {
-   "ip": "152.169.106.145",
-   "port": 8080,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": null,
-   "latency_ms": 4093,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797596771
-  },
-  {
-   "ip": "181.209.98.106",
-   "port": 1080,
+   "ip": "190.220.25.42",
+   "port": 4153,
    "protocol": "socks4",
    "country": "AR",
    "anonymity": "elite",
-   "latency_ms": 4211,
-   "uptime": 33,
+   "latency_ms": 4170,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1797596771
+   "checked_at": 1797597077
   },
   {
    "ip": "200.70.35.2",
@@ -103,43 +81,21 @@
    "protocol": "http",
    "country": "AR",
    "anonymity": "transparent",
-   "latency_ms": 7120,
+   "latency_ms": 5712,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1797596771
+   "checked_at": 1797597077
   },
   {
-   "ip": "181.209.125.237",
-   "port": 999,
-   "protocol": "http",
-   "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 7304,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797596771
-  },
-  {
-   "ip": "45.172.142.186",
+   "ip": "181.209.78.78",
    "port": 999,
    "protocol": "https",
    "country": "AR",
    "anonymity": null,
-   "latency_ms": 7541,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797596771
-  },
-  {
-   "ip": "181.209.108.218",
-   "port": 999,
-   "protocol": "http",
-   "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 9656,
+   "latency_ms": 6264,
    "uptime": 17,
    "checks": 24,
-   "checked_at": 1797596771
+   "checked_at": 1797597077
   }
  ]
 }
