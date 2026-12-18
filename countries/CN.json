@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797591675,
+ "updated_at": 1797591975,
  "mode": "checked",
  "filter": {
   "country": "CN"
  },
- "count": 9,
+ "count": 12,
  "proxies": [
+  {
+   "ip": "153.0.171.163",
+   "port": 8085,
+   "protocol": "http",
+   "country": "CN",
+   "anonymity": "elite",
+   "latency_ms": 771,
+   "uptime": 100,
+   "checks": 24,
+   "checked_at": 1797591975
+  },
   {
    "ip": "8.130.52.254",
    "port": 21056,
    "protocol": "http",
    "country": "CN",
    "anonymity": "anonymous",
-   "latency_ms": 750,
-   "uptime": 21,
+   "latency_ms": 853,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797591675
+   "checked_at": 1797591975
   },
   {
    "ip": "139.227.221.198",
@@ -26,21 +37,10 @@
    "protocol": "http",
    "country": "CN",
    "anonymity": "elite",
-   "latency_ms": 827,
+   "latency_ms": 880,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797591675
-  },
-  {
-   "ip": "153.0.171.163",
-   "port": 8085,
-   "protocol": "http",
-   "country": "CN",
-   "anonymity": "elite",
-   "latency_ms": 914,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1797591675
+   "checked_at": 1797591975
   },
   {
    "ip": "54.222.174.194",
@@ -48,21 +48,10 @@
    "protocol": "http",
    "country": "CN",
    "anonymity": "elite",
-   "latency_ms": 940,
+   "latency_ms": 938,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797591675
-  },
-  {
-   "ip": "113.57.120.47",
-   "port": 5200,
-   "protocol": "http",
-   "country": "CN",
-   "anonymity": "elite",
-   "latency_ms": 957,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797591675
+   "checked_at": 1797591975
   },
   {
    "ip": "119.51.65.228",
@@ -70,43 +59,87 @@
    "protocol": "http",
    "country": "CN",
    "anonymity": "elite",
-   "latency_ms": 1538,
+   "latency_ms": 1392,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797591675
+   "checked_at": 1797591975
+  },
+  {
+   "ip": "36.111.33.167",
+   "port": 13128,
+   "protocol": "https",
+   "country": "CN",
+   "anonymity": null,
+   "latency_ms": 1846,
+   "uptime": 18,
+   "checks": 17,
+   "checked_at": 1797591975
+  },
+  {
+   "ip": "27.115.33.94",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "CN",
+   "anonymity": "elite",
+   "latency_ms": 2242,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797591975
   },
   {
    "ip": "223.70.245.73",
    "port": 3128,
    "protocol": "https",
    "country": "CN",
-   "anonymity": null,
-   "latency_ms": 4197,
-   "uptime": 17,
+   "anonymity": "anonymous",
+   "latency_ms": 2285,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797591675
+   "checked_at": 1797591975
   },
   {
-   "ip": "114.244.213.240",
-   "port": 8888,
+   "ip": "59.36.239.108",
+   "port": 21133,
    "protocol": "https",
    "country": "CN",
    "anonymity": null,
-   "latency_ms": 4463,
-   "uptime": 38,
+   "latency_ms": 2937,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797591675
+   "checked_at": 1797591975
   },
   {
-   "ip": "106.14.104.209",
-   "port": 8080,
-   "protocol": "http",
+   "ip": "183.6.57.161",
+   "port": 5678,
+   "protocol": "socks4",
    "country": "CN",
    "anonymity": "elite",
-   "latency_ms": 6652,
-   "uptime": 58,
+   "latency_ms": 4164,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797591675
+   "checked_at": 1797591975
+  },
+  {
+   "ip": "221.225.48.114",
+   "port": 8989,
+   "protocol": "socks5",
+   "country": "CN",
+   "anonymity": "elite",
+   "latency_ms": 5275,
+   "uptime": 4,
+   "checks": 24,
+   "checked_at": 1797591975
+  },
+  {
+   "ip": "221.225.48.81",
+   "port": 8989,
+   "protocol": "socks5",
+   "country": "CN",
+   "anonymity": "elite",
+   "latency_ms": 7896,
+   "uptime": 4,
+   "checks": 24,
+   "checked_at": 1797591975
   }
  ]
 }
