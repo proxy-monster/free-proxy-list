@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797594075,
+ "updated_at": 1797594368,
  "mode": "checked",
  "filter": {
   "country": "KR"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
   {
    "ip": "8.213.151.128",
@@ -15,21 +15,21 @@
    "protocol": "http",
    "country": "KR",
    "anonymity": "transparent",
-   "latency_ms": 1681,
+   "latency_ms": 1643,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797594075
+   "checked_at": 1797594368
   },
   {
-   "ip": "183.106.215.208",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "167.99.3.26",
+   "port": 5768,
+   "protocol": "https",
    "country": "KR",
-   "anonymity": "elite",
-   "latency_ms": 1906,
-   "uptime": 79,
+   "anonymity": null,
+   "latency_ms": 2092,
+   "uptime": 4,
    "checks": 24,
-   "checked_at": 1797594075
+   "checked_at": 1797594368
   },
   {
    "ip": "183.106.215.208",
@@ -37,21 +37,43 @@
    "protocol": "socks5",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 2452,
+   "latency_ms": 3145,
    "uptime": 83,
    "checks": 24,
-   "checked_at": 1797594075
+   "checked_at": 1797594368
   },
   {
-   "ip": "112.186.12.207",
-   "port": 3128,
+   "ip": "220.81.123.23",
+   "port": 48678,
    "protocol": "https",
    "country": "KR",
    "anonymity": null,
-   "latency_ms": 5720,
-   "uptime": 8,
+   "latency_ms": 5476,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797594075
+   "checked_at": 1797594368
+  },
+  {
+   "ip": "43.108.108.171",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 6558,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797594368
+  },
+  {
+   "ip": "43.108.108.171",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 7182,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797594368
   }
  ]
 }
