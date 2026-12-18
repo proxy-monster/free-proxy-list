@@ -2,45 +2,78 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797561068,
+ "updated_at": 1797561373,
  "mode": "checked",
  "filter": {
   "country": "BG"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
   {
-   "ip": "212.5.132.74",
-   "port": 5678,
+   "ip": "91.92.80.199",
+   "port": 4145,
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 390,
-   "uptime": 63,
+   "latency_ms": 266,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797561068
+   "checked_at": 1797561373
   },
   {
    "ip": "79.110.118.15",
+   "port": 8085,
+   "protocol": "https",
+   "country": "BG",
+   "anonymity": "transparent",
+   "latency_ms": 768,
+   "uptime": 4,
+   "checks": 24,
+   "checked_at": 1797561373
+  },
+  {
+   "ip": "217.145.94.124",
    "port": 1080,
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 461,
+   "latency_ms": 2027,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797561373
+  },
+  {
+   "ip": "212.50.19.150",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 3211,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1797561068
+   "checked_at": 1797561373
   },
   {
    "ip": "213.169.33.12",
    "port": 8001,
    "protocol": "https",
    "country": "BG",
-   "anonymity": "transparent",
-   "latency_ms": 9891,
-   "uptime": 46,
+   "anonymity": null,
+   "latency_ms": 4385,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1797561068
+   "checked_at": 1797561373
+  },
+  {
+   "ip": "85.187.224.21",
+   "port": 8080,
+   "protocol": "https",
+   "country": "BG",
+   "anonymity": "transparent",
+   "latency_ms": 4507,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797561373
   }
  ]
 }
