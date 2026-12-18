@@ -2,45 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797627378,
+ "updated_at": 1797627676,
  "mode": "checked",
  "filter": {
   "country": "GB"
  },
- "count": 6,
+ "count": 5,
  "proxies": [
   {
    "ip": "57.128.249.250",
    "port": 9052,
-   "protocol": "socks4",
+   "protocol": "socks5",
    "country": "GB",
    "anonymity": "elite",
-   "latency_ms": 485,
+   "latency_ms": 566,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1797627378
+   "checked_at": 1797627676
   },
   {
    "ip": "57.128.249.250",
    "port": 9052,
-   "protocol": "socks5",
+   "protocol": "socks4",
    "country": "GB",
    "anonymity": "elite",
-   "latency_ms": 504,
+   "latency_ms": 804,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1797627378
+   "checked_at": 1797627676
   },
   {
    "ip": "167.99.3.26",
-   "port": 5256,
+   "port": 5078,
    "protocol": "socks4",
    "country": "GB",
    "anonymity": "elite",
-   "latency_ms": 927,
-   "uptime": 17,
+   "latency_ms": 908,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1797627378
+   "checked_at": 1797627676
+  },
+  {
+   "ip": "138.124.125.198",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 1276,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797627676
   },
   {
    "ip": "5.78.181.0",
@@ -48,32 +59,10 @@
    "protocol": "socks5",
    "country": "GB",
    "anonymity": "elite",
-   "latency_ms": 2387,
+   "latency_ms": 4339,
    "uptime": 46,
    "checks": 24,
-   "checked_at": 1797627378
-  },
-  {
-   "ip": "34.105.252.3",
-   "port": 3128,
-   "protocol": "https",
-   "country": "GB",
-   "anonymity": null,
-   "latency_ms": 2933,
-   "uptime": 58,
-   "checks": 24,
-   "checked_at": 1797627378
-  },
-  {
-   "ip": "5.78.181.0",
-   "port": 9052,
-   "protocol": "socks4",
-   "country": "GB",
-   "anonymity": "elite",
-   "latency_ms": 2957,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797627378
+   "checked_at": 1797627676
   }
  ]
 }
