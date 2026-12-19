@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797679359,
+ "updated_at": 1797679671,
  "mode": "checked",
  "filter": {
   "country": "PE"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "200.62.236.154",
-   "port": 999,
-   "protocol": "http",
+   "ip": "190.235.208.79",
+   "port": 8081,
+   "protocol": "https",
    "country": "PE",
    "anonymity": "transparent",
-   "latency_ms": 2183,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797679359
+   "latency_ms": 1339,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1797679671
   },
   {
-   "ip": "38.158.83.161",
+   "ip": "209.14.108.104",
    "port": 999,
    "protocol": "https",
    "country": "PE",
    "anonymity": null,
-   "latency_ms": 2212,
-   "uptime": 29,
+   "latency_ms": 2462,
+   "uptime": 17,
    "checks": 24,
-   "checked_at": 1797679359
+   "checked_at": 1797679671
   },
   {
    "ip": "190.235.208.79",
    "port": 8080,
-   "protocol": "https",
+   "protocol": "http",
    "country": "PE",
-   "anonymity": null,
-   "latency_ms": 2460,
-   "uptime": 67,
-   "checks": 15,
-   "checked_at": 1797679359
+   "anonymity": "transparent",
+   "latency_ms": 3948,
+   "uptime": 69,
+   "checks": 16,
+   "checked_at": 1797679671
   },
   {
-   "ip": "38.172.130.174",
+   "ip": "177.53.153.168",
    "port": 999,
    "protocol": "http",
    "country": "PE",
    "anonymity": "transparent",
-   "latency_ms": 8286,
-   "uptime": 33,
+   "latency_ms": 6414,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797679359
+   "checked_at": 1797679671
+  },
+  {
+   "ip": "177.53.155.31",
+   "port": 999,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": null,
+   "latency_ms": 8535,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797679671
   }
  ]
 }
