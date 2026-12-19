@@ -2,34 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797680532,
+ "updated_at": 1797680876,
  "mode": "checked",
  "filter": {
   "country": "VN"
  },
- "count": 13,
+ "count": 10,
  "proxies": [
-  {
-   "ip": "116.100.217.239",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "VN",
-   "anonymity": "elite",
-   "latency_ms": 874,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1797680532
-  },
   {
    "ip": "103.161.16.194",
    "port": 60099,
    "protocol": "https",
    "country": "VN",
    "anonymity": null,
-   "latency_ms": 1264,
+   "latency_ms": 1060,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797680532
+   "checked_at": 1797680876
+  },
+  {
+   "ip": "171.248.214.80",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "VN",
+   "anonymity": "elite",
+   "latency_ms": 1075,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797680876
   },
   {
    "ip": "103.82.39.87",
@@ -37,10 +37,10 @@
    "protocol": "https",
    "country": "VN",
    "anonymity": null,
-   "latency_ms": 1303,
+   "latency_ms": 1082,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1797680532
+   "checked_at": 1797680876
   },
   {
    "ip": "42.96.12.16",
@@ -48,10 +48,10 @@
    "protocol": "https",
    "country": "VN",
    "anonymity": null,
-   "latency_ms": 1423,
+   "latency_ms": 1541,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1797680532
+   "checked_at": 1797680876
   },
   {
    "ip": "130.94.5.153",
@@ -59,98 +59,65 @@
    "protocol": "socks5",
    "country": "VN",
    "anonymity": "elite",
-   "latency_ms": 1550,
-   "uptime": 50,
-   "checks": 6,
-   "checked_at": 1797680532
+   "latency_ms": 1636,
+   "uptime": 57,
+   "checks": 7,
+   "checked_at": 1797680876
   },
   {
    "ip": "222.252.49.24",
    "port": 3128,
+   "protocol": "https",
+   "country": "VN",
+   "anonymity": "transparent",
+   "latency_ms": 1660,
+   "uptime": 96,
+   "checks": 24,
+   "checked_at": 1797680876
+  },
+  {
+   "ip": "113.161.185.160",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "VN",
+   "anonymity": "elite",
+   "latency_ms": 2048,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797680876
+  },
+  {
+   "ip": "1.52.221.82",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "VN",
+   "anonymity": "elite",
+   "latency_ms": 3175,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797680876
+  },
+  {
+   "ip": "14.241.241.185",
+   "port": 4145,
+   "protocol": "socks4",
+   "country": "VN",
+   "anonymity": "elite",
+   "latency_ms": 3981,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797680876
+  },
+  {
+   "ip": "115.77.59.72",
+   "port": 8080,
    "protocol": "http",
    "country": "VN",
    "anonymity": "transparent",
-   "latency_ms": 1645,
-   "uptime": 96,
+   "latency_ms": 6137,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797680532
-  },
-  {
-   "ip": "103.82.39.87",
-   "port": 5004,
-   "protocol": "https",
-   "country": "VN",
-   "anonymity": null,
-   "latency_ms": 1836,
-   "uptime": 54,
-   "checks": 24,
-   "checked_at": 1797680532
-  },
-  {
-   "ip": "171.242.14.54",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "VN",
-   "anonymity": "elite",
-   "latency_ms": 2086,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797680532
-  },
-  {
-   "ip": "118.70.211.121",
-   "port": 60606,
-   "protocol": "socks4",
-   "country": "VN",
-   "anonymity": "elite",
-   "latency_ms": 2196,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797680532
-  },
-  {
-   "ip": "27.65.255.66",
-   "port": 3128,
-   "protocol": "https",
-   "country": "VN",
-   "anonymity": null,
-   "latency_ms": 3323,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797680532
-  },
-  {
-   "ip": "171.249.163.170",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "VN",
-   "anonymity": "elite",
-   "latency_ms": 4190,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797680532
-  },
-  {
-   "ip": "27.72.122.228",
-   "port": 51067,
-   "protocol": "socks4",
-   "country": "VN",
-   "anonymity": "elite",
-   "latency_ms": 4200,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797680532
-  },
-  {
-   "ip": "117.6.249.98",
-   "port": 8080,
-   "protocol": "https",
-   "country": "VN",
-   "anonymity": null,
-   "latency_ms": 4752,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1797680532
+   "checked_at": 1797680876
   }
  ]
 }
