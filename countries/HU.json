@@ -2,34 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797673681,
+ "updated_at": 1797673990,
  "mode": "checked",
  "filter": {
   "country": "HU"
  },
- "count": 6,
+ "count": 5,
  "proxies": [
+  {
+   "ip": "89.134.180.227",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "HU",
+   "anonymity": "elite",
+   "latency_ms": 389,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1797673990
+  },
   {
    "ip": "178.48.13.177",
    "port": 80,
    "protocol": "socks4",
    "country": "HU",
    "anonymity": "elite",
-   "latency_ms": 469,
+   "latency_ms": 419,
    "uptime": 29,
    "checks": 24,
-   "checked_at": 1797673681
+   "checked_at": 1797673990
   },
   {
-   "ip": "185.47.162.118",
+   "ip": "185.174.17.62",
    "port": 1080,
    "protocol": "socks5",
    "country": "HU",
    "anonymity": "elite",
-   "latency_ms": 614,
-   "uptime": 21,
+   "latency_ms": 575,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1797673681
+   "checked_at": 1797673990
+  },
+  {
+   "ip": "89.134.180.28",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "HU",
+   "anonymity": "elite",
+   "latency_ms": 1343,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1797673990
   },
   {
    "ip": "91.82.46.156",
@@ -37,43 +59,10 @@
    "protocol": "socks4",
    "country": "HU",
    "anonymity": "elite",
-   "latency_ms": 772,
+   "latency_ms": 3682,
    "uptime": 38,
    "checks": 24,
-   "checked_at": 1797673681
-  },
-  {
-   "ip": "80.98.239.126",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "HU",
-   "anonymity": "elite",
-   "latency_ms": 1491,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797673681
-  },
-  {
-   "ip": "89.134.180.227",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "HU",
-   "anonymity": "elite",
-   "latency_ms": 2310,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797673681
-  },
-  {
-   "ip": "89.132.170.211",
-   "port": 4145,
-   "protocol": "socks4",
-   "country": "HU",
-   "anonymity": "elite",
-   "latency_ms": 3339,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797673681
+   "checked_at": 1797673990
   }
  ]
 }
