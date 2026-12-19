@@ -2,34 +2,108 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797632480,
- "mode": "checked",
+ "updated_at": 1797673245,
+ "mode": "collected",
  "filter": {
   "country": "CZ"
  },
- "count": 2,
+ "count": 8,
  "proxies": [
+  {
+   "ip": "91.237.237.201",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "CZ",
+   "anonymity": "elite",
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673243
+  },
+  {
+   "ip": "213.29.3.173",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "CZ",
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673243
+  },
   {
    "ip": "176.62.237.44",
    "port": 1080,
    "protocol": "socks4",
    "country": "CZ",
-   "anonymity": "elite",
-   "latency_ms": 248,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797632480
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673243
   },
   {
-   "ip": "91.199.147.224",
+   "ip": "176.62.229.17",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "CZ",
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673243
+  },
+  {
+   "ip": "77.240.102.149",
+   "port": 800,
+   "protocol": "http",
+   "country": "CZ",
+   "anonymity": "transparent",
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673003
+  },
+  {
+   "ip": "176.62.237.107",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "CZ",
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673243
+  },
+  {
+   "ip": "147.231.163.133",
+   "port": 80,
+   "protocol": "http",
+   "country": "CZ",
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797672883
+  },
+  {
+   "ip": "188.127.247.152",
    "port": 3128,
    "protocol": "https",
    "country": "CZ",
-   "anonymity": "transparent",
-   "latency_ms": 4405,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797632480
+   "anonymity": "elite",
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673003
   }
  ]
 }

@@ -2,67 +2,84 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797632480,
- "mode": "checked",
+ "updated_at": 1797673245,
+ "mode": "collected",
  "filter": {
   "country": "TZ"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "165.16.192.45",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "TZ",
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673243
+  },
   {
    "ip": "165.16.192.65",
    "port": 1080,
    "protocol": "socks4",
    "country": "TZ",
-   "anonymity": "elite",
-   "latency_ms": 1870,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797632480
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673243
   },
   {
-   "ip": "41.220.135.11",
-   "port": 8080,
-   "protocol": "http",
-   "country": "TZ",
-   "anonymity": "transparent",
-   "latency_ms": 5199,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797632480
-  },
-  {
-   "ip": "154.0.153.87",
-   "port": 8080,
-   "protocol": "http",
-   "country": "TZ",
-   "anonymity": "transparent",
-   "latency_ms": 6245,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1797632480
-  },
-  {
-   "ip": "154.0.157.196",
-   "port": 8080,
-   "protocol": "https",
+   "ip": "165.16.192.86",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "TZ",
    "anonymity": null,
-   "latency_ms": 6429,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797632480
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673243
   },
   {
-   "ip": "41.78.170.178",
-   "port": 8040,
+   "ip": "165.16.192.6",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "TZ",
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673243
+  },
+  {
+   "ip": "102.223.9.53",
+   "port": 80,
    "protocol": "http",
    "country": "TZ",
-   "anonymity": "transparent",
-   "latency_ms": 6436,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797632480
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797672883
+  },
+  {
+   "ip": "154.0.155.133",
+   "port": 8080,
+   "protocol": "http",
+   "country": "TZ",
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1797673243
   }
  ]
 }
