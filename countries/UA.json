@@ -2,56 +2,78 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797680876,
+ "updated_at": 1797681121,
  "mode": "checked",
  "filter": {
   "country": "UA"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
   {
-   "ip": "5.58.43.180",
+   "ip": "5.58.131.22",
    "port": 1080,
    "protocol": "socks5",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 347,
-   "uptime": 17,
+   "latency_ms": 504,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797680876
+   "checked_at": 1797681121
   },
   {
-   "ip": "178.158.196.154",
+   "ip": "31.128.185.98",
    "port": 1080,
    "protocol": "socks5",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 434,
+   "latency_ms": 530,
    "uptime": 21,
    "checks": 24,
-   "checked_at": 1797680876
+   "checked_at": 1797681121
   },
   {
-   "ip": "195.93.191.156",
+   "ip": "95.182.78.5",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "UA",
+   "anonymity": "elite",
+   "latency_ms": 1328,
+   "uptime": 22,
+   "checks": 9,
+   "checked_at": 1797681121
+  },
+  {
+   "ip": "193.24.30.50",
+   "port": 37777,
+   "protocol": "https",
+   "country": "UA",
+   "anonymity": null,
+   "latency_ms": 2473,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797681121
+  },
+  {
+   "ip": "195.78.100.186",
+   "port": 3629,
+   "protocol": "socks4",
+   "country": "UA",
+   "anonymity": "elite",
+   "latency_ms": 3386,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797681121
+  },
+  {
+   "ip": "185.218.203.69",
    "port": 1080,
    "protocol": "socks5",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 770,
-   "uptime": 13,
+   "latency_ms": 3739,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797680876
-  },
-  {
-   "ip": "195.226.213.254",
-   "port": 8888,
-   "protocol": "https",
-   "country": "UA",
-   "anonymity": "transparent",
-   "latency_ms": 3614,
-   "uptime": 58,
-   "checks": 24,
-   "checked_at": 1797680876
+   "checked_at": 1797681121
   }
  ]
 }
