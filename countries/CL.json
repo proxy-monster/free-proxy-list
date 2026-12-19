@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797676688,
+ "updated_at": 1797676974,
  "mode": "checked",
  "filter": {
   "country": "CL"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
    "ip": "200.114.67.57",
@@ -15,21 +15,32 @@
    "protocol": "socks5",
    "country": "CL",
    "anonymity": "elite",
-   "latency_ms": 1967,
-   "uptime": 60,
-   "checks": 10,
-   "checked_at": 1797676688
+   "latency_ms": 3153,
+   "uptime": 64,
+   "checks": 11,
+   "checked_at": 1797676974
   },
   {
-   "ip": "200.114.67.27",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "45.230.38.193",
+   "port": 999,
+   "protocol": "http",
    "country": "CL",
-   "anonymity": "elite",
-   "latency_ms": 2114,
-   "uptime": 73,
-   "checks": 11,
-   "checked_at": 1797676688
+   "anonymity": "transparent",
+   "latency_ms": 3695,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797676974
+  },
+  {
+   "ip": "167.249.29.105",
+   "port": 999,
+   "protocol": "http",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 3897,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797676974
   },
   {
    "ip": "152.231.81.19",
@@ -37,21 +48,21 @@
    "protocol": "socks4",
    "country": "CL",
    "anonymity": "elite",
-   "latency_ms": 4182,
+   "latency_ms": 4149,
    "uptime": 29,
    "checks": 24,
-   "checked_at": 1797676688
+   "checked_at": 1797676974
   },
   {
-   "ip": "167.249.30.17",
-   "port": 8080,
-   "protocol": "http",
+   "ip": "45.180.26.1",
+   "port": 999,
+   "protocol": "https",
    "country": "CL",
-   "anonymity": "elite",
-   "latency_ms": 6906,
+   "anonymity": null,
+   "latency_ms": 4581,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1797676688
+   "checked_at": 1797676974
   }
  ]
 }
