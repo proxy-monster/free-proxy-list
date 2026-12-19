@@ -2,67 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797679671,
+ "updated_at": 1797679951,
  "mode": "checked",
  "filter": {
   "country": "CA"
  },
- "count": 5,
+ "count": 4,
  "proxies": [
   {
-   "ip": "149.56.110.191",
-   "port": 8118,
-   "protocol": "http",
+   "ip": "54.39.158.138",
+   "port": 3128,
+   "protocol": "https",
    "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 426,
-   "uptime": 17,
+   "anonymity": "anonymous",
+   "latency_ms": 481,
+   "uptime": 96,
    "checks": 24,
-   "checked_at": 1797679671
-  },
-  {
-   "ip": "50.67.100.178",
-   "port": 8080,
-   "protocol": "socks4",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 807,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1797679671
+   "checked_at": 1797679951
   },
   {
    "ip": "51.161.7.159",
    "port": 8000,
-   "protocol": "https",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 1991,
-   "uptime": 100,
-   "checks": 10,
-   "checked_at": 1797679671
-  },
-  {
-   "ip": "38.188.49.181",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 4095,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797679671
-  },
-  {
-   "ip": "54.39.158.138",
-   "port": 3128,
    "protocol": "http",
    "country": "CA",
-   "anonymity": "anonymous",
-   "latency_ms": 8657,
-   "uptime": 96,
+   "anonymity": "elite",
+   "latency_ms": 631,
+   "uptime": 100,
+   "checks": 11,
+   "checked_at": 1797679951
+  },
+  {
+   "ip": "149.56.110.191",
+   "port": 8118,
+   "protocol": "https",
+   "country": "CA",
+   "anonymity": null,
+   "latency_ms": 744,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797679671
+   "checked_at": 1797679951
+  },
+  {
+   "ip": "209.97.204.2",
+   "port": 8080,
+   "protocol": "http",
+   "country": "CA",
+   "anonymity": "transparent",
+   "latency_ms": 1907,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797679951
   }
  ]
 }
