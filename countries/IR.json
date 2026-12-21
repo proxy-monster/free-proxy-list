@@ -2,45 +2,78 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797859884,
+ "updated_at": 1797860185,
  "mode": "checked",
  "filter": {
   "country": "IR"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "78.38.67.210",
+   "port": 3636,
+   "protocol": "socks4",
+   "country": "IR",
+   "anonymity": "elite",
+   "latency_ms": 770,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797860185
+  },
+  {
+   "ip": "185.145.185.218",
+   "port": 8080,
+   "protocol": "https",
+   "country": "IR",
+   "anonymity": null,
+   "latency_ms": 1866,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797860185
+  },
   {
    "ip": "185.142.156.203",
    "port": 80,
    "protocol": "http",
    "country": "IR",
    "anonymity": "transparent",
-   "latency_ms": 1485,
-   "uptime": 33,
+   "latency_ms": 4224,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797859884
+   "checked_at": 1797860185
   },
   {
-   "ip": "79.127.99.82",
+   "ip": "80.75.10.26",
    "port": 8080,
    "protocol": "http",
    "country": "IR",
    "anonymity": "transparent",
-   "latency_ms": 3459,
-   "uptime": 13,
+   "latency_ms": 5946,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1797859884
+   "checked_at": 1797860185
   },
   {
-   "ip": "89.46.219.133",
-   "port": 80,
+   "ip": "194.150.68.101",
+   "port": 6010,
    "protocol": "https",
    "country": "IR",
    "anonymity": null,
-   "latency_ms": 7202,
-   "uptime": 17,
+   "latency_ms": 6465,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797859884
+   "checked_at": 1797860185
+  },
+  {
+   "ip": "46.167.149.108",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "IR",
+   "anonymity": "elite",
+   "latency_ms": 7625,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797860185
   }
  ]
 }
