@@ -2,23 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797844582,
+ "updated_at": 1797844883,
  "mode": "checked",
  "filter": {
   "country": "DE"
  },
- "count": 9,
+ "count": 8,
  "proxies": [
   {
-   "ip": "217.154.195.87",
-   "port": 8888,
-   "protocol": "https",
+   "ip": "80.74.54.148",
+   "port": 3128,
+   "protocol": "http",
    "country": "DE",
-   "anonymity": "elite",
-   "latency_ms": 230,
-   "uptime": 46,
+   "anonymity": "anonymous",
+   "latency_ms": 113,
+   "uptime": 96,
    "checks": 24,
-   "checked_at": 1797844582
+   "checked_at": 1797844883
   },
   {
    "ip": "47.91.65.23",
@@ -26,54 +26,21 @@
    "protocol": "http",
    "country": "DE",
    "anonymity": "transparent",
-   "latency_ms": 308,
+   "latency_ms": 309,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797844582
+   "checked_at": 1797844883
   },
   {
-   "ip": "195.151.240.233",
-   "port": 10808,
+   "ip": "51.17.99.116",
+   "port": 24468,
    "protocol": "https",
    "country": "DE",
-   "anonymity": "elite",
-   "latency_ms": 458,
-   "uptime": 88,
-   "checks": 8,
-   "checked_at": 1797844582
-  },
-  {
-   "ip": "195.151.240.233",
-   "port": 10808,
-   "protocol": "socks4",
-   "country": "DE",
-   "anonymity": "elite",
-   "latency_ms": 491,
-   "uptime": 83,
-   "checks": 6,
-   "checked_at": 1797844582
-  },
-  {
-   "ip": "195.151.240.233",
-   "port": 10808,
-   "protocol": "socks5",
-   "country": "DE",
-   "anonymity": "elite",
-   "latency_ms": 665,
-   "uptime": 57,
-   "checks": 14,
-   "checked_at": 1797844582
-  },
-  {
-   "ip": "178.22.121.196",
-   "port": 10810,
-   "protocol": "socks5",
-   "country": "DE",
-   "anonymity": "elite",
-   "latency_ms": 966,
-   "uptime": 42,
+   "anonymity": null,
+   "latency_ms": 1513,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1797844582
+   "checked_at": 1797844883
   },
   {
    "ip": "91.107.179.68",
@@ -81,32 +48,54 @@
    "protocol": "socks5",
    "country": "DE",
    "anonymity": "elite",
-   "latency_ms": 1055,
-   "uptime": 71,
+   "latency_ms": 1802,
+   "uptime": 75,
    "checks": 24,
-   "checked_at": 1797844582
+   "checked_at": 1797844883
   },
   {
-   "ip": "13.203.208.22",
-   "port": 36283,
+   "ip": "15.229.149.81",
+   "port": 3128,
    "protocol": "https",
    "country": "DE",
    "anonymity": null,
-   "latency_ms": 1313,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797844582
+   "latency_ms": 2014,
+   "uptime": 30,
+   "checks": 10,
+   "checked_at": 1797844883
   },
   {
-   "ip": "80.74.54.148",
-   "port": 3128,
-   "protocol": "http",
+   "ip": "15.229.149.81",
+   "port": 1080,
+   "protocol": "https",
    "country": "DE",
-   "anonymity": "anonymous",
-   "latency_ms": 2676,
-   "uptime": 96,
+   "anonymity": null,
+   "latency_ms": 2081,
+   "uptime": 71,
    "checks": 24,
-   "checked_at": 1797844582
+   "checked_at": 1797844883
+  },
+  {
+   "ip": "217.154.195.87",
+   "port": 8888,
+   "protocol": "https",
+   "country": "DE",
+   "anonymity": "elite",
+   "latency_ms": 3758,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797844883
+  },
+  {
+   "ip": "57.128.249.250",
+   "port": 9052,
+   "protocol": "socks4",
+   "country": "DE",
+   "anonymity": "elite",
+   "latency_ms": 3865,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797844883
   }
  ]
 }
