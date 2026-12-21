@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797859584,
+ "updated_at": 1797859884,
  "mode": "checked",
  "filter": {
   "country": "PE"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
+  {
+   "ip": "200.62.236.154",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "PE",
+   "anonymity": "elite",
+   "latency_ms": 1090,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797859884
+  },
   {
    "ip": "200.106.124.192",
    "port": 999,
    "protocol": "https",
    "country": "PE",
-   "anonymity": "transparent",
-   "latency_ms": 1120,
+   "anonymity": null,
+   "latency_ms": 1252,
    "uptime": 100,
-   "checks": 4,
-   "checked_at": 1797859584
+   "checks": 5,
+   "checked_at": 1797859884
   },
   {
-   "ip": "170.81.243.59",
+   "ip": "190.12.95.170",
+   "port": 37209,
+   "protocol": "socks4",
+   "country": "PE",
+   "anonymity": "elite",
+   "latency_ms": 4296,
+   "uptime": 24,
+   "checks": 21,
+   "checked_at": 1797859884
+  },
+  {
+   "ip": "190.116.183.178",
    "port": 999,
    "protocol": "http",
    "country": "PE",
    "anonymity": "transparent",
-   "latency_ms": 3948,
+   "latency_ms": 4912,
    "uptime": 25,
    "checks": 24,
-   "checked_at": 1797859584
-  },
-  {
-   "ip": "190.119.68.43",
-   "port": 999,
-   "protocol": "https",
-   "country": "PE",
-   "anonymity": null,
-   "latency_ms": 8058,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797859584
+   "checked_at": 1797859884
   },
   {
    "ip": "190.119.81.43",
    "port": 999,
-   "protocol": "https",
+   "protocol": "http",
    "country": "PE",
-   "anonymity": null,
-   "latency_ms": 8460,
-   "uptime": 33,
+   "anonymity": "transparent",
+   "latency_ms": 5283,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797859584
+   "checked_at": 1797859884
   }
  ]
 }
