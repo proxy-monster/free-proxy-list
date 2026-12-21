@@ -2,34 +2,89 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797817880,
+ "updated_at": 1797818182,
  "mode": "checked",
  "filter": {
   "country": "KE"
  },
- "count": 2,
+ "count": 7,
  "proxies": [
   {
-   "ip": "41.217.220.214",
-   "port": 32650,
-   "protocol": "http",
+   "ip": "197.232.25.204",
+   "port": 8080,
+   "protocol": "https",
    "country": "KE",
-   "anonymity": "elite",
-   "latency_ms": 4914,
-   "uptime": 25,
-   "checks": 8,
-   "checked_at": 1797817880
+   "anonymity": "transparent",
+   "latency_ms": 1569,
+   "uptime": 50,
+   "checks": 2,
+   "checked_at": 1797818182
   },
   {
-   "ip": "102.215.79.121",
+   "ip": "102.0.17.48",
    "port": 8080,
    "protocol": "https",
    "country": "KE",
    "anonymity": null,
-   "latency_ms": 5816,
-   "uptime": 59,
-   "checks": 17,
-   "checked_at": 1797817880
+   "latency_ms": 1675,
+   "uptime": 67,
+   "checks": 6,
+   "checked_at": 1797818182
+  },
+  {
+   "ip": "102.0.37.170",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 1684,
+   "uptime": 50,
+   "checks": 2,
+   "checked_at": 1797818182
+  },
+  {
+   "ip": "102.0.42.136",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 2015,
+   "uptime": 50,
+   "checks": 2,
+   "checked_at": 1797818182
+  },
+  {
+   "ip": "102.0.11.70",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 2344,
+   "uptime": 29,
+   "checks": 7,
+   "checked_at": 1797818182
+  },
+  {
+   "ip": "41.79.9.229",
+   "port": 8080,
+   "protocol": "http",
+   "country": "KE",
+   "anonymity": "transparent",
+   "latency_ms": 2808,
+   "uptime": 50,
+   "checks": 6,
+   "checked_at": 1797818182
+  },
+  {
+   "ip": "102.215.79.121",
+   "port": 8080,
+   "protocol": "http",
+   "country": "KE",
+   "anonymity": "transparent",
+   "latency_ms": 5009,
+   "uptime": 61,
+   "checks": 18,
+   "checked_at": 1797818182
   }
  ]
 }
