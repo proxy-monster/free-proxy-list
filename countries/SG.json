@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797891680,
+ "updated_at": 1797891982,
  "mode": "checked",
  "filter": {
   "country": "SG"
@@ -11,80 +11,69 @@
  "proxies": [
   {
    "ip": "165.85.253.72",
+   "port": 8081,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": null,
+   "latency_ms": 1301,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1797891982
+  },
+  {
+   "ip": "165.85.253.72",
    "port": 8080,
    "protocol": "https",
    "country": "SG",
    "anonymity": null,
-   "latency_ms": 1361,
+   "latency_ms": 1357,
    "uptime": 95,
-   "checks": 21,
-   "checked_at": 1797891680
+   "checks": 22,
+   "checked_at": 1797891982
   },
   {
    "ip": "111.119.162.248",
-   "port": 10995,
+   "port": 10904,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 1553,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797891982
+  },
+  {
+   "ip": "8.219.97.248",
+   "port": 80,
+   "protocol": "http",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 2179,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1797891982
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10904,
    "protocol": "socks5",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 2762,
-   "uptime": 33,
+   "latency_ms": 2696,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1797891680
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10995,
-   "protocol": "socks4",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 3907,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797891680
+   "checked_at": 1797891982
   },
   {
    "ip": "111.119.162.248",
    "port": 10909,
-   "protocol": "socks4",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 4114,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797891680
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10917,
-   "protocol": "http",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 5311,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797891680
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10904,
-   "protocol": "socks5",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 6397,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797891680
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10992,
    "protocol": "https",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 6456,
-   "uptime": 50,
+   "latency_ms": 3996,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1797891680
+   "checked_at": 1797891982
   },
   {
    "ip": "111.119.162.248",
@@ -92,21 +81,10 @@
    "protocol": "socks4",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 7628,
+   "latency_ms": 4194,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1797891680
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10904,
-   "protocol": "https",
-   "country": "SG",
-   "anonymity": null,
-   "latency_ms": 8295,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797891680
+   "checked_at": 1797891982
   },
   {
    "ip": "43.160.245.155",
@@ -114,10 +92,32 @@
    "protocol": "socks4",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 8719,
-   "uptime": 67,
+   "latency_ms": 6262,
+   "uptime": 71,
    "checks": 24,
-   "checked_at": 1797891680
+   "checked_at": 1797891982
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10910,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 6730,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797891982
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10917,
+   "protocol": "socks4",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 9122,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797891982
   }
  ]
 }
