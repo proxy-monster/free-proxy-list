@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797896784,
+ "updated_at": 1797897084,
  "mode": "checked",
  "filter": {
   "country": "DE"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
   {
    "ip": "80.74.54.148",
@@ -18,7 +18,7 @@
    "latency_ms": 111,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797896784
+   "checked_at": 1797897084
   },
   {
    "ip": "46.232.249.209",
@@ -26,10 +26,10 @@
    "protocol": "socks4",
    "country": "DE",
    "anonymity": "elite",
-   "latency_ms": 255,
-   "uptime": 33,
+   "latency_ms": 188,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797896784
+   "checked_at": 1797897084
   },
   {
    "ip": "47.91.65.23",
@@ -37,10 +37,21 @@
    "protocol": "http",
    "country": "DE",
    "anonymity": "transparent",
-   "latency_ms": 308,
+   "latency_ms": 306,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797896784
+   "checked_at": 1797897084
+  },
+  {
+   "ip": "213.135.6.5",
+   "port": 8080,
+   "protocol": "https",
+   "country": "DE",
+   "anonymity": null,
+   "latency_ms": 2626,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1797897084
   },
   {
    "ip": "179.253.66.78",
@@ -48,21 +59,21 @@
    "protocol": "socks5",
    "country": "DE",
    "anonymity": "elite",
-   "latency_ms": 5302,
-   "uptime": 38,
+   "latency_ms": 5883,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797896784
+   "checked_at": 1797897084
   },
   {
    "ip": "94.141.123.249",
    "port": 80,
-   "protocol": "http",
+   "protocol": "https",
    "country": "DE",
    "anonymity": "transparent",
-   "latency_ms": 8549,
-   "uptime": 64,
-   "checks": 11,
-   "checked_at": 1797896784
+   "latency_ms": 7894,
+   "uptime": 67,
+   "checks": 12,
+   "checked_at": 1797897084
   }
  ]
 }

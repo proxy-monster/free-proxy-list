@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797896784,
+ "updated_at": 1797897084,
  "mode": "checked",
  "filter": {
   "country": "RO"
  },
- "count": 5,
+ "count": 4,
  "proxies": [
+  {
+   "ip": "93.115.174.1",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "RO",
+   "anonymity": "elite",
+   "latency_ms": 220,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797897084
+  },
   {
    "ip": "81.12.169.254",
    "port": 4153,
    "protocol": "socks4",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 334,
+   "latency_ms": 298,
    "uptime": 21,
    "checks": 24,
-   "checked_at": 1797896784
+   "checked_at": 1797897084
   },
   {
    "ip": "109.166.207.162",
@@ -26,43 +37,21 @@
    "protocol": "socks4",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 1301,
-   "uptime": 42,
+   "latency_ms": 1299,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797896784
+   "checked_at": 1797897084
   },
   {
-   "ip": "109.100.133.66",
-   "port": 1080,
-   "protocol": "socks5",
+   "ip": "92.86.92.126",
+   "port": 42740,
+   "protocol": "socks4",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 1380,
-   "uptime": 42,
+   "latency_ms": 3463,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797896784
-  },
-  {
-   "ip": "86.122.55.7",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "RO",
-   "anonymity": "elite",
-   "latency_ms": 3551,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797896784
-  },
-  {
-   "ip": "185.128.240.2",
-   "port": 3128,
-   "protocol": "http",
-   "country": "RO",
-   "anonymity": "transparent",
-   "latency_ms": 6016,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797896784
+   "checked_at": 1797897084
   }
  ]
 }
