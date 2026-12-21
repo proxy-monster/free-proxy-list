@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797836780,
+ "updated_at": 1797837084,
  "mode": "checked",
  "filter": {
   "country": "TZ"
  },
- "count": 3,
+ "count": 5,
  "proxies": [
   {
-   "ip": "165.16.192.65",
+   "ip": "165.16.192.6",
    "port": 1080,
    "protocol": "socks4",
    "country": "TZ",
    "anonymity": "elite",
-   "latency_ms": 1794,
-   "uptime": 25,
+   "latency_ms": 832,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797836780
+   "checked_at": 1797837084
+  },
+  {
+   "ip": "41.220.138.55",
+   "port": 8080,
+   "protocol": "http",
+   "country": "TZ",
+   "anonymity": "transparent",
+   "latency_ms": 2403,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797837084
   },
   {
    "ip": "41.93.63.66",
@@ -26,21 +37,32 @@
    "protocol": "https",
    "country": "TZ",
    "anonymity": null,
-   "latency_ms": 9310,
-   "uptime": 33,
+   "latency_ms": 2541,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797836780
+   "checked_at": 1797837084
   },
   {
-   "ip": "41.78.170.178",
-   "port": 8040,
+   "ip": "41.220.135.11",
+   "port": 8080,
+   "protocol": "https",
+   "country": "TZ",
+   "anonymity": "transparent",
+   "latency_ms": 5709,
+   "uptime": 13,
+   "checks": 16,
+   "checked_at": 1797837084
+  },
+  {
+   "ip": "154.0.155.133",
+   "port": 8080,
    "protocol": "https",
    "country": "TZ",
    "anonymity": null,
-   "latency_ms": 9709,
-   "uptime": 29,
+   "latency_ms": 5856,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797836780
+   "checked_at": 1797837084
   }
  ]
 }

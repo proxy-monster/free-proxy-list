@@ -2,45 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797836780,
+ "updated_at": 1797837084,
  "mode": "checked",
  "filter": {
   "country": "IQ"
  },
- "count": 3,
+ "count": 2,
  "proxies": [
+  {
+   "ip": "62.201.233.59",
+   "port": 4145,
+   "protocol": "socks4",
+   "country": "IQ",
+   "anonymity": "elite",
+   "latency_ms": 390,
+   "uptime": 35,
+   "checks": 17,
+   "checked_at": 1797837084
+  },
   {
    "ip": "37.238.168.253",
    "port": 5678,
    "protocol": "socks4",
    "country": "IQ",
    "anonymity": "elite",
-   "latency_ms": 459,
-   "uptime": 62,
-   "checks": 21,
-   "checked_at": 1797836780
-  },
-  {
-   "ip": "31.7.86.35",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "IQ",
-   "anonymity": "elite",
-   "latency_ms": 482,
-   "uptime": 58,
-   "checks": 24,
-   "checked_at": 1797836780
-  },
-  {
-   "ip": "185.166.24.221",
-   "port": 1981,
-   "protocol": "http",
-   "country": "IQ",
-   "anonymity": "transparent",
-   "latency_ms": 5188,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797836780
+   "latency_ms": 2371,
+   "uptime": 64,
+   "checks": 22,
+   "checked_at": 1797837084
   }
  ]
 }
