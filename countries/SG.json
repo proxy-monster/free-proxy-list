@@ -2,23 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797850877,
+ "updated_at": 1797851184,
  "mode": "checked",
  "filter": {
   "country": "SG"
  },
- "count": 2,
+ "count": 7,
  "proxies": [
   {
-   "ip": "128.199.244.92",
-   "port": 80,
+   "ip": "111.119.162.248",
+   "port": 10909,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 1520,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797851184
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10910,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 2294,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797851184
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10904,
+   "protocol": "socks4",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 2873,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797851184
+  },
+  {
+   "ip": "165.154.236.164",
+   "port": 3128,
    "protocol": "https",
    "country": "SG",
    "anonymity": null,
-   "latency_ms": 2237,
-   "uptime": 17,
+   "latency_ms": 4440,
+   "uptime": 13,
+   "checks": 23,
+   "checked_at": 1797851184
+  },
+  {
+   "ip": "8.222.175.80",
+   "port": 6128,
+   "protocol": "http",
+   "country": "SG",
+   "anonymity": "transparent",
+   "latency_ms": 5521,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797850877
+   "checked_at": 1797851184
   },
   {
    "ip": "43.160.245.155",
@@ -26,10 +70,21 @@
    "protocol": "socks4",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 7260,
+   "latency_ms": 5893,
    "uptime": 63,
    "checks": 24,
-   "checked_at": 1797850877
+   "checked_at": 1797851184
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10917,
+   "protocol": "socks4",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 8435,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797851184
   }
  ]
 }
