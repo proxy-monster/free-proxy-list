@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797823582,
+ "updated_at": 1797823873,
  "mode": "checked",
  "filter": {
   "country": "PE"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "200.62.236.154",
+   "ip": "209.61.77.188",
    "port": 999,
    "protocol": "https",
    "country": "PE",
    "anonymity": "transparent",
-   "latency_ms": 1148,
-   "uptime": 67,
+   "latency_ms": 961,
+   "uptime": 71,
+   "checks": 21,
+   "checked_at": 1797823873
+  },
+  {
+   "ip": "38.252.213.240",
+   "port": 999,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": "transparent",
+   "latency_ms": 2110,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1797823582
+   "checked_at": 1797823873
   },
   {
    "ip": "179.1.151.25",
@@ -26,32 +37,32 @@
    "protocol": "http",
    "country": "PE",
    "anonymity": "transparent",
-   "latency_ms": 3772,
-   "uptime": 50,
+   "latency_ms": 3780,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1797823582
+   "checked_at": 1797823873
   },
   {
-   "ip": "170.81.243.58",
-   "port": 999,
-   "protocol": "http",
-   "country": "PE",
-   "anonymity": "transparent",
-   "latency_ms": 4201,
-   "uptime": 27,
-   "checks": 15,
-   "checked_at": 1797823582
-  },
-  {
-   "ip": "209.61.77.188",
+   "ip": "38.172.130.249",
    "port": 999,
    "protocol": "https",
    "country": "PE",
    "anonymity": null,
-   "latency_ms": 5745,
-   "uptime": 70,
-   "checks": 20,
-   "checked_at": 1797823582
+   "latency_ms": 4158,
+   "uptime": 25,
+   "checks": 8,
+   "checked_at": 1797823873
+  },
+  {
+   "ip": "38.226.245.127",
+   "port": 3128,
+   "protocol": "http",
+   "country": "PE",
+   "anonymity": "transparent",
+   "latency_ms": 9002,
+   "uptime": 19,
+   "checks": 16,
+   "checked_at": 1797823873
   }
  ]
 }
