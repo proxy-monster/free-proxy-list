@@ -2,34 +2,45 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797882679,
+ "updated_at": 1797882987,
  "mode": "checked",
  "filter": {
   "country": "PL"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "77.65.50.118",
+   "port": 34159,
+   "protocol": "socks4",
+   "country": "PL",
+   "anonymity": "elite",
+   "latency_ms": 273,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1797882987
+  },
   {
    "ip": "89.186.8.107",
    "port": 1080,
    "protocol": "socks4",
    "country": "PL",
    "anonymity": "elite",
-   "latency_ms": 357,
+   "latency_ms": 320,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1797882679
+   "checked_at": 1797882987
   },
   {
-   "ip": "185.140.103.22",
-   "port": 8080,
-   "protocol": "https",
+   "ip": "185.14.149.33",
+   "port": 4145,
+   "protocol": "socks4",
    "country": "PL",
-   "anonymity": "transparent",
-   "latency_ms": 4470,
-   "uptime": 29,
+   "anonymity": "elite",
+   "latency_ms": 389,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1797882679
+   "checked_at": 1797882987
   },
   {
    "ip": "153.72.71.133",
@@ -37,10 +48,32 @@
    "protocol": "https",
    "country": "PL",
    "anonymity": null,
-   "latency_ms": 4567,
+   "latency_ms": 404,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1797882679
+   "checked_at": 1797882987
+  },
+  {
+   "ip": "91.150.189.122",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "PL",
+   "anonymity": "elite",
+   "latency_ms": 412,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1797882987
+  },
+  {
+   "ip": "185.79.243.153",
+   "port": 38431,
+   "protocol": "socks4",
+   "country": "PL",
+   "anonymity": "elite",
+   "latency_ms": 1381,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797882987
   }
  ]
 }
