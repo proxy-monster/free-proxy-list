@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797895279,
+ "updated_at": 1797895578,
  "mode": "checked",
  "filter": {
   "country": "CA"
  },
- "count": 2,
+ "count": 3,
  "proxies": [
   {
-   "ip": "24.37.245.42",
-   "port": 51056,
+   "ip": "149.56.110.191",
+   "port": 8118,
+   "protocol": "http",
+   "country": "CA",
+   "anonymity": "elite",
+   "latency_ms": 431,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1797895578
+  },
+  {
+   "ip": "142.112.52.229",
+   "port": 8443,
    "protocol": "socks4",
    "country": "CA",
    "anonymity": "elite",
-   "latency_ms": 3642,
-   "uptime": 17,
+   "latency_ms": 530,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1797895279
+   "checked_at": 1797895578
   },
   {
    "ip": "193.202.11.126",
@@ -26,10 +37,10 @@
    "protocol": "https",
    "country": "CA",
    "anonymity": "elite",
-   "latency_ms": 5878,
+   "latency_ms": 7020,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1797895279
+   "checked_at": 1797895578
   }
  ]
 }
