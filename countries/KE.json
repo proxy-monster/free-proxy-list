@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797852982,
+ "updated_at": 1797853279,
  "mode": "checked",
  "filter": {
   "country": "KE"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "102.0.42.212",
+   "ip": "41.139.159.185",
    "port": 1080,
    "protocol": "socks4",
    "country": "KE",
    "anonymity": "elite",
-   "latency_ms": 962,
-   "uptime": 11,
-   "checks": 9,
-   "checked_at": 1797852982
+   "latency_ms": 2936,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1797853279
   },
   {
-   "ip": "102.216.85.18",
-   "port": 8080,
-   "protocol": "http",
-   "country": "KE",
-   "anonymity": "elite",
-   "latency_ms": 3208,
-   "uptime": 17,
-   "checks": 18,
-   "checked_at": 1797852982
-  },
-  {
-   "ip": "102.0.31.86",
+   "ip": "102.0.42.232",
    "port": 8090,
    "protocol": "https",
    "country": "KE",
-   "anonymity": "transparent",
-   "latency_ms": 5342,
-   "uptime": 33,
+   "anonymity": null,
+   "latency_ms": 3827,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797852982
+   "checked_at": 1797853279
+  },
+  {
+   "ip": "102.68.78.175",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KE",
+   "anonymity": null,
+   "latency_ms": 4417,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797853279
+  },
+  {
+   "ip": "41.72.197.222",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 7123,
+   "uptime": 29,
+   "checks": 14,
+   "checked_at": 1797853279
   },
   {
    "ip": "102.220.13.208",
    "port": 8080,
-   "protocol": "http",
+   "protocol": "https",
    "country": "KE",
-   "anonymity": "anonymous",
-   "latency_ms": 8190,
+   "anonymity": null,
+   "latency_ms": 8852,
    "uptime": 25,
    "checks": 24,
-   "checked_at": 1797852982
+   "checked_at": 1797853279
   }
  ]
 }
