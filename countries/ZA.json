@@ -2,45 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797822078,
+ "updated_at": 1797822380,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 3,
+ "count": 5,
  "proxies": [
   {
-   "ip": "156.155.50.93",
-   "port": 8080,
-   "protocol": "http",
-   "country": "ZA",
-   "anonymity": "transparent",
-   "latency_ms": 1906,
-   "uptime": 57,
-   "checks": 7,
-   "checked_at": 1797822078
-  },
-  {
-   "ip": "105.28.176.41",
-   "port": 9812,
-   "protocol": "http",
+   "ip": "105.27.180.194",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 3952,
+   "latency_ms": 1774,
+   "uptime": 31,
+   "checks": 16,
+   "checked_at": 1797822380
+  },
+  {
+   "ip": "102.141.171.208",
+   "port": 8080,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 1969,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1797822380
+  },
+  {
+   "ip": "102.218.41.98",
+   "port": 8082,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 3389,
    "uptime": 22,
    "checks": 9,
-   "checked_at": 1797822078
+   "checked_at": 1797822380
   },
   {
-   "ip": "196.223.129.21",
-   "port": 80,
-   "protocol": "http",
+   "ip": "160.226.220.30",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 6018,
-   "uptime": 55,
-   "checks": 20,
-   "checked_at": 1797822078
+   "latency_ms": 3867,
+   "uptime": 48,
+   "checks": 21,
+   "checked_at": 1797822380
+  },
+  {
+   "ip": "196.251.222.229",
+   "port": 8080,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 4729,
+   "uptime": 37,
+   "checks": 19,
+   "checked_at": 1797822380
   }
  ]
 }
