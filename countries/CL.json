@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797814278,
+ "updated_at": 1797814570,
  "mode": "checked",
  "filter": {
   "country": "CL"
  },
- "count": 5,
+ "count": 4,
  "proxies": [
   {
    "ip": "200.114.67.27",
@@ -15,54 +15,43 @@
    "protocol": "socks4",
    "country": "CL",
    "anonymity": "elite",
-   "latency_ms": 1115,
+   "latency_ms": 2215,
    "uptime": 100,
-   "checks": 5,
-   "checked_at": 1797814278
-  },
-  {
-   "ip": "38.7.195.84",
-   "port": 999,
-   "protocol": "https",
-   "country": "CL",
-   "anonymity": "transparent",
-   "latency_ms": 3788,
-   "uptime": 100,
-   "checks": 1,
-   "checked_at": 1797814278
-  },
-  {
-   "ip": "190.93.229.49",
-   "port": 18080,
-   "protocol": "https",
-   "country": "CL",
-   "anonymity": null,
-   "latency_ms": 6001,
-   "uptime": 100,
-   "checks": 1,
-   "checked_at": 1797814278
+   "checks": 6,
+   "checked_at": 1797814570
   },
   {
    "ip": "181.74.82.91",
    "port": 999,
-   "protocol": "https",
+   "protocol": "http",
    "country": "CL",
-   "anonymity": null,
-   "latency_ms": 6696,
-   "uptime": 75,
-   "checks": 4,
-   "checked_at": 1797814278
+   "anonymity": "transparent",
+   "latency_ms": 2562,
+   "uptime": 80,
+   "checks": 5,
+   "checked_at": 1797814570
   },
   {
-   "ip": "167.249.29.105",
+   "ip": "179.57.172.172",
    "port": 999,
    "protocol": "https",
    "country": "CL",
    "anonymity": null,
-   "latency_ms": 7286,
-   "uptime": 50,
-   "checks": 4,
-   "checked_at": 1797814278
+   "latency_ms": 3104,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1797814570
+  },
+  {
+   "ip": "45.225.207.248",
+   "port": 999,
+   "protocol": "http",
+   "country": "CL",
+   "anonymity": "anonymous",
+   "latency_ms": 7045,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1797814570
   }
  ]
 }
