@@ -2,34 +2,78 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797813366,
+ "updated_at": 1797813680,
  "mode": "checked",
  "filter": {
   "country": "KH"
  },
- "count": 2,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "203.189.136.174",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "KH",
+   "anonymity": "elite",
+   "latency_ms": 984,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1797813680
+  },
   {
    "ip": "175.100.37.171",
    "port": 1080,
    "protocol": "socks4",
    "country": "KH",
    "anonymity": "elite",
-   "latency_ms": 1206,
-   "uptime": 100,
-   "checks": 1,
-   "checked_at": 1797813366
-  },
-  {
-   "ip": "49.156.44.115",
-   "port": 8080,
-   "protocol": "http",
-   "country": "KH",
-   "anonymity": "transparent",
-   "latency_ms": 5590,
+   "latency_ms": 1029,
    "uptime": 100,
    "checks": 2,
-   "checked_at": 1797813366
+   "checked_at": 1797813680
+  },
+  {
+   "ip": "110.235.240.223",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KH",
+   "anonymity": "elite",
+   "latency_ms": 1287,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1797813680
+  },
+  {
+   "ip": "96.9.77.71",
+   "port": 51080,
+   "protocol": "socks4",
+   "country": "KH",
+   "anonymity": "elite",
+   "latency_ms": 1933,
+   "uptime": 67,
+   "checks": 3,
+   "checked_at": 1797813680
+  },
+  {
+   "ip": "175.100.23.121",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KH",
+   "anonymity": null,
+   "latency_ms": 3133,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1797813680
+  },
+  {
+   "ip": "110.235.250.77",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KH",
+   "anonymity": null,
+   "latency_ms": 8868,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1797813680
   }
  ]
 }
