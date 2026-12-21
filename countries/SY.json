@@ -2,23 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797859284,
+ "updated_at": 1797859584,
  "mode": "checked",
  "filter": {
   "country": "SY"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "82.137.245.41",
+   "ip": "185.146.138.164",
+   "port": 8080,
+   "protocol": "https",
+   "country": "SY",
+   "anonymity": "transparent",
+   "latency_ms": 733,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797859584
+  },
+  {
+   "ip": "178.253.99.53",
    "port": 1080,
-   "protocol": "socks4",
+   "protocol": "socks5",
    "country": "SY",
    "anonymity": "elite",
-   "latency_ms": 526,
-   "uptime": 38,
+   "latency_ms": 810,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797859284
+   "checked_at": 1797859584
+  },
+  {
+   "ip": "191.44.71.208",
+   "port": 8080,
+   "protocol": "http",
+   "country": "SY",
+   "anonymity": "transparent",
+   "latency_ms": 2104,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797859584
+  },
+  {
+   "ip": "188.132.249.140",
+   "port": 8080,
+   "protocol": "https",
+   "country": "SY",
+   "anonymity": null,
+   "latency_ms": 2942,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1797859584
   },
   {
    "ip": "193.43.145.231",
@@ -26,32 +59,10 @@
    "protocol": "http",
    "country": "SY",
    "anonymity": "transparent",
-   "latency_ms": 2499,
-   "uptime": 17,
+   "latency_ms": 6301,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1797859284
-  },
-  {
-   "ip": "193.43.159.161",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "SY",
-   "anonymity": "elite",
-   "latency_ms": 2673,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797859284
-  },
-  {
-   "ip": "188.132.249.98",
-   "port": 8080,
-   "protocol": "http",
-   "country": "SY",
-   "anonymity": "transparent",
-   "latency_ms": 5857,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797859284
+   "checked_at": 1797859584
   }
  ]
 }
