@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797854785,
+ "updated_at": 1797855082,
  "mode": "checked",
  "filter": {
   "country": "PR"
  },
- "count": 1,
+ "count": 2,
  "proxies": [
   {
    "ip": "192.203.0.142",
@@ -15,10 +15,21 @@
    "protocol": "http",
    "country": "PR",
    "anonymity": "transparent",
-   "latency_ms": 8320,
+   "latency_ms": 2008,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1797854785
+   "checked_at": 1797855082
+  },
+  {
+   "ip": "23.138.88.96",
+   "port": 999,
+   "protocol": "https",
+   "country": "PR",
+   "anonymity": null,
+   "latency_ms": 5422,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797855082
   }
  ]
 }
