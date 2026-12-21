@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797896486,
+ "updated_at": 1797896784,
  "mode": "checked",
  "filter": {
   "country": "SG"
  },
- "count": 6,
+ "count": 4,
  "proxies": [
   {
    "ip": "129.226.206.61",
@@ -15,10 +15,21 @@
    "protocol": "https",
    "country": "SG",
    "anonymity": null,
-   "latency_ms": 687,
-   "uptime": 46,
+   "latency_ms": 680,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1797896486
+   "checked_at": 1797896784
+  },
+  {
+   "ip": "165.85.253.72",
+   "port": 8080,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": null,
+   "latency_ms": 1434,
+   "uptime": 100,
+   "checks": 24,
+   "checked_at": 1797896784
   },
   {
    "ip": "165.85.253.72",
@@ -26,21 +37,10 @@
    "protocol": "https",
    "country": "SG",
    "anonymity": null,
-   "latency_ms": 1356,
+   "latency_ms": 3180,
    "uptime": 100,
-   "checks": 16,
-   "checked_at": 1797896486
-  },
-  {
-   "ip": "165.85.253.72",
-   "port": 8080,
-   "protocol": "https",
-   "country": "SG",
-   "anonymity": null,
-   "latency_ms": 1956,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1797896486
+   "checks": 17,
+   "checked_at": 1797896784
   },
   {
    "ip": "43.160.245.155",
@@ -48,32 +48,10 @@
    "protocol": "socks4",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 3034,
-   "uptime": 79,
+   "latency_ms": 8564,
+   "uptime": 83,
    "checks": 24,
-   "checked_at": 1797896486
-  },
-  {
-   "ip": "203.126.132.126",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 4584,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1797896486
-  },
-  {
-   "ip": "128.199.244.92",
-   "port": 80,
-   "protocol": "https",
-   "country": "SG",
-   "anonymity": null,
-   "latency_ms": 8864,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1797896486
+   "checked_at": 1797896784
   }
  ]
 }
