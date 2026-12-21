@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797828684,
+ "updated_at": 1797828982,
  "mode": "checked",
  "filter": {
   "country": "DE"
  },
- "count": 10,
+ "count": 11,
  "proxies": [
   {
    "ip": "80.74.54.148",
@@ -15,10 +15,21 @@
    "protocol": "http",
    "country": "DE",
    "anonymity": "anonymous",
-   "latency_ms": 116,
+   "latency_ms": 110,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1797828684
+   "checked_at": 1797828982
+  },
+  {
+   "ip": "217.154.195.87",
+   "port": 8888,
+   "protocol": "https",
+   "country": "DE",
+   "anonymity": "elite",
+   "latency_ms": 235,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1797828982
   },
   {
    "ip": "47.91.65.23",
@@ -29,51 +40,40 @@
    "latency_ms": 309,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797828684
+   "checked_at": 1797828982
   },
   {
-   "ip": "217.154.195.87",
-   "port": 8888,
-   "protocol": "https",
-   "country": "DE",
-   "anonymity": "elite",
-   "latency_ms": 340,
-   "uptime": 58,
-   "checks": 24,
-   "checked_at": 1797828684
-  },
-  {
-   "ip": "51.38.120.110",
-   "port": 10006,
-   "protocol": "https",
-   "country": "DE",
-   "anonymity": "transparent",
-   "latency_ms": 673,
-   "uptime": 18,
-   "checks": 11,
-   "checked_at": 1797828684
-  },
-  {
-   "ip": "5.78.181.0",
+   "ip": "57.128.249.250",
    "port": 9052,
    "protocol": "socks4",
    "country": "DE",
    "anonymity": "elite",
-   "latency_ms": 1743,
+   "latency_ms": 416,
    "uptime": 58,
    "checks": 24,
-   "checked_at": 1797828684
+   "checked_at": 1797828982
   },
   {
-   "ip": "91.107.179.68",
-   "port": 10809,
-   "protocol": "socks5",
+   "ip": "15.217.214.40",
+   "port": 8080,
+   "protocol": "https",
+   "country": "DE",
+   "anonymity": null,
+   "latency_ms": 459,
+   "uptime": 25,
+   "checks": 4,
+   "checked_at": 1797828982
+  },
+  {
+   "ip": "157.90.113.23",
+   "port": 9052,
+   "protocol": "socks4",
    "country": "DE",
    "anonymity": "elite",
-   "latency_ms": 2505,
-   "uptime": 92,
-   "checks": 24,
-   "checked_at": 1797828684
+   "latency_ms": 1484,
+   "uptime": 56,
+   "checks": 18,
+   "checked_at": 1797828982
   },
   {
    "ip": "56.112.93.245",
@@ -81,43 +81,54 @@
    "protocol": "https",
    "country": "DE",
    "anonymity": null,
-   "latency_ms": 3168,
-   "uptime": 42,
+   "latency_ms": 1551,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797828684
+   "checked_at": 1797828982
   },
   {
-   "ip": "179.253.66.78",
-   "port": 1080,
+   "ip": "5.78.181.0",
+   "port": 9052,
+   "protocol": "socks4",
+   "country": "DE",
+   "anonymity": "elite",
+   "latency_ms": 1574,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1797828982
+  },
+  {
+   "ip": "5.78.181.0",
+   "port": 9052,
    "protocol": "socks5",
    "country": "DE",
    "anonymity": "elite",
-   "latency_ms": 4997,
-   "uptime": 25,
+   "latency_ms": 1702,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1797828684
+   "checked_at": 1797828982
   },
   {
-   "ip": "179.253.66.78",
-   "port": 3128,
-   "protocol": "http",
-   "country": "DE",
-   "anonymity": "transparent",
-   "latency_ms": 6969,
-   "uptime": 18,
-   "checks": 11,
-   "checked_at": 1797828684
-  },
-  {
-   "ip": "85.114.138.93",
-   "port": 8080,
+   "ip": "3.231.160.150",
+   "port": 3000,
    "protocol": "https",
    "country": "DE",
    "anonymity": null,
-   "latency_ms": 7495,
-   "uptime": 25,
-   "checks": 4,
-   "checked_at": 1797828684
+   "latency_ms": 2202,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797828982
+  },
+  {
+   "ip": "91.107.179.68",
+   "port": 10809,
+   "protocol": "socks5",
+   "country": "DE",
+   "anonymity": "elite",
+   "latency_ms": 5144,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1797828982
   }
  ]
 }
