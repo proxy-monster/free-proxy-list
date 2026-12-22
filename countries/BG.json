@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797980672,
+ "updated_at": 1797980977,
  "mode": "checked",
  "filter": {
   "country": "BG"
  },
- "count": 5,
+ "count": 7,
  "proxies": [
   {
-   "ip": "213.149.154.213",
+   "ip": "109.120.222.90",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 290,
+   "uptime": 67,
+   "checks": 24,
+   "checked_at": 1797980977
+  },
+  {
+   "ip": "212.5.132.74",
    "port": 5678,
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 227,
-   "uptime": 50,
+   "latency_ms": 292,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797980672
+   "checked_at": 1797980977
   },
   {
    "ip": "78.128.124.108",
@@ -26,21 +37,43 @@
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 286,
-   "uptime": 33,
+   "latency_ms": 294,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797980672
+   "checked_at": 1797980977
   },
   {
-   "ip": "213.149.156.87",
+   "ip": "213.149.154.213",
    "port": 5678,
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 3291,
-   "uptime": 33,
+   "latency_ms": 1267,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1797980672
+   "checked_at": 1797980977
+  },
+  {
+   "ip": "46.10.198.10",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 1278,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797980977
+  },
+  {
+   "ip": "45.150.33.190",
+   "port": 10001,
+   "protocol": "socks5",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 3202,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1797980977
   },
   {
    "ip": "79.110.118.15",
@@ -48,21 +81,10 @@
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 3509,
-   "uptime": 58,
+   "latency_ms": 3556,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1797980672
-  },
-  {
-   "ip": "213.169.33.3",
-   "port": 8001,
-   "protocol": "http",
-   "country": "BG",
-   "anonymity": "transparent",
-   "latency_ms": 3662,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1797980672
+   "checked_at": 1797980977
   }
  ]
 }
