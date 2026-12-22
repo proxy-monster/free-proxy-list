@@ -2,34 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797906685,
+ "updated_at": 1797906980,
  "mode": "checked",
  "filter": {
   "country": "PS"
  },
- "count": 6,
+ "count": 5,
  "proxies": [
+  {
+   "ip": "213.6.193.90",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "PS",
+   "anonymity": "elite",
+   "latency_ms": 447,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797906980
+  },
   {
    "ip": "213.6.181.70",
    "port": 1080,
    "protocol": "socks4",
    "country": "PS",
    "anonymity": "elite",
-   "latency_ms": 521,
+   "latency_ms": 544,
    "uptime": 58,
    "checks": 24,
-   "checked_at": 1797906685
-  },
-  {
-   "ip": "213.6.68.210",
-   "port": 4145,
-   "protocol": "socks4",
-   "country": "PS",
-   "anonymity": "elite",
-   "latency_ms": 526,
-   "uptime": 67,
-   "checks": 24,
-   "checked_at": 1797906685
+   "checked_at": 1797906980
   },
   {
    "ip": "213.6.253.113",
@@ -37,32 +37,21 @@
    "protocol": "socks4",
    "country": "PS",
    "anonymity": "elite",
-   "latency_ms": 775,
+   "latency_ms": 576,
    "uptime": 75,
    "checks": 24,
-   "checked_at": 1797906685
+   "checked_at": 1797906980
   },
   {
-   "ip": "213.6.193.90",
-   "port": 1080,
-   "protocol": "socks5",
+   "ip": "213.6.68.210",
+   "port": 4145,
+   "protocol": "socks4",
    "country": "PS",
    "anonymity": "elite",
-   "latency_ms": 1513,
-   "uptime": 33,
+   "latency_ms": 1546,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1797906685
-  },
-  {
-   "ip": "213.6.240.211",
-   "port": 19000,
-   "protocol": "https",
-   "country": "PS",
-   "anonymity": null,
-   "latency_ms": 5995,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797906685
+   "checked_at": 1797906980
   },
   {
    "ip": "82.213.29.53",
@@ -70,10 +59,10 @@
    "protocol": "http",
    "country": "PS",
    "anonymity": "transparent",
-   "latency_ms": 6824,
+   "latency_ms": 7245,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1797906685
+   "checked_at": 1797906980
   }
  ]
 }
