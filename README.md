@@ -1,6 +1,6 @@
 # Free Proxy List — HTTP, HTTPS, SOCKS4 and SOCKS5 proxies, tested and updated automatically
 
-**28462 working free proxies** · updated **2026-12-22 20:15 UTC** · 116 countries · HTTPS **5577** · SOCKS4 **1558** · SOCKS5 **8829** · HTTP **12498**
+**28462 working free proxies** · updated **2026-12-22 20:16 UTC** · 116 countries · HTTPS **5577** · SOCKS4 **1558** · SOCKS5 **8829** · HTTP **12498**
 
 Public proxies collected from the internet and listed by [proxy.monster](https://proxy.monster/free-proxy-list/?utm_source=github&utm_medium=readme&utm_campaign=free-proxy-list); our tester has not re-checked this batch yet. Live list, refreshed every minute and filterable by protocol, country and anonymity: **[proxy.monster/free-proxy-list](https://proxy.monster/free-proxy-list/?utm_source=github&utm_medium=readme&utm_campaign=free-proxy-list)**.
 
@@ -29,13 +29,9 @@ Public proxies collected from the internet and listed by [proxy.monster](https:/
 | `66.42.224.229:41679` | SOCKS4 | 🇺🇸 US | Elite | — | — |
 | `64.188.29.191:8080` | HTTP | 🇺🇸 US | Elite | — | — |
 | `109.245.110.145:4145` | SOCKS4 | 🇷🇸 RS | Elite | — | — |
-| `177.85.65.177:4153` | SOCKS4 | 🇧🇷 BR | — | — | — |
 | `181.115.75.102:5678` | SOCKS4 | 🇭🇳 HN | Elite | — | — |
 | `193.105.62.11:58973` | SOCKS4 | 🇺🇦 UA | Elite | — | — |
 | `41.139.159.185:1080` | SOCKS4 | 🇰🇪 KE | Elite | — | — |
-| `49.207.177.65:5678` | SOCKS4 | 🇮🇳 IN | — | — | — |
-| `50.238.47.86:32100` | SOCKS4 | 🇺🇸 US | — | — | — |
-| `94.247.241.70:51006` | SOCKS4 | 🇷🇺 RU | — | — | — |
 | `101.36.104.46:10808` | SOCKS5 | 🇯🇵 JP | Elite | — | — |
 | `80.74.54.148:3128` | HTTP | 🇩🇪 DE | Anonymous | — | — |
 | `69.61.200.104:36181` | SOCKS5 | 🇺🇸 US | Elite | — | — |
@@ -46,24 +42,21 @@ Public proxies collected from the internet and listed by [proxy.monster](https:/
 | `203.19.38.114:1080` | HTTP | 🇭🇰 HK | Elite | — | — |
 | `208.102.51.6:58208` | SOCKS5 | 🇺🇸 US | Elite | — | — |
 | `98.170.57.249:4145` | SOCKS4 | 🇺🇸 US | Elite | — | — |
+| `143.198.135.176:80` | HTTP | 🇺🇸 US | Elite | — | — |
 | `34.122.187.196:80` | HTTP | 🇺🇸 US | Elite | — | — |
+| `177.85.65.177:4153` | SOCKS4 | 🇧🇷 BR | — | — | — |
+| `49.207.177.65:5678` | SOCKS4 | 🇮🇳 IN | — | — | — |
+| `50.238.47.86:32100` | SOCKS4 | 🇺🇸 US | — | — | — |
+| `94.247.241.70:51006` | SOCKS4 | 🇷🇺 RU | — | — | — |
 | `103.23.100.9:1080` | SOCKS4 | 🇮🇩 ID | Elite | — | — |
-| `117.198.221.34:4153` | SOCKS4 | 🇮🇳 IN | — | — | — |
 | `124.248.164.36:1080` | SOCKS4 | 🇰🇭 KH | Elite | — | — |
-| `163.47.145.59:1080` | SOCKS4 | 🇧🇩 BD | — | — | — |
 | `196.251.217.203:1080` | SOCKS4 | 🇿🇦 ZA | Elite | — | — |
-| `202.142.169.142:1080` | SOCKS4 | 🇵🇰 PK | — | — | — |
 | `24.37.245.42:51056` | SOCKS4 | 🇨🇦 CA | — | — | — |
-| `27.110.168.74:1080` | SOCKS4 | 🇵🇭 PH | — | — | — |
-| `36.88.242.103:1080` | SOCKS4 | 🇮🇩 ID | — | — | — |
 | `43.160.245.155:8080` | SOCKS4 | 🇸🇬 SG | Elite | — | — |
-| `43.248.27.11:54730` | SOCKS4 | 🇮🇩 ID | — | — | — |
-| `60.217.64.237:35292` | SOCKS4 | 🇨🇳 CN | — | — | — |
 | `103.174.122.197:8199` | SOCKS5 | 🇮🇩 ID | — | — | — |
 | `114.34.205.21:1080` | SOCKS5 | 🇯🇵 JP | Elite | — | — |
 | `178.253.103.168:1080` | SOCKS5 | 🇸🇾 SY | Elite | — | — |
 | `183.106.215.208:1080` | SOCKS5 | 🇰🇷 KR | Elite | — | — |
-| `187.86.153.254:30660` | SOCKS4 |  — | — | — | — |
 | `201.184.177.10:4153` | SOCKS4 | 🇨🇴 CO | Elite | — | — |
 | `36.64.27.123:5678` | SOCKS4 | 🇮🇩 ID | Elite | — | — |
 | `83.56.15.57:5678` | SOCKS4 |  — | — | — | — |
@@ -77,7 +70,6 @@ Public proxies collected from the internet and listed by [proxy.monster](https:/
 | `138.68.235.51:80` | HTTP | 🇺🇸 US | Elite | — | — |
 | `98.188.47.132:4145` | SOCKS5 | 🇺🇸 US | Elite | — | — |
 | `98.190.239.3:4145` | SOCKS4 | 🇺🇸 US | Elite | — | — |
-| `51.75.206.209:80` | HTTP | 🇫🇷 FR | Elite | — | — |
 | `24.249.199.4:4145` | SOCKS4 | 🇺🇸 US | Elite | — | — |
 | `74.119.147.209:4145` | SOCKS4 | 🇺🇸 US | Elite | — | — |
 | `1.179.151.165:31948` | SOCKS4 | 🇹🇭 TH | Elite | — | — |
@@ -87,32 +79,40 @@ Public proxies collected from the internet and listed by [proxy.monster](https:/
 | `34.140.137.151:80` | HTTP | 🇧🇪 BE | Elite | — | — |
 | `34.81.160.132:80` | HTTP | 🇹🇼 TW | Elite | — | — |
 | `184.178.172.13:15311` | SOCKS5 | 🇺🇸 US | Elite | — | — |
-| `143.198.135.176:80` | HTTP | 🇺🇸 US | Elite | — | — |
 | `185.135.69.34:80` | HTTP | 🇮🇶 IQ | Elite | — | — |
 | `184.181.217.201:4145` | SOCKS4 | 🇺🇸 US | Elite | — | — |
 | `184.178.172.26:4145` | SOCKS5 | 🇺🇸 US | Elite | — | — |
 | `184.178.172.14:4145` | SOCKS4 | 🇺🇸 US | Elite | — | — |
+| `137.66.1.45:80` | HTTP | 🇺🇸 US | Transparent | — | — |
 | `98.188.47.132:4145` | SOCKS4 | 🇺🇸 US | Elite | — | — |
 | `184.178.172.25:15291` | SOCKS4 | 🇺🇸 US | Elite | — | — |
 | `20.98.234.24:8080` | HTTP |  — | — | — | — |
+| `117.198.221.34:4153` | SOCKS4 | 🇮🇳 IN | — | — | — |
+| `163.47.145.59:1080` | SOCKS4 | 🇧🇩 BD | — | — | — |
+| `202.142.169.142:1080` | SOCKS4 | 🇵🇰 PK | — | — | — |
+| `27.110.168.74:1080` | SOCKS4 | 🇵🇭 PH | — | — | — |
+| `36.88.242.103:1080` | SOCKS4 | 🇮🇩 ID | — | — | — |
+| `43.248.27.11:54730` | SOCKS4 | 🇮🇩 ID | — | — | — |
+| `60.217.64.237:35292` | SOCKS4 | 🇨🇳 CN | — | — | — |
+| `187.86.153.254:30660` | SOCKS4 |  — | — | — | — |
 | `97.74.87.226:80` | HTTP | 🇸🇬 SG | — | — | — |
 | `102.244.78.61:8082` | HTTP | 🇨🇲 CM | — | — | — |
-| `140.238.32.108:3128` | HTTP | 🇯🇵 JP | — | — | — |
-| `190.12.150.244:999` | HTTP | 🇪🇨 EC | — | — | — |
-| `190.123.83.137:999` | HTTP | 🇦🇷 AR | — | — | — |
 | `200.70.35.2:8080` | HTTP | 🇦🇷 AR | — | — | — |
-| `103.150.109.242:1080` | SOCKS4 | 🇮🇩 ID | — | — | — |
-| `103.175.127.230:60606` | SOCKS4 | 🇧🇩 BD | — | — | — |
-| `103.18.47.79:4145` | SOCKS4 | 🇮🇩 ID | — | — | — |
-| `103.97.94.22:4153` | SOCKS4 | 🇮🇳 IN | — | — | — |
-| `113.53.29.228:13629` | SOCKS4 | 🇹🇭 TH | — | — | — |
 | `114.108.177.104:60984` | SOCKS4 | 🇰🇷 KR | Elite | — | — |
 | `116.212.156.72:1080` | SOCKS4 | 🇰🇭 KH | Elite | — | — |
 | `119.93.82.236:1080` | SOCKS4 | 🇵🇭 PH | Elite | — | — |
 | `125.25.57.57:4153` | SOCKS4 | 🇹🇭 TH | Elite | — | — |
 | `125.26.4.197:4145` | SOCKS4 | 🇹🇭 TH | — | — | — |
-| `139.5.71.164:1080` | SOCKS4 | 🇳🇵 NP | — | — | — |
 | `177.253.226.210:1080` | SOCKS4 | 🇨🇴 CO | Elite | — | — |
+| `181.205.207.66:1080` | SOCKS4 | 🇨🇴 CO | Elite | — | — |
+| `187.251.238.214:1080` | SOCKS4 | 🇲🇽 MX | Elite | — | — |
+| `190.104.26.227:33638` | SOCKS4 | 🇧🇴 BO | Elite | — | — |
+| `190.13.147.241:5678` | SOCKS4 | 🇨🇱 CL | Elite | — | — |
+| `190.89.104.48:5432` | SOCKS4 | 🇧🇷 BR | Elite | — | — |
+| `194.44.139.142:1080` | SOCKS4 | 🇺🇦 UA | Elite | — | — |
+| `212.39.114.139:5678` | SOCKS4 | 🇧🇦 BA | Elite | — | — |
+| `43.231.22.146:1080` | SOCKS4 | 🇧🇩 BD | Elite | — | — |
+| `46.55.3.113:1080` | SOCKS4 | 🇲🇩 MD | Elite | — | — |
 
 The whole list is in the files below.
 
