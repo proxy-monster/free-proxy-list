@@ -2,45 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797914183,
+ "updated_at": 1797914480,
  "mode": "checked",
  "filter": {
   "country": "SE"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
   {
-   "ip": "153.72.71.245",
-   "port": 8080,
-   "protocol": "https",
-   "country": "SE",
-   "anonymity": null,
-   "latency_ms": 605,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1797914183
-  },
-  {
-   "ip": "176.111.37.5",
-   "port": 39811,
-   "protocol": "https",
-   "country": "SE",
-   "anonymity": "transparent",
-   "latency_ms": 881,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1797914183
-  },
-  {
-   "ip": "95.84.154.164",
-   "port": 1080,
-   "protocol": "http",
+   "ip": "188.150.229.60",
+   "port": 5678,
+   "protocol": "socks4",
    "country": "SE",
    "anonymity": "elite",
-   "latency_ms": 1560,
-   "uptime": 92,
+   "latency_ms": 241,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1797914183
+   "checked_at": 1797914480
   },
   {
    "ip": "95.84.154.164",
@@ -48,10 +26,54 @@
    "protocol": "socks4",
    "country": "SE",
    "anonymity": "elite",
-   "latency_ms": 2506,
+   "latency_ms": 604,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1797914183
+   "checked_at": 1797914480
+  },
+  {
+   "ip": "153.72.71.245",
+   "port": 8080,
+   "protocol": "https",
+   "country": "SE",
+   "anonymity": null,
+   "latency_ms": 610,
+   "uptime": 100,
+   "checks": 24,
+   "checked_at": 1797914480
+  },
+  {
+   "ip": "95.84.154.164",
+   "port": 1080,
+   "protocol": "https",
+   "country": "SE",
+   "anonymity": "elite",
+   "latency_ms": 1086,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1797914480
+  },
+  {
+   "ip": "176.111.37.5",
+   "port": 39811,
+   "protocol": "https",
+   "country": "SE",
+   "anonymity": "transparent",
+   "latency_ms": 1671,
+   "uptime": 100,
+   "checks": 24,
+   "checked_at": 1797914480
+  },
+  {
+   "ip": "95.84.154.164",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "SE",
+   "anonymity": "elite",
+   "latency_ms": 1759,
+   "uptime": 75,
+   "checks": 24,
+   "checked_at": 1797914480
   }
  ]
 }
