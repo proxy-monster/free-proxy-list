@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797981878,
+ "updated_at": 1797982179,
  "mode": "checked",
  "filter": {
   "country": "IT"
@@ -15,10 +15,21 @@
    "protocol": "https",
    "country": "IT",
    "anonymity": null,
-   "latency_ms": 282,
+   "latency_ms": 312,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797981878
+   "checked_at": 1797982179
+  },
+  {
+   "ip": "91.192.25.158",
+   "port": 4145,
+   "protocol": "socks4",
+   "country": "IT",
+   "anonymity": "elite",
+   "latency_ms": 2072,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1797982179
   },
   {
    "ip": "193.135.146.129",
@@ -26,21 +37,21 @@
    "protocol": "socks5",
    "country": "IT",
    "anonymity": "elite",
-   "latency_ms": 3298,
+   "latency_ms": 3326,
    "uptime": 21,
    "checks": 24,
-   "checked_at": 1797981878
+   "checked_at": 1797982179
   },
   {
-   "ip": "178.237.2.126",
-   "port": 1080,
-   "protocol": "socks5",
+   "ip": "149.86.203.217",
+   "port": 8080,
+   "protocol": "http",
    "country": "IT",
-   "anonymity": "elite",
-   "latency_ms": 3353,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1797981878
+   "anonymity": "transparent",
+   "latency_ms": 6301,
+   "uptime": 39,
+   "checks": 23,
+   "checked_at": 1797982179
   },
   {
    "ip": "77.242.177.57",
@@ -48,21 +59,10 @@
    "protocol": "http",
    "country": "IT",
    "anonymity": "anonymous",
-   "latency_ms": 7722,
+   "latency_ms": 7407,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1797981878
-  },
-  {
-   "ip": "5.249.145.235",
-   "port": 3200,
-   "protocol": "http",
-   "country": "IT",
-   "anonymity": "transparent",
-   "latency_ms": 7935,
-   "uptime": 63,
-   "checks": 24,
-   "checked_at": 1797981878
+   "checked_at": 1797982179
   }
  ]
 }
