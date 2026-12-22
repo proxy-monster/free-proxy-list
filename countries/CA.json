@@ -2,23 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797972267,
+ "updated_at": 1797972565,
  "mode": "checked",
  "filter": {
   "country": "CA"
  },
- "count": 4,
+ "count": 3,
  "proxies": [
   {
-   "ip": "153.72.224.168",
-   "port": 8080,
-   "protocol": "https",
+   "ip": "142.112.52.229",
+   "port": 8443,
+   "protocol": "socks4",
    "country": "CA",
-   "anonymity": null,
-   "latency_ms": 648,
-   "uptime": 96,
+   "anonymity": "elite",
+   "latency_ms": 581,
+   "uptime": 17,
    "checks": 24,
-   "checked_at": 1797972267
+   "checked_at": 1797972565
   },
   {
    "ip": "153.72.224.200",
@@ -26,32 +26,21 @@
    "protocol": "https",
    "country": "CA",
    "anonymity": null,
-   "latency_ms": 1166,
+   "latency_ms": 1142,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1797972267
+   "checked_at": 1797972565
   },
   {
-   "ip": "209.97.204.2",
+   "ip": "153.72.224.168",
    "port": 8080,
    "protocol": "https",
    "country": "CA",
-   "anonymity": "transparent",
-   "latency_ms": 7805,
-   "uptime": 21,
+   "anonymity": null,
+   "latency_ms": 1144,
+   "uptime": 96,
    "checks": 24,
-   "checked_at": 1797972267
-  },
-  {
-   "ip": "149.248.18.106",
-   "port": 1081,
-   "protocol": "socks4",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 9532,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1797972267
+   "checked_at": 1797972565
   }
  ]
 }
