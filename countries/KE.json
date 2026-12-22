@@ -2,45 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797897678,
+ "updated_at": 1797897983,
  "mode": "checked",
  "filter": {
   "country": "KE"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
-  {
-   "ip": "41.139.159.185",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "KE",
-   "anonymity": "elite",
-   "latency_ms": 817,
-   "uptime": 63,
-   "checks": 24,
-   "checked_at": 1797897678
-  },
   {
    "ip": "41.72.199.207",
    "port": 1080,
    "protocol": "socks5",
    "country": "KE",
    "anonymity": "elite",
-   "latency_ms": 1745,
-   "uptime": 29,
+   "latency_ms": 1326,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797897678
+   "checked_at": 1797897983
   },
   {
-   "ip": "102.0.28.78",
-   "port": 8083,
+   "ip": "102.210.40.125",
+   "port": 8080,
    "protocol": "https",
    "country": "KE",
-   "anonymity": "transparent",
-   "latency_ms": 3785,
-   "uptime": 8,
+   "anonymity": null,
+   "latency_ms": 1362,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1797897678
+   "checked_at": 1797897983
+  },
+  {
+   "ip": "102.215.79.121",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KE",
+   "anonymity": null,
+   "latency_ms": 1686,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797897983
+  },
+  {
+   "ip": "41.139.159.185",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 1856,
+   "uptime": 67,
+   "checks": 24,
+   "checked_at": 1797897983
   },
   {
    "ip": "102.0.16.14",
@@ -48,10 +59,10 @@
    "protocol": "http",
    "country": "KE",
    "anonymity": "transparent",
-   "latency_ms": 4013,
-   "uptime": 29,
+   "latency_ms": 4898,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797897678
+   "checked_at": 1797897983
   }
  ]
 }
