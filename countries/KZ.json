@@ -2,132 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797970604,
- "mode": "collected",
+ "updated_at": 1797970799,
+ "mode": "checked",
  "filter": {
   "country": "KZ"
  },
- "count": 10,
+ "count": 2,
  "proxies": [
   {
-   "ip": "37.208.45.30",
+   "ip": "91.229.151.118",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KZ",
+   "anonymity": null,
+   "latency_ms": 4142,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1797970799
+  },
+  {
+   "ip": "31.169.30.214",
    "port": 1080,
    "protocol": "socks5",
    "country": "KZ",
    "anonymity": "elite",
-   "latency_ms": null,
-   "uptime": null,
-   "checks": 0,
-   "checked_at": null,
-   "last_seen": 1797970603
-  },
-  {
-   "ip": "188.0.153.235",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KZ",
-   "anonymity": "elite",
-   "latency_ms": null,
-   "uptime": null,
-   "checks": 0,
-   "checked_at": null,
-   "last_seen": 1797970603
-  },
-  {
-   "ip": "31.43.179.235",
-   "port": 80,
-   "protocol": "http",
-   "country": "KZ",
-   "anonymity": null,
-   "latency_ms": null,
-   "uptime": null,
-   "checks": 0,
-   "checked_at": null,
-   "last_seen": 1797970483
-  },
-  {
-   "ip": "31.43.179.94",
-   "port": 80,
-   "protocol": "http",
-   "country": "KZ",
-   "anonymity": null,
-   "latency_ms": null,
-   "uptime": null,
-   "checks": 0,
-   "checked_at": null,
-   "last_seen": 1797970483
-  },
-  {
-   "ip": "31.43.179.163",
-   "port": 80,
-   "protocol": "http",
-   "country": "KZ",
-   "anonymity": null,
-   "latency_ms": null,
-   "uptime": null,
-   "checks": 0,
-   "checked_at": null,
-   "last_seen": 1797970483
-  },
-  {
-   "ip": "31.43.179.164",
-   "port": 80,
-   "protocol": "http",
-   "country": "KZ",
-   "anonymity": null,
-   "latency_ms": null,
-   "uptime": null,
-   "checks": 0,
-   "checked_at": null,
-   "last_seen": 1797970483
-  },
-  {
-   "ip": "31.43.179.182",
-   "port": 80,
-   "protocol": "http",
-   "country": "KZ",
-   "anonymity": null,
-   "latency_ms": null,
-   "uptime": null,
-   "checks": 0,
-   "checked_at": null,
-   "last_seen": 1797970483
-  },
-  {
-   "ip": "31.43.179.232",
-   "port": 80,
-   "protocol": "http",
-   "country": "KZ",
-   "anonymity": null,
-   "latency_ms": null,
-   "uptime": null,
-   "checks": 0,
-   "checked_at": null,
-   "last_seen": 1797970483
-  },
-  {
-   "ip": "109.248.131.121",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "KZ",
-   "anonymity": "elite",
-   "latency_ms": null,
-   "uptime": null,
-   "checks": 0,
-   "checked_at": null,
-   "last_seen": 1797970603
-  },
-  {
-   "ip": "46.8.252.18",
-   "port": 8123,
-   "protocol": "http",
-   "country": "KZ",
-   "anonymity": null,
-   "latency_ms": null,
-   "uptime": null,
-   "checks": 0,
-   "checked_at": null,
-   "last_seen": 1797970543
+   "latency_ms": 4198,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1797970799
   }
  ]
 }
