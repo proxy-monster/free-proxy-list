@@ -2,56 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797981578,
+ "updated_at": 1797981878,
  "mode": "checked",
  "filter": {
   "country": "KR"
  },
- "count": 11,
+ "count": 9,
  "proxies": [
+  {
+   "ip": "152.70.237.238",
+   "port": 3128,
+   "protocol": "socks4",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 1227,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1797981878
+  },
   {
    "ip": "8.213.151.128",
    "port": 3128,
    "protocol": "http",
    "country": "KR",
    "anonymity": "transparent",
-   "latency_ms": 1542,
+   "latency_ms": 1585,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797981578
-  },
-  {
-   "ip": "121.169.46.116",
-   "port": 1090,
-   "protocol": "socks5",
-   "country": "KR",
-   "anonymity": "elite",
-   "latency_ms": 1777,
-   "uptime": 96,
-   "checks": 24,
-   "checked_at": 1797981578
-  },
-  {
-   "ip": "183.106.215.208",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KR",
-   "anonymity": "elite",
-   "latency_ms": 1866,
-   "uptime": 92,
-   "checks": 24,
-   "checked_at": 1797981578
-  },
-  {
-   "ip": "183.106.215.208",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "KR",
-   "anonymity": "elite",
-   "latency_ms": 1909,
-   "uptime": 83,
-   "checks": 24,
-   "checked_at": 1797981578
+   "checked_at": 1797981878
   },
   {
    "ip": "153.72.224.8",
@@ -59,21 +37,10 @@
    "protocol": "https",
    "country": "KR",
    "anonymity": null,
-   "latency_ms": 2355,
+   "latency_ms": 2373,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797981578
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10915,
-   "protocol": "socks5",
-   "country": "KR",
-   "anonymity": "elite",
-   "latency_ms": 2468,
-   "uptime": 71,
-   "checks": 24,
-   "checked_at": 1797981578
+   "checked_at": 1797981878
   },
   {
    "ip": "43.155.215.149",
@@ -81,54 +48,65 @@
    "protocol": "socks4",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 2905,
-   "uptime": 21,
+   "latency_ms": 2426,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1797981578
+   "checked_at": 1797981878
+  },
+  {
+   "ip": "183.106.215.208",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 2529,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1797981878
+  },
+  {
+   "ip": "121.169.46.116",
+   "port": 1090,
+   "protocol": "socks5",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 3521,
+   "uptime": 100,
+   "checks": 24,
+   "checked_at": 1797981878
   },
   {
    "ip": "111.119.162.248",
    "port": 10915,
+   "protocol": "socks5",
+   "country": "KR",
+   "anonymity": "elite",
+   "latency_ms": 3579,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1797981878
+  },
+  {
+   "ip": "114.108.177.104",
+   "port": 60984,
    "protocol": "socks4",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 4357,
-   "uptime": 54,
+   "latency_ms": 4017,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797981578
-  },
-  {
-   "ip": "43.108.108.171",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KR",
-   "anonymity": "elite",
-   "latency_ms": 4638,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797981578
+   "checked_at": 1797981878
   },
   {
    "ip": "111.119.162.248",
    "port": 10915,
-   "protocol": "https",
+   "protocol": "http",
    "country": "KR",
    "anonymity": "elite",
-   "latency_ms": 5621,
+   "latency_ms": 9166,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1797981578
-  },
-  {
-   "ip": "158.179.171.148",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KR",
-   "anonymity": "elite",
-   "latency_ms": 8588,
-   "uptime": 31,
-   "checks": 16,
-   "checked_at": 1797981578
+   "checked_at": 1797981878
   }
  ]
 }
