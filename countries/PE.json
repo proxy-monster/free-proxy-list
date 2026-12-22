@@ -2,23 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797900977,
+ "updated_at": 1797901287,
  "mode": "checked",
  "filter": {
   "country": "PE"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
   {
-   "ip": "200.62.236.154",
-   "port": 1080,
+   "ip": "190.12.95.170",
+   "port": 37209,
    "protocol": "socks4",
    "country": "PE",
    "anonymity": "elite",
-   "latency_ms": 1167,
-   "uptime": 38,
+   "latency_ms": 2122,
+   "uptime": 71,
    "checks": 24,
-   "checked_at": 1797900977
+   "checked_at": 1797901287
   },
   {
    "ip": "190.108.82.244",
@@ -26,21 +26,54 @@
    "protocol": "https",
    "country": "PE",
    "anonymity": null,
-   "latency_ms": 4724,
-   "uptime": 42,
+   "latency_ms": 2766,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1797900977
+   "checked_at": 1797901287
   },
   {
-   "ip": "209.61.77.188",
+   "ip": "38.19.229.209",
+   "port": 999,
+   "protocol": "http",
+   "country": "PE",
+   "anonymity": "transparent",
+   "latency_ms": 3097,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797901287
+  },
+  {
+   "ip": "45.5.57.58",
    "port": 999,
    "protocol": "https",
    "country": "PE",
    "anonymity": null,
-   "latency_ms": 7832,
+   "latency_ms": 3122,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797901287
+  },
+  {
+   "ip": "200.62.236.154",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "PE",
+   "anonymity": "elite",
+   "latency_ms": 4212,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797901287
+  },
+  {
+   "ip": "209.61.77.188",
+   "port": 999,
+   "protocol": "http",
+   "country": "PE",
+   "anonymity": "transparent",
+   "latency_ms": 4524,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1797900977
+   "checked_at": 1797901287
   }
  ]
 }
