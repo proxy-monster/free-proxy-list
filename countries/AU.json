@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797975576,
+ "updated_at": 1797975876,
  "mode": "checked",
  "filter": {
   "country": "AU"
@@ -10,15 +10,26 @@
  "count": 4,
  "proxies": [
   {
+   "ip": "3.106.217.241",
+   "port": 3128,
+   "protocol": "https",
+   "country": "AU",
+   "anonymity": "elite",
+   "latency_ms": 2076,
+   "uptime": 100,
+   "checks": 3,
+   "checked_at": 1797975876
+  },
+  {
    "ip": "153.72.224.64",
    "port": 8080,
    "protocol": "https",
    "country": "AU",
    "anonymity": null,
-   "latency_ms": 2728,
+   "latency_ms": 2717,
    "uptime": 100,
-   "checks": 16,
-   "checked_at": 1797975576
+   "checks": 17,
+   "checked_at": 1797975876
   },
   {
    "ip": "114.111.151.41",
@@ -26,32 +37,21 @@
    "protocol": "http",
    "country": "AU",
    "anonymity": "elite",
-   "latency_ms": 3477,
+   "latency_ms": 7215,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1797975576
+   "checked_at": 1797975876
   },
   {
-   "ip": "103.248.47.230",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "AU",
-   "anonymity": "elite",
-   "latency_ms": 4597,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1797975576
-  },
-  {
-   "ip": "3.106.217.241",
-   "port": 3128,
+   "ip": "46.250.244.221",
+   "port": 8080,
    "protocol": "https",
    "country": "AU",
-   "anonymity": "elite",
-   "latency_ms": 6701,
-   "uptime": 100,
-   "checks": 2,
-   "checked_at": 1797975576
+   "anonymity": "transparent",
+   "latency_ms": 8444,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797975876
   }
  ]
 }
