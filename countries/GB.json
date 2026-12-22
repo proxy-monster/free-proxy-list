@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797910585,
+ "updated_at": 1797910888,
  "mode": "checked",
  "filter": {
   "country": "GB"
  },
- "count": 6,
+ "count": 5,
  "proxies": [
   {
    "ip": "153.72.224.240",
@@ -15,54 +15,21 @@
    "protocol": "https",
    "country": "GB",
    "anonymity": null,
-   "latency_ms": 470,
+   "latency_ms": 489,
    "uptime": 100,
-   "checks": 22,
-   "checked_at": 1797910585
-  },
-  {
-   "ip": "157.90.113.23",
-   "port": 9052,
-   "protocol": "socks4",
-   "country": "GB",
-   "anonymity": "elite",
-   "latency_ms": 889,
-   "uptime": 67,
-   "checks": 24,
-   "checked_at": 1797910585
+   "checks": 23,
+   "checked_at": 1797910888
   },
   {
    "ip": "111.119.162.248",
-   "port": 10900,
-   "protocol": "http",
+   "port": 10949,
+   "protocol": "socks5",
    "country": "GB",
    "anonymity": "elite",
-   "latency_ms": 4781,
-   "uptime": 38,
+   "latency_ms": 2371,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1797910585
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10900,
-   "protocol": "socks4",
-   "country": "GB",
-   "anonymity": "elite",
-   "latency_ms": 8197,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797910585
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10916,
-   "protocol": "https",
-   "country": "GB",
-   "anonymity": "elite",
-   "latency_ms": 9014,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1797910585
+   "checked_at": 1797910888
   },
   {
    "ip": "111.119.162.248",
@@ -70,10 +37,32 @@
    "protocol": "socks5",
    "country": "GB",
    "anonymity": "elite",
-   "latency_ms": 9862,
-   "uptime": 29,
+   "latency_ms": 5261,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1797910585
+   "checked_at": 1797910888
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10900,
+   "protocol": "socks4",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 8101,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1797910888
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10900,
+   "protocol": "https",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 9676,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1797910888
   }
  ]
 }
