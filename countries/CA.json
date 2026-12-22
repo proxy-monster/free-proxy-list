@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797976177,
+ "updated_at": 1797976474,
  "mode": "checked",
  "filter": {
   "country": "CA"
@@ -10,15 +10,26 @@
  "count": 5,
  "proxies": [
   {
-   "ip": "142.112.52.229",
-   "port": 8443,
+   "ip": "153.72.224.168",
+   "port": 8080,
+   "protocol": "https",
+   "country": "CA",
+   "anonymity": null,
+   "latency_ms": 611,
+   "uptime": 100,
+   "checks": 24,
+   "checked_at": 1797976474
+  },
+  {
+   "ip": "50.67.100.178",
+   "port": 8080,
    "protocol": "socks4",
    "country": "CA",
    "anonymity": "elite",
-   "latency_ms": 497,
-   "uptime": 21,
+   "latency_ms": 727,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797976177
+   "checked_at": 1797976474
   },
   {
    "ip": "153.72.224.200",
@@ -26,32 +37,21 @@
    "protocol": "https",
    "country": "CA",
    "anonymity": null,
-   "latency_ms": 606,
+   "latency_ms": 1145,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1797976177
+   "checked_at": 1797976474
   },
   {
-   "ip": "24.37.245.42",
-   "port": 51056,
-   "protocol": "socks4",
-   "country": "CA",
-   "anonymity": "elite",
-   "latency_ms": 607,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1797976177
-  },
-  {
-   "ip": "153.72.224.168",
-   "port": 8080,
+   "ip": "184.70.113.34",
+   "port": 3128,
    "protocol": "https",
    "country": "CA",
-   "anonymity": null,
-   "latency_ms": 1104,
-   "uptime": 100,
+   "anonymity": "transparent",
+   "latency_ms": 1820,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797976177
+   "checked_at": 1797976474
   },
   {
    "ip": "209.97.204.2",
@@ -59,10 +59,10 @@
    "protocol": "https",
    "country": "CA",
    "anonymity": null,
-   "latency_ms": 1623,
-   "uptime": 33,
+   "latency_ms": 4565,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1797976177
+   "checked_at": 1797976474
   }
  ]
 }
