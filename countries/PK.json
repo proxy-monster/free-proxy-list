@@ -2,67 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798044545,
+ "updated_at": 1798044833,
  "mode": "checked",
  "filter": {
   "country": "PK"
  },
- "count": 5,
+ "count": 4,
  "proxies": [
   {
-   "ip": "58.65.167.165",
-   "port": 4145,
-   "protocol": "socks4",
+   "ip": "124.109.53.50",
+   "port": 8080,
+   "protocol": "https",
    "country": "PK",
    "anonymity": "elite",
-   "latency_ms": 659,
-   "uptime": 54,
+   "latency_ms": 1107,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798044545
+   "checked_at": 1798044833
   },
   {
-   "ip": "103.178.120.53",
+   "ip": "27.54.121.90",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "PK",
+   "anonymity": "elite",
+   "latency_ms": 1978,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1798044833
+  },
+  {
+   "ip": "202.142.169.142",
    "port": 1080,
    "protocol": "socks4",
    "country": "PK",
    "anonymity": "elite",
-   "latency_ms": 667,
-   "uptime": 42,
+   "latency_ms": 2692,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1798044545
+   "checked_at": 1798044833
   },
   {
-   "ip": "202.165.232.238",
+   "ip": "163.61.129.196",
    "port": 8080,
    "protocol": "http",
    "country": "PK",
    "anonymity": "transparent",
-   "latency_ms": 4863,
+   "latency_ms": 4395,
    "uptime": 17,
    "checks": 24,
-   "checked_at": 1798044545
-  },
-  {
-   "ip": "110.39.13.162",
-   "port": 1,
-   "protocol": "https",
-   "country": "PK",
-   "anonymity": null,
-   "latency_ms": 5015,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798044545
-  },
-  {
-   "ip": "110.39.13.162",
-   "port": 8080,
-   "protocol": "https",
-   "country": "PK",
-   "anonymity": null,
-   "latency_ms": 5145,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1798044545
+   "checked_at": 1798044833
   }
  ]
 }
