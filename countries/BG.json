@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798060145,
+ "updated_at": 1798060438,
  "mode": "checked",
  "filter": {
   "country": "BG"
@@ -10,15 +10,37 @@
  "count": 5,
  "proxies": [
   {
+   "ip": "213.149.154.213",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 270,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798060438
+  },
+  {
+   "ip": "212.5.132.74",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 306,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1798060438
+  },
+  {
    "ip": "213.169.33.3",
    "port": 8001,
-   "protocol": "http",
+   "protocol": "https",
    "country": "BG",
    "anonymity": "transparent",
-   "latency_ms": 985,
-   "uptime": 17,
+   "latency_ms": 1327,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798060145
+   "checked_at": 1798060438
   },
   {
    "ip": "217.145.94.124",
@@ -26,43 +48,21 @@
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 992,
-   "uptime": 71,
+   "latency_ms": 1556,
+   "uptime": 75,
    "checks": 24,
-   "checked_at": 1798060145
-  },
-  {
-   "ip": "79.110.118.15",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "BG",
-   "anonymity": "elite",
-   "latency_ms": 1486,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1798060145
+   "checked_at": 1798060438
   },
   {
    "ip": "213.169.33.7",
    "port": 8001,
    "protocol": "https",
    "country": "BG",
-   "anonymity": "transparent",
-   "latency_ms": 3253,
-   "uptime": 33,
+   "anonymity": null,
+   "latency_ms": 4742,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798060145
-  },
-  {
-   "ip": "91.92.78.207",
-   "port": 4145,
-   "protocol": "socks4",
-   "country": "BG",
-   "anonymity": "elite",
-   "latency_ms": 3293,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1798060145
+   "checked_at": 1798060438
   }
  ]
 }
