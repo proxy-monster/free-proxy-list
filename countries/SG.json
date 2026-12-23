@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798035535,
+ "updated_at": 1798035842,
  "mode": "checked",
  "filter": {
   "country": "SG"
  },
- "count": 7,
+ "count": 6,
  "proxies": [
   {
    "ip": "43.156.237.221",
@@ -15,10 +15,10 @@
    "protocol": "https",
    "country": "SG",
    "anonymity": null,
-   "latency_ms": 690,
+   "latency_ms": 738,
    "uptime": 83,
    "checks": 24,
-   "checked_at": 1798035535
+   "checked_at": 1798035842
   },
   {
    "ip": "43.156.236.238",
@@ -26,32 +26,21 @@
    "protocol": "https",
    "country": "SG",
    "anonymity": null,
-   "latency_ms": 711,
+   "latency_ms": 742,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1798035535
+   "checked_at": 1798035842
   },
   {
-   "ip": "8.219.97.248",
+   "ip": "129.226.206.61",
    "port": 80,
    "protocol": "https",
    "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 868,
-   "uptime": 63,
+   "anonymity": null,
+   "latency_ms": 744,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798035535
-  },
-  {
-   "ip": "43.160.245.155",
-   "port": 8080,
-   "protocol": "socks4",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 2083,
-   "uptime": 71,
-   "checks": 24,
-   "checked_at": 1798035535
+   "checked_at": 1798035842
   },
   {
    "ip": "111.119.162.248",
@@ -65,17 +54,6 @@
    "checked_at": 1798034936
   },
   {
-   "ip": "104.248.151.220",
-   "port": 57554,
-   "protocol": "socks5",
-   "country": "SG",
-   "anonymity": "elite",
-   "latency_ms": 5152,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798035535
-  },
-  {
    "ip": "111.119.162.248",
    "port": 10917,
    "protocol": "http",
@@ -85,6 +63,17 @@
    "uptime": 54,
    "checks": 24,
    "checked_at": 1798035236
+  },
+  {
+   "ip": "43.160.245.155",
+   "port": 8080,
+   "protocol": "socks4",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 8595,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1798035842
   }
  ]
 }
