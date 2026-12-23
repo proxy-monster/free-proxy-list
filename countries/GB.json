@@ -2,23 +2,89 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797984279,
+ "updated_at": 1797984575,
  "mode": "checked",
  "filter": {
   "country": "GB"
  },
- "count": 2,
+ "count": 8,
  "proxies": [
+  {
+   "ip": "34.105.252.3",
+   "port": 3128,
+   "protocol": "https",
+   "country": "GB",
+   "anonymity": null,
+   "latency_ms": 161,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1797984575
+  },
   {
    "ip": "153.72.224.240",
    "port": 8080,
    "protocol": "https",
    "country": "GB",
    "anonymity": null,
-   "latency_ms": 365,
+   "latency_ms": 475,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1797984279
+   "checked_at": 1797984575
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10900,
+   "protocol": "https",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 1270,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797984575
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10900,
+   "protocol": "socks5",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 1395,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1797984575
+  },
+  {
+   "ip": "157.90.113.23",
+   "port": 9052,
+   "protocol": "socks4",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 1706,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1797984575
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10916,
+   "protocol": "socks5",
+   "country": "GB",
+   "anonymity": "elite",
+   "latency_ms": 3496,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1797984575
+  },
+  {
+   "ip": "134.122.111.42",
+   "port": 3280,
+   "protocol": "http",
+   "country": "GB",
+   "anonymity": "transparent",
+   "latency_ms": 5698,
+   "uptime": 79,
+   "checks": 24,
+   "checked_at": 1797984575
   },
   {
    "ip": "8.208.113.220",
@@ -26,10 +92,10 @@
    "protocol": "http",
    "country": "GB",
    "anonymity": "transparent",
-   "latency_ms": 8166,
-   "uptime": 58,
+   "latency_ms": 7830,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1797984279
+   "checked_at": 1797984575
   }
  ]
 }
