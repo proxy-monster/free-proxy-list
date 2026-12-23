@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798066743,
+ "updated_at": 1798067040,
  "mode": "checked",
  "filter": {
   "country": "SG"
  },
- "count": 4,
+ "count": 7,
  "proxies": [
   {
    "ip": "43.156.237.221",
@@ -15,10 +15,10 @@
    "protocol": "https",
    "country": "SG",
    "anonymity": null,
-   "latency_ms": 687,
-   "uptime": 63,
+   "latency_ms": 688,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798066743
+   "checked_at": 1798067040
   },
   {
    "ip": "129.226.206.61",
@@ -26,10 +26,21 @@
    "protocol": "https",
    "country": "SG",
    "anonymity": null,
-   "latency_ms": 701,
-   "uptime": 67,
+   "latency_ms": 693,
+   "uptime": 71,
    "checks": 24,
-   "checked_at": 1798066743
+   "checked_at": 1798067040
+  },
+  {
+   "ip": "203.126.132.126",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 889,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1798067040
   },
   {
    "ip": "8.219.97.248",
@@ -37,10 +48,10 @@
    "protocol": "http",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 1175,
+   "latency_ms": 1153,
    "uptime": 71,
    "checks": 24,
-   "checked_at": 1798066743
+   "checked_at": 1798067040
   },
   {
    "ip": "43.160.245.155",
@@ -48,10 +59,32 @@
    "protocol": "socks4",
    "country": "SG",
    "anonymity": "elite",
-   "latency_ms": 8989,
+   "latency_ms": 2299,
    "uptime": 83,
    "checks": 24,
-   "checked_at": 1798066743
+   "checked_at": 1798067040
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10910,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": "elite",
+   "latency_ms": 2331,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798067040
+  },
+  {
+   "ip": "8.222.175.80",
+   "port": 6128,
+   "protocol": "https",
+   "country": "SG",
+   "anonymity": "transparent",
+   "latency_ms": 6971,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1798067040
   }
  ]
 }
