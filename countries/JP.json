@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798057740,
+ "updated_at": 1798058041,
  "mode": "checked",
  "filter": {
   "country": "JP"
  },
- "count": 16,
+ "count": 15,
  "proxies": [
   {
    "ip": "140.238.32.108",
@@ -15,21 +15,21 @@
    "protocol": "https",
    "country": "JP",
    "anonymity": "elite",
-   "latency_ms": 1081,
+   "latency_ms": 1061,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1798057740
+   "checked_at": 1798058041
   },
   {
-   "ip": "111.119.162.248",
-   "port": 10914,
-   "protocol": "socks4",
+   "ip": "18.222.231.188",
+   "port": 8000,
+   "protocol": "https",
    "country": "JP",
-   "anonymity": "elite",
-   "latency_ms": 1374,
-   "uptime": 17,
+   "anonymity": null,
+   "latency_ms": 1540,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798057740
+   "checked_at": 1798058041
   },
   {
    "ip": "101.36.104.46",
@@ -37,32 +37,10 @@
    "protocol": "socks5",
    "country": "JP",
    "anonymity": "elite",
-   "latency_ms": 1428,
+   "latency_ms": 1598,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798057740
-  },
-  {
-   "ip": "43.133.21.24",
-   "port": 3001,
-   "protocol": "socks5",
-   "country": "JP",
-   "anonymity": "elite",
-   "latency_ms": 1458,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1798057740
-  },
-  {
-   "ip": "101.36.104.239",
-   "port": 10808,
-   "protocol": "socks5",
-   "country": "JP",
-   "anonymity": "elite",
-   "latency_ms": 1556,
-   "uptime": 96,
-   "checks": 24,
-   "checked_at": 1798057740
+   "checked_at": 1798058041
   },
   {
    "ip": "151.243.153.157",
@@ -84,18 +62,40 @@
    "latency_ms": 1766,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798057740
+   "checked_at": 1798058041
+  },
+  {
+   "ip": "101.36.104.239",
+   "port": 10808,
+   "protocol": "socks5",
+   "country": "JP",
+   "anonymity": "elite",
+   "latency_ms": 1996,
+   "uptime": 96,
+   "checks": 24,
+   "checked_at": 1798058041
+  },
+  {
+   "ip": "43.153.182.11",
+   "port": 7777,
+   "protocol": "https",
+   "country": "JP",
+   "anonymity": null,
+   "latency_ms": 2049,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798058041
   },
   {
    "ip": "116.80.49.78",
    "port": 6000,
-   "protocol": "http",
+   "protocol": "https",
    "country": "JP",
-   "anonymity": "transparent",
-   "latency_ms": 2088,
-   "uptime": 33,
+   "anonymity": null,
+   "latency_ms": 2366,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798057740
+   "checked_at": 1798058041
   },
   {
    "ip": "111.119.162.248",
@@ -131,48 +131,15 @@
    "checked_at": 1798057740
   },
   {
-   "ip": "47.79.33.142",
-   "port": 3128,
+   "ip": "45.43.60.220",
+   "port": 8080,
    "protocol": "http",
    "country": "JP",
-   "anonymity": "transparent",
-   "latency_ms": 4867,
-   "uptime": 88,
-   "checks": 24,
-   "checked_at": 1798057740
-  },
-  {
-   "ip": "43.153.182.11",
-   "port": 7777,
-   "protocol": "https",
-   "country": "JP",
-   "anonymity": null,
-   "latency_ms": 5519,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1798057740
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10922,
-   "protocol": "https",
-   "country": "JP",
-   "anonymity": null,
-   "latency_ms": 5523,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798057740
-  },
-  {
-   "ip": "111.119.162.248",
-   "port": 10913,
-   "protocol": "https",
-   "country": "JP",
    "anonymity": "elite",
-   "latency_ms": 6794,
-   "uptime": 21,
+   "latency_ms": 5590,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1798057740
+   "checked_at": 1798058041
   },
   {
    "ip": "3.112.2.13",
@@ -184,6 +151,28 @@
    "uptime": 79,
    "checks": 24,
    "checked_at": 1798057445
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10913,
+   "protocol": "https",
+   "country": "JP",
+   "anonymity": null,
+   "latency_ms": 9416,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798058041
+  },
+  {
+   "ip": "111.119.162.248",
+   "port": 10922,
+   "protocol": "http",
+   "country": "JP",
+   "anonymity": "elite",
+   "latency_ms": 9542,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798058041
   }
  ]
 }
