@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1797984575,
- "mode": "checked",
+ "updated_at": 1798025324,
+ "mode": "collected",
  "filter": {
   "country": "BE"
  },
- "count": 2,
+ "count": 4,
  "proxies": [
   {
    "ip": "34.140.137.151",
@@ -15,21 +15,47 @@
    "protocol": "http",
    "country": "BE",
    "anonymity": "elite",
-   "latency_ms": 99,
-   "uptime": 75,
-   "checks": 24,
-   "checked_at": 1797984575
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1798025263
   },
   {
    "ip": "153.72.224.160",
    "port": 8080,
-   "protocol": "https",
+   "protocol": "http",
    "country": "BE",
    "anonymity": null,
-   "latency_ms": 347,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1797984575
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1798025263
+  },
+  {
+   "ip": "83.166.105.238",
+   "port": 10808,
+   "protocol": "socks5",
+   "country": "BE",
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1798025143
+  },
+  {
+   "ip": "83.166.105.238",
+   "port": 10808,
+   "protocol": "http",
+   "country": "BE",
+   "anonymity": null,
+   "latency_ms": null,
+   "uptime": null,
+   "checks": 0,
+   "checked_at": null,
+   "last_seen": 1798025143
   }
  ]
 }
