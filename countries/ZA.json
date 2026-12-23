@@ -2,23 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798037943,
+ "updated_at": 1798038238,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 2,
+ "count": 7,
  "proxies": [
   {
    "ip": "156.155.50.93",
    "port": 8080,
-   "protocol": "https",
+   "protocol": "http",
    "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 2906,
-   "uptime": 21,
+   "anonymity": "transparent",
+   "latency_ms": 2209,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1798037943
+   "checked_at": 1798038238
   },
   {
    "ip": "196.223.129.21",
@@ -26,10 +26,65 @@
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 4924,
+   "latency_ms": 3103,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1798038238
+  },
+  {
+   "ip": "160.226.220.30",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 3859,
+   "uptime": 67,
+   "checks": 24,
+   "checked_at": 1798038238
+  },
+  {
+   "ip": "169.239.208.70",
+   "port": 8989,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 4215,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798038238
+  },
+  {
+   "ip": "196.251.222.226",
+   "port": 1080,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "transparent",
+   "latency_ms": 4726,
    "uptime": 58,
    "checks": 24,
-   "checked_at": 1798037943
+   "checked_at": 1798038238
+  },
+  {
+   "ip": "217.29.208.206",
+   "port": 9999,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 6529,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798038238
+  },
+  {
+   "ip": "102.222.240.10",
+   "port": 9999,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "transparent",
+   "latency_ms": 8121,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798038238
   }
  ]
 }
