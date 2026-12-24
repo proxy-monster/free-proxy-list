@@ -2,45 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798091042,
+ "updated_at": 1798091343,
  "mode": "checked",
  "filter": {
   "country": "KE"
  },
- "count": 6,
+ "count": 4,
  "proxies": [
+  {
+   "ip": "102.0.35.228",
+   "port": 8080,
+   "protocol": "http",
+   "country": "KE",
+   "anonymity": "transparent",
+   "latency_ms": 666,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1798091343
+  },
   {
    "ip": "102.0.5.116",
    "port": 1080,
    "protocol": "socks4",
    "country": "KE",
    "anonymity": "elite",
-   "latency_ms": 971,
-   "uptime": 50,
+   "latency_ms": 947,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798091042
-  },
-  {
-   "ip": "197.211.1.66",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KE",
-   "anonymity": "elite",
-   "latency_ms": 2390,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798091042
-  },
-  {
-   "ip": "102.201.110.207",
-   "port": 8080,
-   "protocol": "http",
-   "country": "KE",
-   "anonymity": "transparent",
-   "latency_ms": 2544,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798091042
+   "checked_at": 1798091343
   },
   {
    "ip": "102.209.18.158",
@@ -54,26 +43,15 @@
    "checked_at": 1798091042
   },
   {
-   "ip": "102.0.31.86",
-   "port": 8090,
+   "ip": "102.201.110.207",
+   "port": 8080,
    "protocol": "https",
    "country": "KE",
    "anonymity": null,
-   "latency_ms": 3288,
-   "uptime": 21,
+   "latency_ms": 6452,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1798091042
-  },
-  {
-   "ip": "102.213.179.210",
-   "port": 8080,
-   "protocol": "http",
-   "country": "KE",
-   "anonymity": "transparent",
-   "latency_ms": 6047,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798091042
+   "checked_at": 1798091343
   }
  ]
 }
