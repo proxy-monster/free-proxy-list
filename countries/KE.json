@@ -2,13 +2,24 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798072142,
+ "updated_at": 1798072445,
  "mode": "checked",
  "filter": {
   "country": "KE"
  },
- "count": 4,
+ "count": 8,
  "proxies": [
+  {
+   "ip": "102.0.37.170",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 673,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798072445
+  },
   {
    "ip": "102.216.85.18",
    "port": 8080,
@@ -21,26 +32,48 @@
    "checked_at": 1798071841
   },
   {
-   "ip": "102.203.101.103",
+   "ip": "154.79.251.168",
    "port": 1080,
    "protocol": "socks4",
    "country": "KE",
    "anonymity": "elite",
-   "latency_ms": 1853,
-   "uptime": 38,
+   "latency_ms": 2074,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798072142
+   "checked_at": 1798072445
   },
   {
-   "ip": "102.68.78.175",
+   "ip": "197.211.1.66",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 2176,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798072445
+  },
+  {
+   "ip": "197.232.25.204",
    "port": 8080,
    "protocol": "http",
    "country": "KE",
    "anonymity": "transparent",
-   "latency_ms": 5376,
-   "uptime": 8,
+   "latency_ms": 2551,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798072142
+   "checked_at": 1798072445
+  },
+  {
+   "ip": "102.0.5.116",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 3987,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1798072445
   },
   {
    "ip": "102.210.40.125",
@@ -52,6 +85,17 @@
    "uptime": 29,
    "checks": 24,
    "checked_at": 1798071841
+  },
+  {
+   "ip": "102.68.78.175",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KE",
+   "anonymity": null,
+   "latency_ms": 5891,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1798072445
   }
  ]
 }
