@@ -2,100 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798106045,
+ "updated_at": 1798106340,
  "mode": "checked",
  "filter": {
   "country": "FR"
  },
- "count": 11,
+ "count": 8,
  "proxies": [
+  {
+   "ip": "188.165.199.207",
+   "port": 80,
+   "protocol": "http",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 98,
+   "uptime": 88,
+   "checks": 24,
+   "checked_at": 1798106340
+  },
   {
    "ip": "169.58.121.28",
    "port": 6666,
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 192,
+   "latency_ms": 151,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798106045
-  },
-  {
-   "ip": "141.94.22.37",
-   "port": 3128,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 199,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1798106045
-  },
-  {
-   "ip": "37.187.109.70",
-   "port": 10111,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": "transparent",
-   "latency_ms": 225,
-   "uptime": 92,
-   "checks": 24,
-   "checked_at": 1798106045
-  },
-  {
-   "ip": "51.75.206.209",
-   "port": 80,
-   "protocol": "http",
-   "country": "FR",
-   "anonymity": "elite",
-   "latency_ms": 998,
-   "uptime": 79,
-   "checks": 24,
-   "checked_at": 1798106045
-  },
-  {
-   "ip": "95.178.108.189",
-   "port": 5678,
-   "protocol": "socks4",
-   "country": "FR",
-   "anonymity": "elite",
-   "latency_ms": 1198,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798106045
-  },
-  {
-   "ip": "195.154.176.34",
-   "port": 3128,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 2874,
-   "uptime": 63,
-   "checks": 24,
-   "checked_at": 1798106045
-  },
-  {
-   "ip": "16.51.53.116",
-   "port": 55665,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 3267,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798106045
-  },
-  {
-   "ip": "16.51.5.77",
-   "port": 15890,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 3451,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798106045
+   "checked_at": 1798106340
   },
   {
    "ip": "161.97.94.168",
@@ -103,32 +37,65 @@
    "protocol": "http",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 3755,
+   "latency_ms": 165,
    "uptime": 38,
    "checks": 24,
-   "checked_at": 1798106045
+   "checked_at": 1798106340
   },
   {
-   "ip": "92.205.186.129",
-   "port": 1080,
-   "protocol": "http",
-   "country": "FR",
-   "anonymity": "elite",
-   "latency_ms": 7872,
-   "uptime": 58,
-   "checks": 24,
-   "checked_at": 1798106045
-  },
-  {
-   "ip": "54.36.101.53",
+   "ip": "141.94.22.37",
    "port": 3128,
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 9614,
-   "uptime": 46,
+   "latency_ms": 206,
+   "uptime": 100,
    "checks": 24,
-   "checked_at": 1798106045
+   "checked_at": 1798106340
+  },
+  {
+   "ip": "37.187.109.70",
+   "port": 10111,
+   "protocol": "https",
+   "country": "FR",
+   "anonymity": "transparent",
+   "latency_ms": 636,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1798106340
+  },
+  {
+   "ip": "16.51.53.116",
+   "port": 55665,
+   "protocol": "https",
+   "country": "FR",
+   "anonymity": null,
+   "latency_ms": 2363,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798106340
+  },
+  {
+   "ip": "16.51.5.77",
+   "port": 15890,
+   "protocol": "https",
+   "country": "FR",
+   "anonymity": null,
+   "latency_ms": 2593,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1798106340
+  },
+  {
+   "ip": "51.75.206.209",
+   "port": 80,
+   "protocol": "http",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 3903,
+   "uptime": 79,
+   "checks": 24,
+   "checked_at": 1798106340
   }
  ]
 }
