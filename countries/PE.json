@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798095846,
+ "updated_at": 1798096137,
  "mode": "checked",
  "filter": {
   "country": "PE"
@@ -10,48 +10,37 @@
  "count": 5,
  "proxies": [
   {
-   "ip": "190.119.81.43",
-   "port": 999,
-   "protocol": "https",
-   "country": "PE",
-   "anonymity": "transparent",
-   "latency_ms": 1135,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798095846
-  },
-  {
    "ip": "190.12.95.170",
    "port": 37209,
    "protocol": "socks4",
    "country": "PE",
    "anonymity": "elite",
-   "latency_ms": 2254,
-   "uptime": 38,
+   "latency_ms": 1194,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798095846
+   "checked_at": 1798096137
   },
   {
    "ip": "200.121.48.105",
    "port": 999,
-   "protocol": "https",
+   "protocol": "http",
    "country": "PE",
-   "anonymity": null,
-   "latency_ms": 3438,
-   "uptime": 50,
+   "anonymity": "transparent",
+   "latency_ms": 3112,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798095846
+   "checked_at": 1798096137
   },
   {
-   "ip": "190.119.41.162",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "38.252.217.32",
+   "port": 999,
+   "protocol": "http",
    "country": "PE",
-   "anonymity": "elite",
-   "latency_ms": 4277,
-   "uptime": 38,
+   "anonymity": "transparent",
+   "latency_ms": 4084,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1798095846
+   "checked_at": 1798096137
   },
   {
    "ip": "190.12.95.170",
@@ -63,6 +52,17 @@
    "uptime": 54,
    "checks": 24,
    "checked_at": 1798095846
+  },
+  {
+   "ip": "38.226.245.127",
+   "port": 3128,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": null,
+   "latency_ms": 6821,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798096137
   }
  ]
 }

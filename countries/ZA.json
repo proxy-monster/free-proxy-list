@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798095846,
+ "updated_at": 1798096137,
  "mode": "checked",
  "filter": {
   "country": "ZA"
@@ -10,15 +10,26 @@
  "count": 6,
  "proxies": [
   {
-   "ip": "169.239.208.70",
-   "port": 8989,
+   "ip": "196.223.129.21",
+   "port": 80,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 680,
+   "uptime": 83,
+   "checks": 24,
+   "checked_at": 1798096137
+  },
+  {
+   "ip": "156.155.50.93",
+   "port": 8080,
    "protocol": "http",
    "country": "ZA",
    "anonymity": "transparent",
-   "latency_ms": 2048,
-   "uptime": 67,
+   "latency_ms": 2342,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798095846
+   "checked_at": 1798096137
   },
   {
    "ip": "41.78.36.250",
@@ -28,28 +39,6 @@
    "anonymity": null,
    "latency_ms": 2507,
    "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798095846
-  },
-  {
-   "ip": "160.226.165.228",
-   "port": 8080,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": "transparent",
-   "latency_ms": 2705,
-   "uptime": 63,
-   "checks": 24,
-   "checked_at": 1798095846
-  },
-  {
-   "ip": "169.255.77.150",
-   "port": 9999,
-   "protocol": "http",
-   "country": "ZA",
-   "anonymity": "elite",
-   "latency_ms": 4240,
-   "uptime": 46,
    "checks": 24,
    "checked_at": 1798095846
   },
@@ -65,15 +54,26 @@
    "checked_at": 1798095846
   },
   {
-   "ip": "41.78.38.197",
-   "port": 8005,
+   "ip": "169.239.208.70",
+   "port": 8989,
    "protocol": "https",
    "country": "ZA",
    "anonymity": null,
-   "latency_ms": 5600,
+   "latency_ms": 5923,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1798096137
+  },
+  {
+   "ip": "41.78.38.197",
+   "port": 8005,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "transparent",
+   "latency_ms": 6137,
    "uptime": 21,
    "checks": 24,
-   "checked_at": 1798095846
+   "checked_at": 1798096137
   }
  ]
 }
