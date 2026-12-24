@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798076047,
+ "updated_at": 1798076339,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
   {
-   "ip": "196.223.129.21",
-   "port": 80,
-   "protocol": "http",
+   "ip": "196.216.133.18",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 687,
-   "uptime": 100,
+   "latency_ms": 899,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798075443
+   "checked_at": 1798076339
+  },
+  {
+   "ip": "169.239.208.70",
+   "port": 8989,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 1176,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798076339
   },
   {
    "ip": "41.78.36.250",
@@ -32,37 +43,37 @@
    "checked_at": 1798075443
   },
   {
-   "ip": "169.239.208.70",
-   "port": 8989,
+   "ip": "196.223.129.21",
+   "port": 80,
    "protocol": "http",
    "country": "ZA",
-   "anonymity": "transparent",
-   "latency_ms": 3492,
-   "uptime": 54,
+   "anonymity": "elite",
+   "latency_ms": 3871,
+   "uptime": 100,
    "checks": 24,
-   "checked_at": 1798076047
+   "checked_at": 1798076339
   },
   {
-   "ip": "196.41.105.2",
+   "ip": "213.172.130.3",
+   "port": 9999,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 4241,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798076339
+  },
+  {
+   "ip": "156.155.50.93",
    "port": 8080,
    "protocol": "https",
    "country": "ZA",
    "anonymity": "transparent",
-   "latency_ms": 3804,
-   "uptime": 42,
+   "latency_ms": 7996,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1798076047
-  },
-  {
-   "ip": "196.251.212.52",
-   "port": 8081,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 9536,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1798076047
+   "checked_at": 1798076339
   }
  ]
 }
