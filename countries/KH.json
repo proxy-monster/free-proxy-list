@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798096744,
+ "updated_at": 1798097048,
  "mode": "checked",
  "filter": {
   "country": "KH"
@@ -10,26 +10,37 @@
  "count": 6,
  "proxies": [
   {
+   "ip": "36.37.189.64",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "KH",
+   "anonymity": "elite",
+   "latency_ms": 1032,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1798097048
+  },
+  {
+   "ip": "175.100.23.121",
+   "port": 8080,
+   "protocol": "https",
+   "country": "KH",
+   "anonymity": null,
+   "latency_ms": 3365,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1798097048
+  },
+  {
    "ip": "96.9.88.130",
    "port": 4153,
    "protocol": "socks4",
    "country": "KH",
    "anonymity": "elite",
-   "latency_ms": 874,
-   "uptime": 71,
+   "latency_ms": 3860,
+   "uptime": 75,
    "checks": 24,
-   "checked_at": 1798096744
-  },
-  {
-   "ip": "202.178.116.246",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "KH",
-   "anonymity": "elite",
-   "latency_ms": 1463,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798096744
+   "checked_at": 1798097048
   },
   {
    "ip": "157.85.64.237",
@@ -37,32 +48,21 @@
    "protocol": "socks5",
    "country": "KH",
    "anonymity": "elite",
-   "latency_ms": 3478,
-   "uptime": 38,
+   "latency_ms": 4317,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798096744
+   "checked_at": 1798097048
   },
   {
-   "ip": "175.100.37.92",
-   "port": 8080,
-   "protocol": "http",
-   "country": "KH",
-   "anonymity": "elite",
-   "latency_ms": 4098,
-   "uptime": 63,
-   "checks": 24,
-   "checked_at": 1798096744
-  },
-  {
-   "ip": "203.189.151.98",
+   "ip": "202.178.116.246",
    "port": 1080,
    "protocol": "socks5",
    "country": "KH",
    "anonymity": "elite",
-   "latency_ms": 4596,
-   "uptime": 33,
+   "latency_ms": 4790,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798095846
+   "checked_at": 1798097048
   },
   {
    "ip": "116.212.149.218",
@@ -70,10 +70,10 @@
    "protocol": "http",
    "country": "KH",
    "anonymity": "transparent",
-   "latency_ms": 5906,
-   "uptime": 33,
+   "latency_ms": 5743,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798096744
+   "checked_at": 1798097048
   }
  ]
 }
