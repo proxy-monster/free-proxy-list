@@ -2,34 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798085943,
+ "updated_at": 1798086248,
  "mode": "checked",
  "filter": {
   "country": "CL"
  },
- "count": 2,
+ "count": 5,
  "proxies": [
   {
-   "ip": "45.160.14.33",
+   "ip": "160.19.203.241",
    "port": 999,
-   "protocol": "http",
+   "protocol": "https",
    "country": "CL",
    "anonymity": "transparent",
-   "latency_ms": 1459,
-   "uptime": 58,
+   "latency_ms": 2203,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1798085943
+   "checked_at": 1798086248
   },
   {
    "ip": "186.148.31.28",
    "port": 999,
+   "protocol": "http",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 2336,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798086248
+  },
+  {
+   "ip": "45.160.14.33",
+   "port": 999,
+   "protocol": "https",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 3253,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1798086248
+  },
+  {
+   "ip": "45.225.204.10",
+   "port": 999,
    "protocol": "https",
    "country": "CL",
    "anonymity": null,
-   "latency_ms": 4073,
-   "uptime": 38,
+   "latency_ms": 5376,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798085943
+   "checked_at": 1798086248
+  },
+  {
+   "ip": "45.161.191.17",
+   "port": 999,
+   "protocol": "http",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 6186,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798086248
   }
  ]
 }
