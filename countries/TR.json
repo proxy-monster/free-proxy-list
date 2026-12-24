@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798153756,
+ "updated_at": 1798154050,
  "mode": "checked",
  "filter": {
   "country": "TR"
  },
- "count": 17,
+ "count": 15,
  "proxies": [
   {
-   "ip": "149.86.132.164",
-   "port": 8085,
-   "protocol": "http",
+   "ip": "176.88.191.237",
+   "port": 8080,
+   "protocol": "https",
    "country": "TR",
    "anonymity": "transparent",
-   "latency_ms": 387,
-   "uptime": 38,
+   "latency_ms": 523,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1798153756
+   "checked_at": 1798154050
+  },
+  {
+   "ip": "85.105.194.113",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "TR",
+   "anonymity": "elite",
+   "latency_ms": 585,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1798154050
   },
   {
    "ip": "201.7.31.168",
@@ -32,17 +43,6 @@
    "checked_at": 1798153756
   },
   {
-   "ip": "212.175.50.71",
-   "port": 8085,
-   "protocol": "https",
-   "country": "TR",
-   "anonymity": "transparent",
-   "latency_ms": 1047,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798153756
-  },
-  {
    "ip": "87.76.138.219",
    "port": 8080,
    "protocol": "https",
@@ -52,6 +52,17 @@
    "uptime": 33,
    "checks": 24,
    "checked_at": 1798153453
+  },
+  {
+   "ip": "205.234.123.37",
+   "port": 8080,
+   "protocol": "http",
+   "country": "TR",
+   "anonymity": "transparent",
+   "latency_ms": 1698,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1798154050
   },
   {
    "ip": "87.76.138.150",
@@ -87,61 +98,6 @@
    "checked_at": 1798153453
   },
   {
-   "ip": "45.149.24.61",
-   "port": 8080,
-   "protocol": "http",
-   "country": "TR",
-   "anonymity": "transparent",
-   "latency_ms": 3074,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1798153756
-  },
-  {
-   "ip": "176.88.191.237",
-   "port": 8080,
-   "protocol": "http",
-   "country": "TR",
-   "anonymity": "transparent",
-   "latency_ms": 3328,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1798153756
-  },
-  {
-   "ip": "212.252.73.30",
-   "port": 8080,
-   "protocol": "http",
-   "country": "TR",
-   "anonymity": "transparent",
-   "latency_ms": 3502,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798153756
-  },
-  {
-   "ip": "85.105.194.113",
-   "port": 4153,
-   "protocol": "socks4",
-   "country": "TR",
-   "anonymity": "elite",
-   "latency_ms": 3765,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1798153756
-  },
-  {
-   "ip": "116.204.166.36",
-   "port": 8080,
-   "protocol": "https",
-   "country": "TR",
-   "anonymity": null,
-   "latency_ms": 3818,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1798153756
-  },
-  {
    "ip": "87.76.138.49",
    "port": 1080,
    "protocol": "socks5",
@@ -151,6 +107,17 @@
    "uptime": 25,
    "checks": 24,
    "checked_at": 1798153453
+  },
+  {
+   "ip": "149.86.132.164",
+   "port": 8085,
+   "protocol": "https",
+   "country": "TR",
+   "anonymity": null,
+   "latency_ms": 4157,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798154050
   },
   {
    "ip": "45.149.24.147",
@@ -175,15 +142,15 @@
    "checked_at": 1798153453
   },
   {
-   "ip": "149.86.132.179",
-   "port": 8085,
-   "protocol": "https",
+   "ip": "87.76.138.196",
+   "port": 8080,
+   "protocol": "http",
    "country": "TR",
    "anonymity": "transparent",
-   "latency_ms": 6926,
-   "uptime": 29,
+   "latency_ms": 5813,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798153756
+   "checked_at": 1798154050
   },
   {
    "ip": "116.204.166.148",
@@ -195,6 +162,17 @@
    "uptime": 46,
    "checks": 24,
    "checked_at": 1798153453
+  },
+  {
+   "ip": "116.204.166.204",
+   "port": 8080,
+   "protocol": "https",
+   "country": "TR",
+   "anonymity": null,
+   "latency_ms": 7670,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1798154050
   }
  ]
 }
