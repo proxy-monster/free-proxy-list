@@ -2,13 +2,24 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798081444,
+ "updated_at": 1798081739,
  "mode": "checked",
  "filter": {
   "country": "PE"
  },
- "count": 5,
+ "count": 7,
  "proxies": [
+  {
+   "ip": "45.189.117.199",
+   "port": 999,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": null,
+   "latency_ms": 1254,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798081739
+  },
   {
    "ip": "8.243.126.136",
    "port": 8801,
@@ -17,17 +28,6 @@
    "anonymity": null,
    "latency_ms": 2292,
    "uptime": 33,
-   "checks": 24,
-   "checked_at": 1798081444
-  },
-  {
-   "ip": "190.119.41.162",
-   "port": 3128,
-   "protocol": "https",
-   "country": "PE",
-   "anonymity": null,
-   "latency_ms": 2307,
-   "uptime": 46,
    "checks": 24,
    "checked_at": 1798081444
   },
@@ -43,26 +43,48 @@
    "checked_at": 1798081444
   },
   {
-   "ip": "200.39.152.161",
+   "ip": "200.121.48.195",
    "port": 999,
    "protocol": "https",
    "country": "PE",
    "anonymity": null,
-   "latency_ms": 3414,
-   "uptime": 79,
+   "latency_ms": 3330,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1798081444
+   "checked_at": 1798081739
   },
   {
-   "ip": "38.10.107.117",
+   "ip": "190.12.95.170",
+   "port": 37209,
+   "protocol": "socks4",
+   "country": "PE",
+   "anonymity": "elite",
+   "latency_ms": 3423,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798081739
+  },
+  {
+   "ip": "38.226.245.127",
+   "port": 3128,
+   "protocol": "https",
+   "country": "PE",
+   "anonymity": "transparent",
+   "latency_ms": 4861,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798081739
+  },
+  {
+   "ip": "200.49.241.146",
    "port": 999,
    "protocol": "https",
    "country": "PE",
    "anonymity": null,
-   "latency_ms": 5147,
-   "uptime": 58,
+   "latency_ms": 5788,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1798081444
+   "checked_at": 1798081739
   }
  ]
 }
