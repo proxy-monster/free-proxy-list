@@ -2,78 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798132750,
+ "updated_at": 1798133052,
  "mode": "checked",
  "filter": {
   "country": "DO"
  },
- "count": 6,
+ "count": 2,
  "proxies": [
+  {
+   "ip": "185.27.144.46",
+   "port": 999,
+   "protocol": "https",
+   "country": "DO",
+   "anonymity": "transparent",
+   "latency_ms": 2804,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798133052
+  },
   {
    "ip": "38.44.17.142",
    "port": 999,
    "protocol": "https",
    "country": "DO",
    "anonymity": null,
-   "latency_ms": 1692,
+   "latency_ms": 3993,
    "uptime": 63,
    "checks": 24,
-   "checked_at": 1798132750
-  },
-  {
-   "ip": "38.156.14.66",
-   "port": 999,
-   "protocol": "http",
-   "country": "DO",
-   "anonymity": "transparent",
-   "latency_ms": 2184,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798132750
-  },
-  {
-   "ip": "38.50.165.125",
-   "port": 999,
-   "protocol": "http",
-   "country": "DO",
-   "anonymity": "transparent",
-   "latency_ms": 4035,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1798132750
-  },
-  {
-   "ip": "38.76.251.244",
-   "port": 999,
-   "protocol": "https",
-   "country": "DO",
-   "anonymity": null,
-   "latency_ms": 4167,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1798132750
-  },
-  {
-   "ip": "200.35.153.56",
-   "port": 999,
-   "protocol": "http",
-   "country": "DO",
-   "anonymity": "transparent",
-   "latency_ms": 7301,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798132750
-  },
-  {
-   "ip": "38.188.247.12",
-   "port": 999,
-   "protocol": "https",
-   "country": "DO",
-   "anonymity": null,
-   "latency_ms": 8643,
-   "uptime": 83,
-   "checks": 24,
-   "checked_at": 1798132750
+   "checked_at": 1798133052
   }
  ]
 }
