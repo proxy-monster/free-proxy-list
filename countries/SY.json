@@ -2,34 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798161553,
+ "updated_at": 1798161851,
  "mode": "checked",
  "filter": {
   "country": "SY"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "185.225.43.28",
-   "port": 8085,
-   "protocol": "http",
+   "ip": "193.43.145.248",
+   "port": 8080,
+   "protocol": "https",
    "country": "SY",
    "anonymity": "transparent",
-   "latency_ms": 1450,
-   "uptime": 21,
+   "latency_ms": 1151,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1798161553
+   "checked_at": 1798161851
   },
   {
-   "ip": "193.43.159.161",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "201.4.69.45",
+   "port": 8080,
+   "protocol": "https",
    "country": "SY",
-   "anonymity": "elite",
-   "latency_ms": 3644,
-   "uptime": 38,
+   "anonymity": null,
+   "latency_ms": 1603,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1798161553
+   "checked_at": 1798161851
   },
   {
    "ip": "89.43.133.200",
@@ -37,21 +37,32 @@
    "protocol": "https",
    "country": "SY",
    "anonymity": null,
-   "latency_ms": 5786,
-   "uptime": 21,
+   "latency_ms": 3455,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1798160649
+   "checked_at": 1798161851
   },
   {
    "ip": "89.43.135.9",
    "port": 8080,
-   "protocol": "https",
+   "protocol": "http",
    "country": "SY",
-   "anonymity": null,
-   "latency_ms": 6103,
-   "uptime": 33,
+   "anonymity": "transparent",
+   "latency_ms": 3539,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798161553
+   "checked_at": 1798161851
+  },
+  {
+   "ip": "178.253.111.66",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "SY",
+   "anonymity": "elite",
+   "latency_ms": 9023,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798161851
   }
  ]
 }
