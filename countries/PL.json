@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798174456,
+ "updated_at": 1798174753,
  "mode": "checked",
  "filter": {
   "country": "PL"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "185.238.238.137",
-   "port": 58080,
-   "protocol": "http",
-   "country": "PL",
-   "anonymity": "transparent",
-   "latency_ms": 236,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798174456
-  },
-  {
-   "ip": "77.65.50.118",
-   "port": 34159,
+   "ip": "185.14.149.33",
+   "port": 4145,
    "protocol": "socks4",
    "country": "PL",
    "anonymity": "elite",
-   "latency_ms": 244,
-   "uptime": 42,
+   "latency_ms": 263,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798174456
+   "checked_at": 1798174753
   },
   {
-   "ip": "185.238.238.141",
+   "ip": "185.238.238.21",
    "port": 58080,
-   "protocol": "http",
+   "protocol": "https",
    "country": "PL",
    "anonymity": "transparent",
-   "latency_ms": 2471,
-   "uptime": 46,
+   "latency_ms": 298,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1798174456
+   "checked_at": 1798174753
   },
   {
-   "ip": "43.198.78.37",
-   "port": 35491,
+   "ip": "185.140.103.22",
+   "port": 8080,
    "protocol": "https",
    "country": "PL",
    "anonymity": null,
-   "latency_ms": 3771,
+   "latency_ms": 1546,
    "uptime": 33,
    "checks": 24,
-   "checked_at": 1798174456
+   "checked_at": 1798174753
+  },
+  {
+   "ip": "185.238.238.169",
+   "port": 58080,
+   "protocol": "https",
+   "country": "PL",
+   "anonymity": "transparent",
+   "latency_ms": 3705,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1798174753
+  },
+  {
+   "ip": "185.238.238.113",
+   "port": 58080,
+   "protocol": "https",
+   "country": "PL",
+   "anonymity": "transparent",
+   "latency_ms": 5385,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798174753
   }
  ]
 }
