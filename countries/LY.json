@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798208057,
+ "updated_at": 1798208357,
  "mode": "checked",
  "filter": {
   "country": "LY"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
    "ip": "102.38.6.153",
@@ -15,10 +15,43 @@
    "protocol": "socks4",
    "country": "LY",
    "anonymity": "elite",
-   "latency_ms": 334,
-   "uptime": 46,
+   "latency_ms": 335,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1798208057
+   "checked_at": 1798208357
+  },
+  {
+   "ip": "102.38.7.110",
+   "port": 1972,
+   "protocol": "http",
+   "country": "LY",
+   "anonymity": "transparent",
+   "latency_ms": 1590,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798208357
+  },
+  {
+   "ip": "154.73.29.161",
+   "port": 8080,
+   "protocol": "http",
+   "country": "LY",
+   "anonymity": "transparent",
+   "latency_ms": 1693,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798208357
+  },
+  {
+   "ip": "154.73.28.253",
+   "port": 8080,
+   "protocol": "https",
+   "country": "LY",
+   "anonymity": "transparent",
+   "latency_ms": 2420,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798208357
   },
   {
    "ip": "154.73.28.161",
@@ -26,32 +59,10 @@
    "protocol": "http",
    "country": "LY",
    "anonymity": "transparent",
-   "latency_ms": 1347,
+   "latency_ms": 3679,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1798208057
-  },
-  {
-   "ip": "154.73.28.253",
-   "port": 8080,
-   "protocol": "https",
-   "country": "LY",
-   "anonymity": null,
-   "latency_ms": 2662,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798208057
-  },
-  {
-   "ip": "154.73.29.161",
-   "port": 8080,
-   "protocol": "https",
-   "country": "LY",
-   "anonymity": null,
-   "latency_ms": 3171,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798208057
+   "checked_at": 1798208357
   }
  ]
 }
