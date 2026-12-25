@@ -2,34 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798239857,
+ "updated_at": 1798240160,
  "mode": "checked",
  "filter": {
   "country": "HK"
  },
- "count": 6,
+ "count": 7,
  "proxies": [
-  {
-   "ip": "47.52.223.161",
-   "port": 5872,
-   "protocol": "http",
-   "country": "HK",
-   "anonymity": "transparent",
-   "latency_ms": 781,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1798239857
-  },
   {
    "ip": "34.96.238.40",
    "port": 8080,
    "protocol": "http",
    "country": "HK",
    "anonymity": "elite",
-   "latency_ms": 862,
+   "latency_ms": 869,
    "uptime": 75,
    "checks": 24,
-   "checked_at": 1798239857
+   "checked_at": 1798240160
   },
   {
    "ip": "47.243.92.199",
@@ -37,10 +26,10 @@
    "protocol": "http",
    "country": "HK",
    "anonymity": "transparent",
-   "latency_ms": 1413,
+   "latency_ms": 1379,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798239857
+   "checked_at": 1798240160
   },
   {
    "ip": "85.137.245.60",
@@ -48,10 +37,10 @@
    "protocol": "http",
    "country": "HK",
    "anonymity": "elite",
-   "latency_ms": 1965,
+   "latency_ms": 1850,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798239857
+   "checked_at": 1798240160
   },
   {
    "ip": "43.155.62.157",
@@ -59,10 +48,32 @@
    "protocol": "https",
    "country": "HK",
    "anonymity": null,
-   "latency_ms": 3560,
-   "uptime": 83,
+   "latency_ms": 2422,
+   "uptime": 88,
    "checks": 24,
-   "checked_at": 1798239857
+   "checked_at": 1798240160
+  },
+  {
+   "ip": "47.52.223.161",
+   "port": 5872,
+   "protocol": "http",
+   "country": "HK",
+   "anonymity": "transparent",
+   "latency_ms": 5650,
+   "uptime": 100,
+   "checks": 24,
+   "checked_at": 1798240160
+  },
+  {
+   "ip": "149.88.72.174",
+   "port": 5555,
+   "protocol": "socks5",
+   "country": "HK",
+   "anonymity": "elite",
+   "latency_ms": 5735,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798240160
   },
   {
    "ip": "154.92.17.193",
@@ -70,10 +81,10 @@
    "protocol": "http",
    "country": "HK",
    "anonymity": "elite",
-   "latency_ms": 3830,
+   "latency_ms": 6093,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1798239857
+   "checked_at": 1798240160
   }
  ]
 }
