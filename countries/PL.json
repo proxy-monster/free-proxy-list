@@ -2,78 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798220353,
+ "updated_at": 1798220657,
  "mode": "checked",
  "filter": {
   "country": "PL"
  },
- "count": 6,
+ "count": 5,
  "proxies": [
-  {
-   "ip": "77.65.50.118",
-   "port": 34159,
-   "protocol": "socks4",
-   "country": "PL",
-   "anonymity": "elite",
-   "latency_ms": 278,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1798220353
-  },
   {
    "ip": "185.32.4.110",
    "port": 4153,
    "protocol": "socks4",
    "country": "PL",
    "anonymity": "elite",
-   "latency_ms": 1231,
-   "uptime": 46,
+   "latency_ms": 232,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1798220353
+   "checked_at": 1798220657
   },
   {
-   "ip": "185.32.4.102",
-   "port": 4153,
+   "ip": "77.65.50.118",
+   "port": 34159,
    "protocol": "socks4",
    "country": "PL",
    "anonymity": "elite",
-   "latency_ms": 1252,
-   "uptime": 13,
+   "latency_ms": 288,
+   "uptime": 100,
    "checks": 24,
-   "checked_at": 1798220353
+   "checked_at": 1798220657
   },
   {
-   "ip": "185.238.238.137",
+   "ip": "185.238.238.113",
    "port": 58080,
    "protocol": "https",
    "country": "PL",
    "anonymity": "transparent",
-   "latency_ms": 1421,
-   "uptime": 83,
+   "latency_ms": 1226,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798220353
-  },
-  {
-   "ip": "185.238.238.141",
-   "port": 58080,
-   "protocol": "https",
-   "country": "PL",
-   "anonymity": "transparent",
-   "latency_ms": 1933,
-   "uptime": 54,
-   "checks": 24,
-   "checked_at": 1798219450
+   "checked_at": 1798220657
   },
   {
    "ip": "185.238.238.169",
    "port": 58080,
    "protocol": "https",
    "country": "PL",
-   "anonymity": "transparent",
-   "latency_ms": 6205,
+   "anonymity": null,
+   "latency_ms": 3030,
    "uptime": 83,
    "checks": 24,
-   "checked_at": 1798220353
+   "checked_at": 1798220657
+  },
+  {
+   "ip": "185.238.238.137",
+   "port": 58080,
+   "protocol": "https",
+   "country": "PL",
+   "anonymity": null,
+   "latency_ms": 4309,
+   "uptime": 83,
+   "checks": 24,
+   "checked_at": 1798220657
   }
  ]
 }
