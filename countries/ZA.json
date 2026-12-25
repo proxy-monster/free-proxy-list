@@ -2,67 +2,78 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798218255,
+ "updated_at": 1798218556,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
   {
-   "ip": "196.251.222.234",
+   "ip": "160.226.165.228",
    "port": 8080,
-   "protocol": "https",
+   "protocol": "http",
    "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 2123,
-   "uptime": 33,
+   "anonymity": "transparent",
+   "latency_ms": 1787,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798218255
+   "checked_at": 1798218556
   },
   {
-   "ip": "169.255.77.150",
+   "ip": "156.155.50.93",
+   "port": 8080,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "transparent",
+   "latency_ms": 2916,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798218556
+  },
+  {
+   "ip": "213.172.130.3",
    "port": 9999,
    "protocol": "https",
    "country": "ZA",
-   "anonymity": "elite",
-   "latency_ms": 2383,
-   "uptime": 46,
+   "anonymity": null,
+   "latency_ms": 4719,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798218255
+   "checked_at": 1798218556
   },
   {
    "ip": "196.251.210.99",
    "port": 8081,
    "protocol": "https",
    "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 3060,
-   "uptime": 46,
+   "anonymity": "transparent",
+   "latency_ms": 5032,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1798218255
+   "checked_at": 1798218556
   },
   {
    "ip": "169.239.208.70",
    "port": 8989,
-   "protocol": "http",
+   "protocol": "https",
    "country": "ZA",
-   "anonymity": "transparent",
-   "latency_ms": 4342,
-   "uptime": 50,
+   "anonymity": null,
+   "latency_ms": 5267,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798218255
+   "checked_at": 1798218556
   },
   {
-   "ip": "41.180.70.2",
-   "port": 8080,
+   "ip": "154.66.159.34",
+   "port": 800,
    "protocol": "http",
    "country": "ZA",
    "anonymity": "transparent",
-   "latency_ms": 6827,
-   "uptime": 25,
+   "latency_ms": 6258,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1798218255
+   "checked_at": 1798218556
   }
  ]
 }
