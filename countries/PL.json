@@ -2,13 +2,24 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798306167,
+ "updated_at": 1798306464,
  "mode": "checked",
  "filter": {
   "country": "PL"
  },
  "count": 5,
  "proxies": [
+  {
+   "ip": "185.32.4.110",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "PL",
+   "anonymity": "elite",
+   "latency_ms": 233,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798306464
+  },
   {
    "ip": "185.32.4.65",
    "port": 4153,
@@ -21,15 +32,26 @@
    "checked_at": 1798305866
   },
   {
-   "ip": "185.238.238.169",
+   "ip": "185.79.243.153",
+   "port": 38431,
+   "protocol": "socks4",
+   "country": "PL",
+   "anonymity": "elite",
+   "latency_ms": 1258,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798306464
+  },
+  {
+   "ip": "185.238.238.21",
    "port": 58080,
    "protocol": "https",
    "country": "PL",
    "anonymity": "transparent",
-   "latency_ms": 1095,
-   "uptime": 75,
+   "latency_ms": 4758,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1798306167
+   "checked_at": 1798306464
   },
   {
    "ip": "185.238.238.141",
@@ -37,32 +59,10 @@
    "protocol": "http",
    "country": "PL",
    "anonymity": "transparent",
-   "latency_ms": 1927,
-   "uptime": 46,
+   "latency_ms": 5080,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1798306167
-  },
-  {
-   "ip": "185.238.238.137",
-   "port": 58080,
-   "protocol": "http",
-   "country": "PL",
-   "anonymity": "transparent",
-   "latency_ms": 5340,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1798306167
-  },
-  {
-   "ip": "51.38.129.42",
-   "port": 3169,
-   "protocol": "https",
-   "country": "PL",
-   "anonymity": null,
-   "latency_ms": 9741,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798306167
+   "checked_at": 1798306464
   }
  ]
 }
