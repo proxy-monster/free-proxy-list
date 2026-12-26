@@ -2,13 +2,24 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798249456,
+ "updated_at": 1798249761,
  "mode": "checked",
  "filter": {
   "country": "AR"
  },
- "count": 8,
+ "count": 11,
  "proxies": [
+  {
+   "ip": "200.80.227.234",
+   "port": 4145,
+   "protocol": "socks4",
+   "country": "AR",
+   "anonymity": "elite",
+   "latency_ms": 1059,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798249761
+  },
   {
    "ip": "201.234.24.89",
    "port": 4153,
@@ -21,26 +32,48 @@
    "checked_at": 1798249456
   },
   {
-   "ip": "45.232.0.2",
+   "ip": "168.196.24.29",
+   "port": 60606,
+   "protocol": "socks4",
+   "country": "AR",
+   "anonymity": "elite",
+   "latency_ms": 2351,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798249761
+  },
+  {
+   "ip": "200.114.81.219",
+   "port": 8080,
+   "protocol": "http",
+   "country": "AR",
+   "anonymity": "transparent",
+   "latency_ms": 2519,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1798249761
+  },
+  {
+   "ip": "200.70.35.2",
    "port": 8080,
    "protocol": "https",
    "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 2243,
-   "uptime": 54,
+   "anonymity": null,
+   "latency_ms": 2977,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798249456
+   "checked_at": 1798249761
   },
   {
    "ip": "190.123.83.137",
    "port": 999,
-   "protocol": "http",
+   "protocol": "https",
    "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 3412,
-   "uptime": 67,
+   "anonymity": null,
+   "latency_ms": 3287,
+   "uptime": 71,
    "checks": 24,
-   "checked_at": 1798249456
+   "checked_at": 1798249761
   },
   {
    "ip": "181.209.98.106",
@@ -50,17 +83,6 @@
    "anonymity": "elite",
    "latency_ms": 4245,
    "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798249456
-  },
-  {
-   "ip": "200.70.35.2",
-   "port": 8080,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 4269,
-   "uptime": 67,
    "checks": 24,
    "checked_at": 1798249456
   },
@@ -76,6 +98,17 @@
    "checked_at": 1798249456
   },
   {
+   "ip": "38.51.74.134",
+   "port": 3128,
+   "protocol": "http",
+   "country": "AR",
+   "anonymity": "transparent",
+   "latency_ms": 5559,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798249761
+  },
+  {
    "ip": "190.104.35.30",
    "port": 8081,
    "protocol": "https",
@@ -89,13 +122,13 @@
   {
    "ip": "200.110.218.12",
    "port": 999,
-   "protocol": "http",
+   "protocol": "https",
    "country": "AR",
-   "anonymity": "transparent",
-   "latency_ms": 8637,
+   "anonymity": null,
+   "latency_ms": 6938,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1798249456
+   "checked_at": 1798249761
   }
  ]
 }
