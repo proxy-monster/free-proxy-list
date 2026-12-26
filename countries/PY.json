@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798264756,
+ "updated_at": 1798265057,
  "mode": "checked",
  "filter": {
   "country": "PY"
  },
- "count": 3,
+ "count": 4,
  "proxies": [
   {
    "ip": "45.177.16.130",
    "port": 999,
    "protocol": "https",
    "country": "PY",
-   "anonymity": null,
-   "latency_ms": 1420,
-   "uptime": 75,
+   "anonymity": "transparent",
+   "latency_ms": 2463,
+   "uptime": 79,
    "checks": 24,
-   "checked_at": 1798264756
+   "checked_at": 1798265057
+  },
+  {
+   "ip": "45.177.16.132",
+   "port": 999,
+   "protocol": "https",
+   "country": "PY",
+   "anonymity": "transparent",
+   "latency_ms": 3200,
+   "uptime": 67,
+   "checks": 24,
+   "checked_at": 1798265057
   },
   {
    "ip": "45.177.16.131",
@@ -26,21 +37,21 @@
    "protocol": "https",
    "country": "PY",
    "anonymity": null,
-   "latency_ms": 3059,
-   "uptime": 50,
+   "latency_ms": 3300,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798264756
+   "checked_at": 1798265057
   },
   {
    "ip": "45.177.16.135",
    "port": 999,
-   "protocol": "http",
+   "protocol": "https",
    "country": "PY",
    "anonymity": "transparent",
-   "latency_ms": 6967,
+   "latency_ms": 6316,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1798264756
+   "checked_at": 1798265057
   }
  ]
 }
