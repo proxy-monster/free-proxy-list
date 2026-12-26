@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798265660,
+ "updated_at": 1798265956,
  "mode": "checked",
  "filter": {
   "country": "SY"
  },
- "count": 5,
+ "count": 8,
  "proxies": [
   {
    "ip": "188.132.150.253",
@@ -15,10 +15,10 @@
    "protocol": "socks4",
    "country": "SY",
    "anonymity": "elite",
-   "latency_ms": 490,
+   "latency_ms": 562,
    "uptime": 38,
    "checks": 24,
-   "checked_at": 1798265660
+   "checked_at": 1798265956
   },
   {
    "ip": "89.43.135.42",
@@ -32,15 +32,37 @@
    "checked_at": 1798265057
   },
   {
-   "ip": "109.224.242.59",
+   "ip": "201.4.68.81",
+   "port": 8080,
+   "protocol": "https",
+   "country": "SY",
+   "anonymity": null,
+   "latency_ms": 2294,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798265956
+  },
+  {
+   "ip": "188.132.249.140",
    "port": 8080,
    "protocol": "http",
    "country": "SY",
    "anonymity": "transparent",
-   "latency_ms": 4729,
-   "uptime": 33,
+   "latency_ms": 3742,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798265660
+   "checked_at": 1798265956
+  },
+  {
+   "ip": "185.146.138.159",
+   "port": 8080,
+   "protocol": "https",
+   "country": "SY",
+   "anonymity": null,
+   "latency_ms": 4399,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798265956
   },
   {
    "ip": "201.4.65.190",
@@ -54,15 +76,26 @@
    "checked_at": 1798265057
   },
   {
-   "ip": "185.225.40.122",
-   "port": 8081,
-   "protocol": "http",
+   "ip": "89.43.132.239",
+   "port": 8080,
+   "protocol": "https",
    "country": "SY",
-   "anonymity": "transparent",
-   "latency_ms": 8336,
-   "uptime": 33,
+   "anonymity": null,
+   "latency_ms": 6305,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798265660
+   "checked_at": 1798265956
+  },
+  {
+   "ip": "193.43.145.248",
+   "port": 8080,
+   "protocol": "https",
+   "country": "SY",
+   "anonymity": null,
+   "latency_ms": 6696,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798265956
   }
  ]
 }
