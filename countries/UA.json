@@ -2,34 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798261465,
+ "updated_at": 1798261760,
  "mode": "checked",
  "filter": {
   "country": "UA"
  },
- "count": 12,
+ "count": 15,
  "proxies": [
   {
-   "ip": "46.160.89.114",
+   "ip": "5.58.131.22",
    "port": 1080,
+   "protocol": "socks5",
+   "country": "UA",
+   "anonymity": "elite",
+   "latency_ms": 316,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798261760
+  },
+  {
+   "ip": "195.78.100.162",
+   "port": 3629,
    "protocol": "socks4",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 318,
-   "uptime": 79,
+   "latency_ms": 341,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1798261465
-  },
-  {
-   "ip": "89.19.116.161",
-   "port": 8080,
-   "protocol": "https",
-   "country": "UA",
-   "anonymity": null,
-   "latency_ms": 326,
-   "uptime": 71,
-   "checks": 24,
-   "checked_at": 1798261465
+   "checked_at": 1798261760
   },
   {
    "ip": "193.200.151.69",
@@ -54,17 +54,6 @@
    "checked_at": 1798261465
   },
   {
-   "ip": "212.1.86.225",
-   "port": 81,
-   "protocol": "https",
-   "country": "UA",
-   "anonymity": "transparent",
-   "latency_ms": 411,
-   "uptime": 79,
-   "checks": 24,
-   "checked_at": 1798261465
-  },
-  {
    "ip": "79.143.40.34",
    "port": 1080,
    "protocol": "socks5",
@@ -76,15 +65,48 @@
    "checked_at": 1798261465
   },
   {
-   "ip": "91.195.86.196",
+   "ip": "193.24.30.50",
+   "port": 37777,
+   "protocol": "https",
+   "country": "UA",
+   "anonymity": null,
+   "latency_ms": 1534,
+   "uptime": 67,
+   "checks": 24,
+   "checked_at": 1798261760
+  },
+  {
+   "ip": "139.100.1.94",
    "port": 1080,
+   "protocol": "socks5",
+   "country": "UA",
+   "anonymity": "elite",
+   "latency_ms": 1605,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798261760
+  },
+  {
+   "ip": "46.98.193.59",
+   "port": 5678,
    "protocol": "socks4",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 617,
-   "uptime": 42,
+   "latency_ms": 1668,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1798261465
+   "checked_at": 1798261760
+  },
+  {
+   "ip": "178.158.196.154",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "UA",
+   "anonymity": "elite",
+   "latency_ms": 1887,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798261760
   },
   {
    "ip": "46.98.192.116",
@@ -92,10 +114,21 @@
    "protocol": "socks4",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 1477,
+   "latency_ms": 1960,
    "uptime": 75,
    "checks": 24,
-   "checked_at": 1798261465
+   "checked_at": 1798261760
+  },
+  {
+   "ip": "91.237.241.106",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "UA",
+   "anonymity": "elite",
+   "latency_ms": 3374,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798261760
   },
   {
    "ip": "213.231.5.20",
@@ -105,17 +138,6 @@
    "anonymity": "elite",
    "latency_ms": 3397,
    "uptime": 63,
-   "checks": 24,
-   "checked_at": 1798261465
-  },
-  {
-   "ip": "178.158.196.154",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "UA",
-   "anonymity": "elite",
-   "latency_ms": 3466,
-   "uptime": 17,
    "checks": 24,
    "checked_at": 1798261465
   },
@@ -131,15 +153,26 @@
    "checked_at": 1798261465
   },
   {
-   "ip": "56.112.93.245",
-   "port": 8728,
+   "ip": "89.19.116.161",
+   "port": 8080,
+   "protocol": "https",
+   "country": "UA",
+   "anonymity": "transparent",
+   "latency_ms": 3766,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1798261760
+  },
+  {
+   "ip": "212.1.86.225",
+   "port": 81,
    "protocol": "https",
    "country": "UA",
    "anonymity": null,
-   "latency_ms": 3640,
-   "uptime": 71,
+   "latency_ms": 4804,
+   "uptime": 79,
    "checks": 24,
-   "checked_at": 1798261465
+   "checked_at": 1798261760
   }
  ]
 }
