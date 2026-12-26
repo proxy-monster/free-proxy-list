@@ -2,23 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798310664,
+ "updated_at": 1798310966,
  "mode": "checked",
  "filter": {
   "country": "NP"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
   {
-   "ip": "124.41.226.10",
+   "ip": "202.166.220.107",
    "port": 1080,
    "protocol": "socks4",
    "country": "NP",
    "anonymity": "elite",
-   "latency_ms": 840,
-   "uptime": 42,
+   "latency_ms": 652,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798310664
+   "checked_at": 1798310966
   },
   {
    "ip": "202.79.35.12",
@@ -37,32 +37,43 @@
    "protocol": "socks4",
    "country": "NP",
    "anonymity": "elite",
-   "latency_ms": 1873,
+   "latency_ms": 1853,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1798310664
-  },
-  {
-   "ip": "202.166.220.107",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "NP",
-   "anonymity": "elite",
-   "latency_ms": 3656,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798310664
+   "checked_at": 1798310966
   },
   {
    "ip": "103.124.97.12",
    "port": 8080,
-   "protocol": "https",
+   "protocol": "http",
    "country": "NP",
-   "anonymity": null,
-   "latency_ms": 4589,
-   "uptime": 46,
+   "anonymity": "transparent",
+   "latency_ms": 3203,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1798310664
+   "checked_at": 1798310966
+  },
+  {
+   "ip": "202.70.80.153",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "NP",
+   "anonymity": "elite",
+   "latency_ms": 3725,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798310966
+  },
+  {
+   "ip": "124.41.226.10",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "NP",
+   "anonymity": "elite",
+   "latency_ms": 3960,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798310966
   }
  ]
 }
