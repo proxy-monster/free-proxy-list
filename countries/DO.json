@@ -2,45 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798244059,
+ "updated_at": 1798244361,
  "mode": "checked",
  "filter": {
   "country": "DO"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "190.93.188.195",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "DO",
+   "anonymity": "elite",
+   "latency_ms": 733,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798244361
+  },
   {
    "ip": "38.188.247.12",
    "port": 999,
-   "protocol": "http",
+   "protocol": "https",
    "country": "DO",
    "anonymity": "transparent",
-   "latency_ms": 1121,
+   "latency_ms": 813,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1798244059
+   "checked_at": 1798244361
   },
   {
-   "ip": "38.44.17.142",
+   "ip": "38.50.165.125",
    "port": 999,
    "protocol": "http",
    "country": "DO",
    "anonymity": "transparent",
-   "latency_ms": 1887,
-   "uptime": 71,
+   "latency_ms": 2842,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798244059
+   "checked_at": 1798244361
   },
   {
    "ip": "38.50.165.124",
    "port": 999,
-   "protocol": "http",
+   "protocol": "https",
    "country": "DO",
-   "anonymity": "transparent",
-   "latency_ms": 2444,
-   "uptime": 38,
+   "anonymity": null,
+   "latency_ms": 6288,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798244059
+   "checked_at": 1798244361
   },
   {
    "ip": "179.52.37.238",
@@ -54,15 +65,15 @@
    "checked_at": 1798244059
   },
   {
-   "ip": "185.27.144.46",
+   "ip": "177.52.221.115",
    "port": 999,
    "protocol": "http",
    "country": "DO",
    "anonymity": "transparent",
-   "latency_ms": 9298,
-   "uptime": 29,
+   "latency_ms": 8064,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1798244059
+   "checked_at": 1798244361
   }
  ]
 }
