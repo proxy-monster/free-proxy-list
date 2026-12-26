@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798322071,
+ "updated_at": 1798322366,
  "mode": "checked",
  "filter": {
   "country": "RU"
  },
- "count": 7,
+ "count": 4,
  "proxies": [
   {
-   "ip": "212.103.118.77",
-   "port": 5678,
+   "ip": "5.23.104.251",
+   "port": 1080,
    "protocol": "socks4",
    "country": "RU",
    "anonymity": "elite",
-   "latency_ms": 481,
+   "latency_ms": 334,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798322366
+  },
+  {
+   "ip": "89.250.148.154",
+   "port": 4145,
+   "protocol": "socks4",
+   "country": "RU",
+   "anonymity": "elite",
+   "latency_ms": 537,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1798322071
+   "checked_at": 1798322366
   },
   {
    "ip": "90.188.92.116",
@@ -32,59 +43,15 @@
    "checked_at": 1798321468
   },
   {
-   "ip": "176.197.114.86",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "RU",
-   "anonymity": "elite",
-   "latency_ms": 2372,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1798322071
-  },
-  {
-   "ip": "91.191.228.126",
-   "port": 3128,
-   "protocol": "https",
-   "country": "RU",
-   "anonymity": null,
-   "latency_ms": 3671,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1798322071
-  },
-  {
    "ip": "92.39.129.50",
    "port": 1256,
    "protocol": "https",
    "country": "RU",
    "anonymity": null,
-   "latency_ms": 3821,
-   "uptime": 46,
+   "latency_ms": 3160,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1798322071
-  },
-  {
-   "ip": "195.190.107.62",
-   "port": 3389,
-   "protocol": "https",
-   "country": "RU",
-   "anonymity": null,
-   "latency_ms": 4769,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1798322071
-  },
-  {
-   "ip": "80.82.55.71",
-   "port": 80,
-   "protocol": "http",
-   "country": "RU",
-   "anonymity": "transparent",
-   "latency_ms": 7483,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798322071
+   "checked_at": 1798322366
   }
  ]
 }
