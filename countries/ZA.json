@@ -2,34 +2,23 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798245858,
+ "updated_at": 1798246159,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 6,
+ "count": 4,
  "proxies": [
   {
-   "ip": "160.226.159.74",
+   "ip": "196.216.133.18",
    "port": 1080,
    "protocol": "socks4",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 684,
-   "uptime": 25,
+   "latency_ms": 1974,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798245858
-  },
-  {
-   "ip": "213.172.130.3",
-   "port": 9999,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": "transparent",
-   "latency_ms": 1547,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798245858
+   "checked_at": 1798246159
   },
   {
    "ip": "102.222.240.10",
@@ -43,37 +32,26 @@
    "checked_at": 1798245858
   },
   {
-   "ip": "41.78.36.250",
-   "port": 8005,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": "transparent",
-   "latency_ms": 3548,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798245858
-  },
-  {
-   "ip": "196.251.212.52",
-   "port": 8081,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 6264,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798245858
-  },
-  {
    "ip": "154.68.164.99",
    "port": 8088,
-   "protocol": "https",
+   "protocol": "http",
    "country": "ZA",
    "anonymity": "transparent",
-   "latency_ms": 6340,
+   "latency_ms": 3048,
    "uptime": 33,
    "checks": 24,
-   "checked_at": 1798245858
+   "checked_at": 1798246159
+  },
+  {
+   "ip": "41.78.36.250",
+   "port": 8005,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "transparent",
+   "latency_ms": 5380,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798246159
   }
  ]
 }
