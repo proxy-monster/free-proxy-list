@@ -2,78 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798383269,
+ "updated_at": 1798383569,
  "mode": "checked",
  "filter": {
   "country": "MX"
  },
- "count": 6,
+ "count": 4,
  "proxies": [
+  {
+   "ip": "148.230.247.181",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "MX",
+   "anonymity": "elite",
+   "latency_ms": 735,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798383569
+  },
+  {
+   "ip": "201.165.187.252",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "MX",
+   "anonymity": "elite",
+   "latency_ms": 1844,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1798383569
+  },
   {
    "ip": "187.251.224.85",
    "port": 1080,
    "protocol": "socks4",
    "country": "MX",
    "anonymity": "elite",
-   "latency_ms": 2230,
-   "uptime": 38,
+   "latency_ms": 5119,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798383269
+   "checked_at": 1798383569
   },
   {
-   "ip": "187.245.214.246",
-   "port": 999,
-   "protocol": "https",
-   "country": "MX",
-   "anonymity": "transparent",
-   "latency_ms": 2742,
-   "uptime": 58,
-   "checks": 24,
-   "checked_at": 1798383269
-  },
-  {
-   "ip": "206.135.47.109",
-   "port": 999,
-   "protocol": "http",
-   "country": "MX",
-   "anonymity": "transparent",
-   "latency_ms": 2772,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798383269
-  },
-  {
-   "ip": "201.150.116.3",
-   "port": 999,
-   "protocol": "https",
-   "country": "MX",
-   "anonymity": "transparent",
-   "latency_ms": 3860,
-   "uptime": 100,
-   "checks": 1,
-   "checked_at": 1798383269
-  },
-  {
-   "ip": "38.7.18.119",
+   "ip": "187.245.214.182",
    "port": 999,
    "protocol": "https",
    "country": "MX",
    "anonymity": null,
-   "latency_ms": 5144,
-   "uptime": 29,
+   "latency_ms": 5804,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798383269
-  },
-  {
-   "ip": "38.7.23.109",
-   "port": 999,
-   "protocol": "https",
-   "country": "MX",
-   "anonymity": null,
-   "latency_ms": 9462,
-   "uptime": 21,
-   "checks": 19,
-   "checked_at": 1798383269
+   "checked_at": 1798383569
   }
  ]
 }
