@@ -2,45 +2,78 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798346968,
+ "updated_at": 1798347272,
  "mode": "checked",
  "filter": {
   "country": "IR"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "93.118.148.135",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "IR",
+   "anonymity": "elite",
+   "latency_ms": 662,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798347272
+  },
+  {
+   "ip": "185.100.45.93",
+   "port": 8080,
+   "protocol": "https",
+   "country": "IR",
+   "anonymity": "transparent",
+   "latency_ms": 867,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798347272
+  },
   {
    "ip": "5.200.77.186",
    "port": 1080,
    "protocol": "socks5",
    "country": "IR",
    "anonymity": "elite",
-   "latency_ms": 922,
-   "uptime": 29,
+   "latency_ms": 1026,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1798346968
+   "checked_at": 1798347272
   },
   {
    "ip": "185.142.156.203",
    "port": 80,
    "protocol": "https",
    "country": "IR",
-   "anonymity": null,
-   "latency_ms": 1949,
-   "uptime": 75,
+   "anonymity": "transparent",
+   "latency_ms": 3335,
+   "uptime": 79,
    "checks": 24,
-   "checked_at": 1798346671
+   "checked_at": 1798347272
   },
   {
-   "ip": "94.183.6.226",
-   "port": 9090,
+   "ip": "185.214.39.2",
+   "port": 9944,
    "protocol": "https",
    "country": "IR",
    "anonymity": null,
-   "latency_ms": 4679,
-   "uptime": 58,
+   "latency_ms": 3892,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798346968
+   "checked_at": 1798347272
+  },
+  {
+   "ip": "85.9.87.26",
+   "port": 8080,
+   "protocol": "http",
+   "country": "IR",
+   "anonymity": "transparent",
+   "latency_ms": 6692,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798347272
   }
  ]
 }
