@@ -2,24 +2,13 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798410574,
+ "updated_at": 1798410880,
  "mode": "checked",
  "filter": {
   "country": "AU"
  },
  "count": 3,
  "proxies": [
-  {
-   "ip": "114.111.151.41",
-   "port": 80,
-   "protocol": "http",
-   "country": "AU",
-   "anonymity": "elite",
-   "latency_ms": 2077,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798410574
-  },
   {
    "ip": "210.8.69.106",
    "port": 808,
@@ -32,15 +21,26 @@
    "checked_at": 1798410277
   },
   {
-   "ip": "180.181.215.232",
-   "port": 3128,
+   "ip": "114.111.151.41",
+   "port": 80,
+   "protocol": "http",
+   "country": "AU",
+   "anonymity": "elite",
+   "latency_ms": 4531,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798410880
+  },
+  {
+   "ip": "61.29.96.146",
+   "port": 80,
    "protocol": "https",
    "country": "AU",
    "anonymity": null,
-   "latency_ms": 4766,
-   "uptime": 33,
+   "latency_ms": 6203,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798410574
+   "checked_at": 1798410880
   }
  ]
 }
