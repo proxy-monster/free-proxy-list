@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798378772,
+ "updated_at": 1798379071,
  "mode": "checked",
  "filter": {
   "country": "JP"
  },
- "count": 5,
+ "count": 3,
  "proxies": [
+  {
+   "ip": "101.36.104.239",
+   "port": 10808,
+   "protocol": "socks5",
+   "country": "JP",
+   "anonymity": "elite",
+   "latency_ms": 1357,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1798379071
+  },
   {
    "ip": "101.36.104.46",
    "port": 10808,
    "protocol": "socks5",
    "country": "JP",
    "anonymity": "elite",
-   "latency_ms": 1485,
+   "latency_ms": 1401,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1798378772
+   "checked_at": 1798379071
   },
   {
    "ip": "8.209.255.13",
@@ -26,43 +37,10 @@
    "protocol": "http",
    "country": "JP",
    "anonymity": "transparent",
-   "latency_ms": 1765,
+   "latency_ms": 1806,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798378772
-  },
-  {
-   "ip": "101.36.104.239",
-   "port": 10808,
-   "protocol": "socks5",
-   "country": "JP",
-   "anonymity": "elite",
-   "latency_ms": 2029,
-   "uptime": 92,
-   "checks": 24,
-   "checked_at": 1798378772
-  },
-  {
-   "ip": "116.80.49.152",
-   "port": 6000,
-   "protocol": "https",
-   "country": "JP",
-   "anonymity": null,
-   "latency_ms": 2525,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1798378772
-  },
-  {
-   "ip": "116.80.49.146",
-   "port": 6000,
-   "protocol": "https",
-   "country": "JP",
-   "anonymity": "transparent",
-   "latency_ms": 4446,
-   "uptime": 75,
-   "checks": 4,
-   "checked_at": 1798377875
+   "checked_at": 1798379071
   }
  ]
 }
