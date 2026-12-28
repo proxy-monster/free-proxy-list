@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798421681,
+ "updated_at": 1798421975,
  "mode": "checked",
  "filter": {
   "country": "JP"
  },
- "count": 6,
+ "count": 7,
  "proxies": [
   {
    "ip": "140.238.32.108",
@@ -15,32 +15,10 @@
    "protocol": "https",
    "country": "JP",
    "anonymity": "elite",
-   "latency_ms": 1072,
+   "latency_ms": 1285,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1798421681
-  },
-  {
-   "ip": "101.36.104.46",
-   "port": 10808,
-   "protocol": "socks5",
-   "country": "JP",
-   "anonymity": "elite",
-   "latency_ms": 1320,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1798421681
-  },
-  {
-   "ip": "8.209.255.13",
-   "port": 3128,
-   "protocol": "http",
-   "country": "JP",
-   "anonymity": "transparent",
-   "latency_ms": 1808,
-   "uptime": 100,
-   "checks": 24,
-   "checked_at": 1798421681
+   "checked_at": 1798421975
   },
   {
    "ip": "101.36.104.239",
@@ -48,10 +26,32 @@
    "protocol": "socks5",
    "country": "JP",
    "anonymity": "elite",
-   "latency_ms": 2328,
+   "latency_ms": 1357,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1798421681
+   "checked_at": 1798421975
+  },
+  {
+   "ip": "101.36.104.46",
+   "port": 10808,
+   "protocol": "socks5",
+   "country": "JP",
+   "anonymity": "elite",
+   "latency_ms": 1364,
+   "uptime": 100,
+   "checks": 24,
+   "checked_at": 1798421975
+  },
+  {
+   "ip": "8.209.255.13",
+   "port": 3128,
+   "protocol": "http",
+   "country": "JP",
+   "anonymity": "transparent",
+   "latency_ms": 1739,
+   "uptime": 100,
+   "checks": 24,
+   "checked_at": 1798421975
   },
   {
    "ip": "205.177.85.130",
@@ -59,10 +59,10 @@
    "protocol": "socks4",
    "country": "JP",
    "anonymity": "elite",
-   "latency_ms": 4593,
+   "latency_ms": 4432,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1798421681
+   "checked_at": 1798421975
   },
   {
    "ip": "111.119.162.248",
@@ -74,6 +74,17 @@
    "uptime": 42,
    "checks": 24,
    "checked_at": 1798421072
+  },
+  {
+   "ip": "47.79.33.142",
+   "port": 3128,
+   "protocol": "http",
+   "country": "JP",
+   "anonymity": "transparent",
+   "latency_ms": 8866,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798421975
   }
  ]
 }
