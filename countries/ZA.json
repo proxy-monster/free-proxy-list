@@ -2,34 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798478079,
+ "updated_at": 1798478383,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 5,
+ "count": 7,
  "proxies": [
+  {
+   "ip": "196.223.129.21",
+   "port": 80,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 689,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1798478383
+  },
+  {
+   "ip": "196.41.105.2",
+   "port": 8080,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 814,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1798478383
+  },
   {
    "ip": "165.0.100.149",
    "port": 5678,
    "protocol": "socks4",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 855,
+   "latency_ms": 1869,
    "uptime": 63,
    "checks": 24,
-   "checked_at": 1798477486
+   "checked_at": 1798478383
   },
   {
-   "ip": "105.27.180.194",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "160.226.165.228",
+   "port": 8080,
+   "protocol": "https",
    "country": "ZA",
-   "anonymity": "elite",
-   "latency_ms": 1768,
-   "uptime": 38,
+   "anonymity": null,
+   "latency_ms": 2663,
+   "uptime": 17,
    "checks": 24,
-   "checked_at": 1798478079
+   "checked_at": 1798478383
   },
   {
    "ip": "20.33.10.79",
@@ -43,6 +65,17 @@
    "checked_at": 1798477486
   },
   {
+   "ip": "105.27.180.194",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 3818,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798478383
+  },
+  {
    "ip": "196.251.217.203",
    "port": 1080,
    "protocol": "socks4",
@@ -52,17 +85,6 @@
    "uptime": 42,
    "checks": 24,
    "checked_at": 1798477486
-  },
-  {
-   "ip": "196.251.210.99",
-   "port": 8081,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 8524,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798478079
   }
  ]
 }
