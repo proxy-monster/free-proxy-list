@@ -2,34 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798500877,
+ "updated_at": 1798501179,
  "mode": "checked",
  "filter": {
   "country": "NP"
  },
- "count": 3,
+ "count": 8,
  "proxies": [
+  {
+   "ip": "202.166.220.107",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "NP",
+   "anonymity": "elite",
+   "latency_ms": 665,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798501179
+  },
+  {
+   "ip": "124.41.203.53",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "NP",
+   "anonymity": "elite",
+   "latency_ms": 871,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798501179
+  },
   {
    "ip": "202.70.80.153",
    "port": 5678,
    "protocol": "socks4",
    "country": "NP",
    "anonymity": "elite",
-   "latency_ms": 734,
-   "uptime": 21,
+   "latency_ms": 1746,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1798500877
+   "checked_at": 1798501179
   },
   {
-   "ip": "110.34.2.188",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "110.34.2.40",
+   "port": 3128,
+   "protocol": "http",
    "country": "NP",
-   "anonymity": "elite",
-   "latency_ms": 946,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798500877
+   "anonymity": "transparent",
+   "latency_ms": 1872,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1798501179
   },
   {
    "ip": "182.93.75.162",
@@ -37,10 +59,43 @@
    "protocol": "socks4",
    "country": "NP",
    "anonymity": "elite",
-   "latency_ms": 1883,
+   "latency_ms": 1875,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1798500877
+   "checked_at": 1798501179
+  },
+  {
+   "ip": "103.166.173.228",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "NP",
+   "anonymity": "elite",
+   "latency_ms": 1982,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798501179
+  },
+  {
+   "ip": "139.5.71.164",
+   "port": 3128,
+   "protocol": "http",
+   "country": "NP",
+   "anonymity": "transparent",
+   "latency_ms": 2818,
+   "uptime": 52,
+   "checks": 21,
+   "checked_at": 1798501179
+  },
+  {
+   "ip": "110.34.28.123",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "NP",
+   "anonymity": "elite",
+   "latency_ms": 3836,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798501179
   }
  ]
 }
