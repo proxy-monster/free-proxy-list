@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798496078,
+ "updated_at": 1798496382,
  "mode": "checked",
  "filter": {
   "country": "TR"
  },
- "count": 5,
+ "count": 4,
  "proxies": [
   {
-   "ip": "176.235.182.90",
+   "ip": "88.245.138.87",
    "port": 1080,
    "protocol": "socks4",
    "country": "TR",
    "anonymity": "elite",
-   "latency_ms": 531,
-   "uptime": 46,
+   "latency_ms": 645,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1798496078
+   "checked_at": 1798496382
+  },
+  {
+   "ip": "79.98.32.72",
+   "port": 8080,
+   "protocol": "http",
+   "country": "TR",
+   "anonymity": "transparent",
+   "latency_ms": 1695,
+   "uptime": 8,
+   "checks": 24,
+   "checked_at": 1798496382
   },
   {
    "ip": "195.5.168.195",
@@ -26,10 +37,10 @@
    "protocol": "http",
    "country": "TR",
    "anonymity": "transparent",
-   "latency_ms": 2385,
-   "uptime": 33,
+   "latency_ms": 2791,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798496078
+   "checked_at": 1798496382
   },
   {
    "ip": "176.88.168.109",
@@ -37,32 +48,10 @@
    "protocol": "http",
    "country": "TR",
    "anonymity": "transparent",
-   "latency_ms": 3406,
-   "uptime": 17,
+   "latency_ms": 4854,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798496078
-  },
-  {
-   "ip": "212.252.73.83",
-   "port": 8080,
-   "protocol": "https",
-   "country": "TR",
-   "anonymity": null,
-   "latency_ms": 3622,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1798496078
-  },
-  {
-   "ip": "116.204.166.51",
-   "port": 8080,
-   "protocol": "http",
-   "country": "TR",
-   "anonymity": "transparent",
-   "latency_ms": 3905,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1798496078
+   "checked_at": 1798496382
   }
  ]
 }
