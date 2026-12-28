@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798473577,
+ "updated_at": 1798473876,
  "mode": "checked",
  "filter": {
   "country": "ZA"
@@ -15,32 +15,21 @@
    "protocol": "socks4",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 865,
+   "latency_ms": 968,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1798473577
+   "checked_at": 1798473876
   },
   {
-   "ip": "196.251.211.174",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "102.222.240.10",
+   "port": 9999,
+   "protocol": "http",
    "country": "ZA",
-   "anonymity": "elite",
-   "latency_ms": 1288,
-   "uptime": 100,
-   "checks": 3,
-   "checked_at": 1798473577
-  },
-  {
-   "ip": "102.177.115.206",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "ZA",
-   "anonymity": "elite",
-   "latency_ms": 1913,
-   "uptime": 100,
-   "checks": 1,
-   "checked_at": 1798473577
+   "anonymity": "transparent",
+   "latency_ms": 1614,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1798473876
   },
   {
    "ip": "20.33.10.132",
@@ -48,32 +37,43 @@
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 3722,
-   "uptime": 46,
+   "latency_ms": 2957,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1798473577
+   "checked_at": 1798473876
+  },
+  {
+   "ip": "196.223.129.21",
+   "port": 80,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 3467,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1798473876
   },
   {
    "ip": "20.33.10.79",
    "port": 80,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 4679,
-   "uptime": 63,
-   "checks": 24,
-   "checked_at": 1798473577
-  },
-  {
-   "ip": "41.78.36.250",
-   "port": 8005,
    "protocol": "http",
    "country": "ZA",
-   "anonymity": "transparent",
-   "latency_ms": 9300,
-   "uptime": 21,
+   "anonymity": "elite",
+   "latency_ms": 3986,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1798473577
+   "checked_at": 1798473876
+  },
+  {
+   "ip": "20.33.10.79",
+   "port": 9400,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 7455,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1798473876
   }
  ]
 }
