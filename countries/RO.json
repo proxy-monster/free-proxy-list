@@ -2,24 +2,13 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798455275,
+ "updated_at": 1798455578,
  "mode": "checked",
  "filter": {
   "country": "RO"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
-  {
-   "ip": "82.152.132.17",
-   "port": 40000,
-   "protocol": "socks4",
-   "country": "RO",
-   "anonymity": "elite",
-   "latency_ms": 257,
-   "uptime": 67,
-   "checks": 24,
-   "checked_at": 1798454979
-  },
   {
    "ip": "82.152.132.170",
    "port": 40000,
@@ -32,15 +21,48 @@
    "checked_at": 1798454681
   },
   {
+   "ip": "82.152.132.17",
+   "port": 40000,
+   "protocol": "socks5",
+   "country": "RO",
+   "anonymity": "elite",
+   "latency_ms": 308,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798455578
+  },
+  {
    "ip": "109.166.207.162",
    "port": 3629,
    "protocol": "socks4",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 1316,
-   "uptime": 29,
+   "latency_ms": 315,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1798455275
+   "checked_at": 1798455578
+  },
+  {
+   "ip": "78.14.19.3",
+   "port": 39355,
+   "protocol": "https",
+   "country": "RO",
+   "anonymity": null,
+   "latency_ms": 2179,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798455578
+  },
+  {
+   "ip": "57.128.231.218",
+   "port": 1008,
+   "protocol": "socks5",
+   "country": "RO",
+   "anonymity": "elite",
+   "latency_ms": 2876,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1798455578
   },
   {
    "ip": "82.152.132.170",
@@ -52,17 +74,6 @@
    "uptime": 38,
    "checks": 24,
    "checked_at": 1798454681
-  },
-  {
-   "ip": "57.128.231.218",
-   "port": 1008,
-   "protocol": "socks5",
-   "country": "RO",
-   "anonymity": "elite",
-   "latency_ms": 3927,
-   "uptime": 92,
-   "checks": 24,
-   "checked_at": 1798455275
   }
  ]
 }
