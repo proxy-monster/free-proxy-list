@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798519179,
+ "updated_at": 1798519482,
  "mode": "checked",
  "filter": {
   "country": "RO"
  },
- "count": 5,
+ "count": 4,
  "proxies": [
   {
-   "ip": "82.152.132.17",
+   "ip": "82.152.132.48",
    "port": 40000,
-   "protocol": "socks5",
+   "protocol": "socks4",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 335,
-   "uptime": 54,
+   "latency_ms": 277,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798519179
+   "checked_at": 1798519482
+  },
+  {
+   "ip": "109.166.207.162",
+   "port": 3629,
+   "protocol": "socks4",
+   "country": "RO",
+   "anonymity": "elite",
+   "latency_ms": 1330,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798519482
   },
   {
    "ip": "82.152.132.48",
@@ -26,32 +37,10 @@
    "protocol": "socks5",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 382,
-   "uptime": 60,
-   "checks": 15,
-   "checked_at": 1798519179
-  },
-  {
-   "ip": "82.152.132.17",
-   "port": 40000,
-   "protocol": "socks4",
-   "country": "RO",
-   "anonymity": "elite",
-   "latency_ms": 1228,
+   "latency_ms": 1469,
    "uptime": 63,
-   "checks": 24,
-   "checked_at": 1798519179
-  },
-  {
-   "ip": "57.128.231.218",
-   "port": 1008,
-   "protocol": "socks4",
-   "country": "RO",
-   "anonymity": "elite",
-   "latency_ms": 3441,
-   "uptime": 75,
-   "checks": 24,
-   "checked_at": 1798519179
+   "checks": 16,
+   "checked_at": 1798519482
   },
   {
    "ip": "57.128.231.218",
@@ -59,10 +48,10 @@
    "protocol": "socks5",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 4562,
-   "uptime": 63,
+   "latency_ms": 2152,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798519179
+   "checked_at": 1798519482
   }
  ]
 }
