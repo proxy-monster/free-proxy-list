@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798512885,
+ "updated_at": 1798513183,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 4,
+ "count": 7,
  "proxies": [
   {
    "ip": "196.223.129.21",
@@ -15,10 +15,10 @@
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 686,
-   "uptime": 96,
+   "latency_ms": 674,
+   "uptime": 100,
    "checks": 24,
-   "checked_at": 1798512885
+   "checked_at": 1798513183
   },
   {
    "ip": "105.27.180.194",
@@ -26,32 +26,65 @@
    "protocol": "socks4",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 3863,
-   "uptime": 33,
+   "latency_ms": 749,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798512885
+   "checked_at": 1798513183
   },
   {
-   "ip": "217.29.208.206",
-   "port": 9999,
-   "protocol": "http",
+   "ip": "165.0.100.149",
+   "port": 5678,
+   "protocol": "socks4",
    "country": "ZA",
-   "anonymity": "transparent",
-   "latency_ms": 3883,
-   "uptime": 33,
+   "anonymity": "elite",
+   "latency_ms": 855,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1798512885
+   "checked_at": 1798513183
+  },
+  {
+   "ip": "20.33.10.79",
+   "port": 80,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 2776,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1798513183
   },
   {
    "ip": "20.33.10.79",
    "port": 443,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 3097,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1798513183
+  },
+  {
+   "ip": "20.33.10.132",
+   "port": 443,
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 7798,
-   "uptime": 63,
+   "latency_ms": 4612,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798512885
+   "checked_at": 1798513183
+  },
+  {
+   "ip": "20.33.10.79",
+   "port": 9400,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 4731,
+   "uptime": 67,
+   "checks": 24,
+   "checked_at": 1798513183
   }
  ]
 }
