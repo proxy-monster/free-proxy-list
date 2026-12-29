@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798512288,
+ "updated_at": 1798512583,
  "mode": "checked",
  "filter": {
   "country": "NG"
@@ -10,26 +10,26 @@
  "count": 2,
  "proxies": [
   {
-   "ip": "102.208.114.108",
+   "ip": "41.76.198.25",
    "port": 1080,
-   "protocol": "socks5",
+   "protocol": "socks4",
    "country": "NG",
    "anonymity": "elite",
-   "latency_ms": 4303,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798512288
+   "latency_ms": 1058,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1798512583
   },
   {
    "ip": "197.156.229.82",
    "port": 3128,
    "protocol": "https",
    "country": "NG",
-   "anonymity": null,
-   "latency_ms": 5411,
-   "uptime": 75,
-   "checks": 4,
-   "checked_at": 1798512288
+   "anonymity": "transparent",
+   "latency_ms": 4901,
+   "uptime": 80,
+   "checks": 5,
+   "checked_at": 1798512583
   }
  ]
 }
