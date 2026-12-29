@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798540190,
+ "updated_at": 1798540486,
  "mode": "checked",
  "filter": {
   "country": "FR"
  },
- "count": 6,
+ "count": 7,
  "proxies": [
+  {
+   "ip": "188.165.199.207",
+   "port": 80,
+   "protocol": "http",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 103,
+   "uptime": 83,
+   "checks": 24,
+   "checked_at": 1798540486
+  },
   {
    "ip": "169.58.121.28",
    "port": 6666,
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 259,
+   "latency_ms": 272,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1798540190
+   "checked_at": 1798540486
   },
   {
    "ip": "141.94.22.37",
@@ -26,21 +37,21 @@
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 955,
+   "latency_ms": 1014,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798540190
+   "checked_at": 1798540486
   },
   {
-   "ip": "188.165.199.207",
-   "port": 80,
-   "protocol": "http",
+   "ip": "18.217.248.118",
+   "port": 7098,
+   "protocol": "https",
    "country": "FR",
-   "anonymity": "elite",
-   "latency_ms": 1637,
-   "uptime": 83,
+   "anonymity": null,
+   "latency_ms": 1394,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798540190
+   "checked_at": 1798540486
   },
   {
    "ip": "31.220.78.244",
@@ -48,21 +59,10 @@
    "protocol": "http",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 4690,
+   "latency_ms": 2908,
    "uptime": 83,
    "checks": 24,
-   "checked_at": 1798540190
-  },
-  {
-   "ip": "54.117.6.131",
-   "port": 27912,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 5350,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1798540190
+   "checked_at": 1798540486
   },
   {
    "ip": "161.97.131.23",
@@ -74,6 +74,17 @@
    "uptime": 29,
    "checks": 24,
    "checked_at": 1798540190
+  },
+  {
+   "ip": "92.205.186.129",
+   "port": 1080,
+   "protocol": "http",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 8335,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798540486
   }
  ]
 }
