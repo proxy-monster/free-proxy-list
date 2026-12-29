@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798506885,
+ "updated_at": 1798507183,
  "mode": "checked",
  "filter": {
   "country": "PK"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
   {
    "ip": "202.142.170.115",
@@ -15,21 +15,43 @@
    "protocol": "socks4",
    "country": "PK",
    "anonymity": "elite",
-   "latency_ms": 2068,
-   "uptime": 33,
+   "latency_ms": 848,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798506885
+   "checked_at": 1798507183
   },
   {
-   "ip": "182.176.164.41",
-   "port": 8080,
-   "protocol": "http",
+   "ip": "110.38.233.122",
+   "port": 1080,
+   "protocol": "socks5",
    "country": "PK",
-   "anonymity": "transparent",
-   "latency_ms": 2177,
+   "anonymity": "elite",
+   "latency_ms": 879,
    "uptime": 33,
    "checks": 24,
-   "checked_at": 1798506885
+   "checked_at": 1798507183
+  },
+  {
+   "ip": "124.109.44.126",
+   "port": 4145,
+   "protocol": "socks4",
+   "country": "PK",
+   "anonymity": "elite",
+   "latency_ms": 1946,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798507183
+  },
+  {
+   "ip": "103.138.223.233",
+   "port": 8080,
+   "protocol": "https",
+   "country": "PK",
+   "anonymity": "elite",
+   "latency_ms": 3521,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798507183
   },
   {
    "ip": "160.187.127.151",
@@ -37,10 +59,21 @@
    "protocol": "https",
    "country": "PK",
    "anonymity": null,
-   "latency_ms": 4730,
+   "latency_ms": 4210,
    "uptime": 38,
    "checks": 24,
-   "checked_at": 1798506885
+   "checked_at": 1798507183
+  },
+  {
+   "ip": "103.103.42.89",
+   "port": 8080,
+   "protocol": "http",
+   "country": "PK",
+   "anonymity": "transparent",
+   "latency_ms": 5970,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798507183
   }
  ]
 }
