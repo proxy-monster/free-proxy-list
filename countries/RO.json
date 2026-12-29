@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798566587,
+ "updated_at": 1798566888,
  "mode": "checked",
  "filter": {
   "country": "RO"
  },
- "count": 7,
+ "count": 6,
  "proxies": [
   {
    "ip": "82.152.132.170",
    "port": 40000,
+   "protocol": "socks5",
+   "country": "RO",
+   "anonymity": "elite",
+   "latency_ms": 326,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798566888
+  },
+  {
+   "ip": "82.152.132.17",
+   "port": 40000,
    "protocol": "socks4",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 554,
-   "uptime": 46,
+   "latency_ms": 330,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798566587
+   "checked_at": 1798566888
   },
   {
    "ip": "57.128.231.218",
@@ -34,13 +45,13 @@
   {
    "ip": "82.152.132.17",
    "port": 40000,
-   "protocol": "socks4",
+   "protocol": "socks5",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 612,
+   "latency_ms": 1393,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1798566587
+   "checked_at": 1798566888
   },
   {
    "ip": "57.128.231.218",
@@ -48,32 +59,10 @@
    "protocol": "socks5",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 1100,
+   "latency_ms": 2539,
    "uptime": 75,
    "checks": 24,
-   "checked_at": 1798566587
-  },
-  {
-   "ip": "82.152.132.17",
-   "port": 40000,
-   "protocol": "socks5",
-   "country": "RO",
-   "anonymity": "elite",
-   "latency_ms": 1824,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798566587
-  },
-  {
-   "ip": "82.152.132.170",
-   "port": 40000,
-   "protocol": "socks5",
-   "country": "RO",
-   "anonymity": "elite",
-   "latency_ms": 2457,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1798566587
+   "checked_at": 1798566888
   },
   {
    "ip": "82.152.132.48",
@@ -81,10 +70,10 @@
    "protocol": "socks4",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 2878,
-   "uptime": 33,
+   "latency_ms": 2601,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798566587
+   "checked_at": 1798566888
   }
  ]
 }
