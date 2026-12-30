@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798653301,
+ "updated_at": 1798653598,
  "mode": "checked",
  "filter": {
   "country": "VE"
@@ -10,59 +10,48 @@
  "count": 6,
  "proxies": [
   {
+   "ip": "200.8.235.10",
+   "port": 4145,
+   "protocol": "socks4",
+   "country": "VE",
+   "anonymity": "elite",
+   "latency_ms": 819,
+   "uptime": 62,
+   "checks": 21,
+   "checked_at": 1798653598
+  },
+  {
    "ip": "190.94.245.234",
    "port": 8080,
    "protocol": "https",
    "country": "VE",
    "anonymity": "transparent",
-   "latency_ms": 859,
+   "latency_ms": 1185,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1798653301
+   "checked_at": 1798653598
   },
   {
-   "ip": "45.230.170.30",
+   "ip": "38.172.181.0",
    "port": 999,
    "protocol": "http",
    "country": "VE",
    "anonymity": "transparent",
-   "latency_ms": 1629,
-   "uptime": 17,
+   "latency_ms": 1750,
+   "uptime": 71,
    "checks": 24,
-   "checked_at": 1798653301
+   "checked_at": 1798653598
   },
   {
-   "ip": "38.41.0.60",
-   "port": 11201,
-   "protocol": "http",
-   "country": "VE",
-   "anonymity": "transparent",
-   "latency_ms": 3545,
-   "uptime": 13,
-   "checks": 24,
-   "checked_at": 1798653301
-  },
-  {
-   "ip": "190.97.231.0",
-   "port": 999,
-   "protocol": "http",
-   "country": "VE",
-   "anonymity": "transparent",
-   "latency_ms": 3731,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1798653301
-  },
-  {
-   "ip": "181.233.89.119",
+   "ip": "38.172.160.16",
    "port": 999,
    "protocol": "https",
    "country": "VE",
    "anonymity": null,
-   "latency_ms": 3959,
-   "uptime": 8,
+   "latency_ms": 2987,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1798653301
+   "checked_at": 1798653598
   },
   {
    "ip": "154.59.56.74",
@@ -70,10 +59,21 @@
    "protocol": "https",
    "country": "VE",
    "anonymity": null,
-   "latency_ms": 5768,
+   "latency_ms": 3709,
    "uptime": 71,
    "checks": 24,
-   "checked_at": 1798653301
+   "checked_at": 1798653598
+  },
+  {
+   "ip": "154.59.56.72",
+   "port": 999,
+   "protocol": "https",
+   "country": "VE",
+   "anonymity": null,
+   "latency_ms": 4840,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1798653598
   }
  ]
 }
