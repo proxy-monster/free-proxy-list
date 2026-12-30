@@ -2,67 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798659899,
+ "updated_at": 1798660205,
  "mode": "checked",
  "filter": {
   "country": "PK"
  },
- "count": 6,
+ "count": 5,
  "proxies": [
   {
-   "ip": "202.142.170.115",
+   "ip": "103.225.221.18",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "PK",
+   "anonymity": "elite",
+   "latency_ms": 846,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798660205
+  },
+  {
+   "ip": "103.4.94.124",
    "port": 1080,
    "protocol": "socks4",
    "country": "PK",
    "anonymity": "elite",
-   "latency_ms": 812,
-   "uptime": 46,
+   "latency_ms": 2232,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1798659899
+   "checked_at": 1798660205
   },
   {
-   "ip": "103.178.121.234",
+   "ip": "203.99.54.238",
    "port": 1080,
    "protocol": "socks5",
    "country": "PK",
    "anonymity": "elite",
-   "latency_ms": 945,
-   "uptime": 13,
+   "latency_ms": 2339,
+   "uptime": 8,
    "checks": 24,
-   "checked_at": 1798659899
+   "checked_at": 1798660205
   },
   {
-   "ip": "202.142.169.142",
+   "ip": "110.38.234.74",
    "port": 1080,
    "protocol": "socks4",
    "country": "PK",
    "anonymity": "elite",
-   "latency_ms": 2708,
-   "uptime": 29,
+   "latency_ms": 4661,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1798659899
-  },
-  {
-   "ip": "110.39.156.195",
-   "port": 8080,
-   "protocol": "https",
-   "country": "PK",
-   "anonymity": null,
-   "latency_ms": 3327,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1798659899
-  },
-  {
-   "ip": "163.61.129.192",
-   "port": 8080,
-   "protocol": "http",
-   "country": "PK",
-   "anonymity": "transparent",
-   "latency_ms": 3875,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1798659899
+   "checked_at": 1798660205
   },
   {
    "ip": "103.103.42.89",
@@ -70,10 +59,10 @@
    "protocol": "http",
    "country": "PK",
    "anonymity": "transparent",
-   "latency_ms": 5534,
-   "uptime": 17,
+   "latency_ms": 5659,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798659899
+   "checked_at": 1798660205
   }
  ]
 }
