@@ -2,23 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798646700,
+ "updated_at": 1798646995,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 2,
+ "count": 7,
  "proxies": [
   {
-   "ip": "196.251.222.226",
+   "ip": "165.0.100.149",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 884,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798646995
+  },
+  {
+   "ip": "196.251.217.203",
    "port": 1080,
+   "protocol": "socks4",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 1120,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798646995
+  },
+  {
+   "ip": "102.69.196.5",
+   "port": 8080,
    "protocol": "https",
    "country": "ZA",
    "anonymity": null,
-   "latency_ms": 3174,
-   "uptime": 17,
+   "latency_ms": 2790,
+   "uptime": 56,
+   "checks": 9,
+   "checked_at": 1798646995
+  },
+  {
+   "ip": "196.251.222.226",
+   "port": 1080,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "transparent",
+   "latency_ms": 5298,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798646700
+   "checked_at": 1798646995
   },
   {
    "ip": "196.223.129.21",
@@ -26,10 +59,32 @@
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 3529,
+   "latency_ms": 6374,
    "uptime": 71,
    "checks": 24,
-   "checked_at": 1798646700
+   "checked_at": 1798646995
+  },
+  {
+   "ip": "20.33.10.79",
+   "port": 9443,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 6688,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798646995
+  },
+  {
+   "ip": "20.33.10.79",
+   "port": 80,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 9108,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798646995
   }
  ]
 }
