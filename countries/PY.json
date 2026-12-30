@@ -2,56 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798613988,
+ "updated_at": 1798614293,
  "mode": "checked",
  "filter": {
   "country": "PY"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "37.230.57.130",
-   "port": 999,
+   "ip": "181.94.197.37",
+   "port": 8080,
    "protocol": "https",
    "country": "PY",
    "anonymity": null,
-   "latency_ms": 2002,
-   "uptime": 17,
+   "latency_ms": 2135,
+   "uptime": 75,
    "checks": 24,
-   "checked_at": 1798613988
-  },
-  {
-   "ip": "45.177.16.131",
-   "port": 999,
-   "protocol": "https",
-   "country": "PY",
-   "anonymity": null,
-   "latency_ms": 3564,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798613988
-  },
-  {
-   "ip": "45.177.16.129",
-   "port": 999,
-   "protocol": "https",
-   "country": "PY",
-   "anonymity": null,
-   "latency_ms": 3653,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798613988
+   "checked_at": 1798614293
   },
   {
    "ip": "170.245.132.81",
    "port": 999,
-   "protocol": "https",
+   "protocol": "http",
    "country": "PY",
    "anonymity": "transparent",
-   "latency_ms": 4024,
-   "uptime": 63,
+   "latency_ms": 2193,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798613988
+   "checked_at": 1798614293
+  },
+  {
+   "ip": "37.230.57.130",
+   "port": 999,
+   "protocol": "http",
+   "country": "PY",
+   "anonymity": "transparent",
+   "latency_ms": 2604,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798614293
+  },
+  {
+   "ip": "45.177.16.131",
+   "port": 999,
+   "protocol": "http",
+   "country": "PY",
+   "anonymity": "transparent",
+   "latency_ms": 3272,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798614293
+  },
+  {
+   "ip": "45.177.16.132",
+   "port": 999,
+   "protocol": "http",
+   "country": "PY",
+   "anonymity": "transparent",
+   "latency_ms": 3520,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1798614293
   }
  ]
 }
