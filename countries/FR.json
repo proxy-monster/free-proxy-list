@@ -2,34 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798711206,
+ "updated_at": 1798711501,
  "mode": "checked",
  "filter": {
   "country": "FR"
  },
- "count": 7,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "188.165.199.207",
+   "port": 80,
+   "protocol": "http",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 300,
+   "uptime": 79,
+   "checks": 24,
+   "checked_at": 1798711501
+  },
   {
    "ip": "169.58.121.28",
    "port": 6666,
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 232,
+   "latency_ms": 320,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798711206
-  },
-  {
-   "ip": "56.228.13.15",
-   "port": 24754,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 577,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1798711206
+   "checked_at": 1798711501
   },
   {
    "ip": "141.94.22.37",
@@ -37,21 +37,10 @@
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 703,
+   "latency_ms": 636,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798711206
-  },
-  {
-   "ip": "18.224.94.46",
-   "port": 42280,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 2287,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1798711206
+   "checked_at": 1798711501
   },
   {
    "ip": "31.220.78.244",
@@ -59,32 +48,32 @@
    "protocol": "http",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 7200,
-   "uptime": 75,
+   "latency_ms": 5347,
+   "uptime": 79,
    "checks": 24,
-   "checked_at": 1798711206
+   "checked_at": 1798711501
   },
   {
-   "ip": "161.97.115.10",
+   "ip": "92.205.162.33",
    "port": 3128,
-   "protocol": "https",
+   "protocol": "http",
    "country": "FR",
-   "anonymity": null,
-   "latency_ms": 9579,
-   "uptime": 50,
-   "checks": 10,
-   "checked_at": 1798711206
+   "anonymity": "transparent",
+   "latency_ms": 5828,
+   "uptime": 72,
+   "checks": 18,
+   "checked_at": 1798711501
   },
   {
-   "ip": "188.165.199.207",
-   "port": 80,
+   "ip": "92.205.186.129",
+   "port": 1080,
    "protocol": "http",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 9830,
-   "uptime": 75,
+   "latency_ms": 6866,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1798711206
+   "checked_at": 1798711501
   }
  ]
 }
