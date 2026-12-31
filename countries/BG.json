@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798710299,
+ "updated_at": 1798710605,
  "mode": "checked",
  "filter": {
   "country": "BG"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
-   "ip": "78.83.157.223",
-   "port": 1080,
+   "ip": "212.50.19.150",
+   "port": 4153,
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 570,
-   "uptime": 25,
+   "latency_ms": 197,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798710299
+   "checked_at": 1798710605
+  },
+  {
+   "ip": "78.128.124.108",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 296,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798710605
   },
   {
    "ip": "46.10.198.10",
@@ -26,32 +37,32 @@
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 3322,
-   "uptime": 50,
+   "latency_ms": 1256,
+   "uptime": 54,
    "checks": 24,
-   "checked_at": 1798710299
+   "checked_at": 1798710605
   },
   {
-   "ip": "77.238.79.111",
-   "port": 5678,
-   "protocol": "socks4",
-   "country": "BG",
-   "anonymity": "elite",
-   "latency_ms": 3365,
-   "uptime": 58,
-   "checks": 24,
-   "checked_at": 1798710299
-  },
-  {
-   "ip": "213.169.33.10",
+   "ip": "213.169.33.3",
    "port": 8001,
    "protocol": "http",
    "country": "BG",
    "anonymity": "transparent",
-   "latency_ms": 6118,
+   "latency_ms": 3269,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798710605
+  },
+  {
+   "ip": "213.169.33.8",
+   "port": 8001,
+   "protocol": "http",
+   "country": "BG",
+   "anonymity": "transparent",
+   "latency_ms": 3972,
    "uptime": 25,
    "checks": 24,
-   "checked_at": 1798710299
+   "checked_at": 1798710605
   }
  ]
 }
