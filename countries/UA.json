@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798689005,
+ "updated_at": 1798689299,
  "mode": "checked",
  "filter": {
   "country": "UA"
  },
- "count": 17,
+ "count": 11,
  "proxies": [
   {
    "ip": "178.210.131.168",
@@ -32,6 +32,17 @@
    "checked_at": 1798688701
   },
   {
+   "ip": "193.105.62.11",
+   "port": 58973,
+   "protocol": "socks4",
+   "country": "UA",
+   "anonymity": "elite",
+   "latency_ms": 359,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798689299
+  },
+  {
    "ip": "195.140.226.32",
    "port": 5678,
    "protocol": "socks4",
@@ -43,15 +54,15 @@
    "checked_at": 1798688701
   },
   {
-   "ip": "80.92.227.185",
-   "port": 5678,
+   "ip": "193.200.151.69",
+   "port": 32777,
    "protocol": "socks4",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 386,
-   "uptime": 88,
+   "latency_ms": 424,
+   "uptime": 63,
    "checks": 24,
-   "checked_at": 1798689005
+   "checked_at": 1798689299
   },
   {
    "ip": "46.98.192.116",
@@ -59,21 +70,10 @@
    "protocol": "socks4",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 430,
+   "latency_ms": 460,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1798689005
-  },
-  {
-   "ip": "89.19.116.161",
-   "port": 8080,
-   "protocol": "https",
-   "country": "UA",
-   "anonymity": null,
-   "latency_ms": 854,
-   "uptime": 54,
-   "checks": 24,
-   "checked_at": 1798689005
+   "checked_at": 1798689299
   },
   {
    "ip": "194.44.211.141",
@@ -87,37 +87,26 @@
    "checked_at": 1798688701
   },
   {
-   "ip": "193.200.151.69",
-   "port": 32777,
-   "protocol": "socks4",
-   "country": "UA",
-   "anonymity": "elite",
-   "latency_ms": 1376,
-   "uptime": 63,
-   "checks": 24,
-   "checked_at": 1798689005
-  },
-  {
-   "ip": "91.225.170.25",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "UA",
-   "anonymity": "elite",
-   "latency_ms": 1722,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798689005
-  },
-  {
    "ip": "46.98.193.59",
    "port": 5678,
    "protocol": "socks4",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 2095,
+   "latency_ms": 1614,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1798689005
+   "checked_at": 1798689299
+  },
+  {
+   "ip": "212.1.86.225",
+   "port": 81,
+   "protocol": "https",
+   "country": "UA",
+   "anonymity": "transparent",
+   "latency_ms": 1806,
+   "uptime": 79,
+   "checks": 24,
+   "checked_at": 1798689299
   },
   {
    "ip": "178.210.129.230",
@@ -131,28 +120,6 @@
    "checked_at": 1798688701
   },
   {
-   "ip": "46.160.89.114",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "UA",
-   "anonymity": "elite",
-   "latency_ms": 3342,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1798689005
-  },
-  {
-   "ip": "195.78.100.186",
-   "port": 3629,
-   "protocol": "socks4",
-   "country": "UA",
-   "anonymity": "elite",
-   "latency_ms": 3379,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1798689005
-  },
-  {
    "ip": "188.191.18.66",
    "port": 1080,
    "protocol": "socks4",
@@ -162,39 +129,6 @@
    "uptime": 67,
    "checks": 24,
    "checked_at": 1798688701
-  },
-  {
-   "ip": "88.135.210.179",
-   "port": 8080,
-   "protocol": "https",
-   "country": "UA",
-   "anonymity": null,
-   "latency_ms": 4821,
-   "uptime": 17,
-   "checks": 24,
-   "checked_at": 1798689005
-  },
-  {
-   "ip": "195.226.213.254",
-   "port": 8888,
-   "protocol": "http",
-   "country": "UA",
-   "anonymity": "transparent",
-   "latency_ms": 5277,
-   "uptime": 33,
-   "checks": 24,
-   "checked_at": 1798689005
-  },
-  {
-   "ip": "212.1.86.225",
-   "port": 81,
-   "protocol": "https",
-   "country": "UA",
-   "anonymity": "transparent",
-   "latency_ms": 5978,
-   "uptime": 79,
-   "checks": 24,
-   "checked_at": 1798689005
   }
  ]
 }
