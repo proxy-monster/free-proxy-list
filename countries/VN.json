@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798760704,
+ "updated_at": 1798761005,
  "mode": "checked",
  "filter": {
   "country": "VN"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
    "ip": "42.96.12.16",
@@ -15,10 +15,21 @@
    "protocol": "https",
    "country": "VN",
    "anonymity": null,
-   "latency_ms": 1240,
+   "latency_ms": 1306,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1798760704
+   "checked_at": 1798761005
+  },
+  {
+   "ip": "113.160.188.21",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "VN",
+   "anonymity": "elite",
+   "latency_ms": 1334,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798761005
   },
   {
    "ip": "103.161.16.194",
@@ -26,32 +37,32 @@
    "protocol": "https",
    "country": "VN",
    "anonymity": null,
-   "latency_ms": 2038,
+   "latency_ms": 1589,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1798760704
+   "checked_at": 1798761005
   },
   {
-   "ip": "113.160.235.248",
-   "port": 19132,
-   "protocol": "http",
-   "country": "VN",
-   "anonymity": "transparent",
-   "latency_ms": 6079,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798760704
-  },
-  {
-   "ip": "14.225.240.23",
-   "port": 8562,
-   "protocol": "http",
+   "ip": "180.148.4.168",
+   "port": 1080,
+   "protocol": "socks5",
    "country": "VN",
    "anonymity": "elite",
-   "latency_ms": 8990,
-   "uptime": 100,
+   "latency_ms": 4321,
+   "uptime": 4,
    "checks": 24,
-   "checked_at": 1798760704
+   "checked_at": 1798761005
+  },
+  {
+   "ip": "23.141.116.9",
+   "port": 9000,
+   "protocol": "socks5",
+   "country": "VN",
+   "anonymity": "elite",
+   "latency_ms": 4750,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1798761005
   }
  ]
 }
