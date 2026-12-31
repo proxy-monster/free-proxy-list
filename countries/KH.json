@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798732506,
+ "updated_at": 1798732805,
  "mode": "checked",
  "filter": {
   "country": "KH"
  },
- "count": 3,
+ "count": 7,
  "proxies": [
   {
-   "ip": "36.37.251.137",
-   "port": 8080,
-   "protocol": "http",
+   "ip": "203.189.136.174",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "KH",
-   "anonymity": "transparent",
-   "latency_ms": 3593,
-   "uptime": 21,
+   "anonymity": "elite",
+   "latency_ms": 984,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798732506
+   "checked_at": 1798732805
+  },
+  {
+   "ip": "124.248.164.36",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "KH",
+   "anonymity": "elite",
+   "latency_ms": 1024,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798732805
   },
   {
    "ip": "96.9.88.28",
@@ -26,10 +37,43 @@
    "protocol": "socks5",
    "country": "KH",
    "anonymity": "elite",
-   "latency_ms": 4721,
+   "latency_ms": 1157,
    "uptime": 38,
    "checks": 24,
-   "checked_at": 1798732506
+   "checked_at": 1798732805
+  },
+  {
+   "ip": "36.37.203.215",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "KH",
+   "anonymity": "elite",
+   "latency_ms": 1998,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798732805
+  },
+  {
+   "ip": "111.118.152.207",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KH",
+   "anonymity": "elite",
+   "latency_ms": 2431,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798732805
+  },
+  {
+   "ip": "96.9.77.71",
+   "port": 51080,
+   "protocol": "socks4",
+   "country": "KH",
+   "anonymity": "elite",
+   "latency_ms": 3948,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798732805
   },
   {
    "ip": "111.90.188.156",
@@ -37,10 +81,10 @@
    "protocol": "https",
    "country": "KH",
    "anonymity": null,
-   "latency_ms": 4805,
+   "latency_ms": 4106,
    "uptime": 42,
    "checks": 24,
-   "checked_at": 1798732506
+   "checked_at": 1798732805
   }
  ]
 }
