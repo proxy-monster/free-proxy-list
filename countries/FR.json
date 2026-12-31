@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798745111,
+ "updated_at": 1798745407,
  "mode": "checked",
  "filter": {
   "country": "FR"
@@ -10,15 +10,26 @@
  "count": 5,
  "proxies": [
   {
+   "ip": "141.94.22.37",
+   "port": 3128,
+   "protocol": "https",
+   "country": "FR",
+   "anonymity": null,
+   "latency_ms": 354,
+   "uptime": 88,
+   "checks": 24,
+   "checked_at": 1798745407
+  },
+  {
    "ip": "169.58.121.28",
    "port": 6666,
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 264,
+   "latency_ms": 581,
    "uptime": 88,
    "checks": 24,
-   "checked_at": 1798745111
+   "checked_at": 1798745407
   },
   {
    "ip": "51.75.206.209",
@@ -26,10 +37,10 @@
    "protocol": "http",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 990,
-   "uptime": 79,
+   "latency_ms": 1681,
+   "uptime": 83,
    "checks": 24,
-   "checked_at": 1798745111
+   "checked_at": 1798745407
   },
   {
    "ip": "43.213.72.152",
@@ -37,32 +48,21 @@
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 2078,
-   "uptime": 25,
+   "latency_ms": 1924,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1798745111
+   "checked_at": 1798745407
   },
   {
-   "ip": "44.200.234.67",
-   "port": 8382,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 2189,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798745111
-  },
-  {
-   "ip": "92.205.186.129",
-   "port": 1080,
-   "protocol": "https",
+   "ip": "31.220.78.244",
+   "port": 80,
+   "protocol": "http",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 6885,
-   "uptime": 63,
+   "latency_ms": 4317,
+   "uptime": 71,
    "checks": 24,
-   "checked_at": 1798745111
+   "checked_at": 1798745407
   }
  ]
 }
