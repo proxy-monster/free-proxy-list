@@ -2,23 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798715098,
+ "updated_at": 1798715403,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "20.33.10.79",
+   "port": 80,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 935,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1798715403
+  },
+  {
+   "ip": "196.251.217.203",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 1038,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798715403
+  },
   {
    "ip": "20.33.10.79",
    "port": 443,
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 972,
-   "uptime": 54,
+   "latency_ms": 2610,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1798715098
+   "checked_at": 1798715403
+  },
+  {
+   "ip": "20.33.10.132",
+   "port": 443,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 6047,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798715403
   },
   {
    "ip": "196.223.129.21",
@@ -26,10 +59,10 @@
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 5916,
+   "latency_ms": 7446,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1798715098
+   "checked_at": 1798715403
   },
   {
    "ip": "20.33.10.79",
@@ -37,21 +70,10 @@
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 6458,
+   "latency_ms": 8831,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1798715098
-  },
-  {
-   "ip": "154.68.164.99",
-   "port": 8088,
-   "protocol": "https",
-   "country": "ZA",
-   "anonymity": null,
-   "latency_ms": 6839,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798715098
+   "checked_at": 1798715403
   }
  ]
 }
