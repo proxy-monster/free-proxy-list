@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798761303,
+ "updated_at": 1798761611,
  "mode": "checked",
  "filter": {
   "country": "VN"
  },
- "count": 3,
+ "count": 7,
  "proxies": [
   {
    "ip": "117.4.26.246",
@@ -15,10 +15,21 @@
    "protocol": "socks4",
    "country": "VN",
    "anonymity": "elite",
-   "latency_ms": 989,
-   "uptime": 46,
+   "latency_ms": 972,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1798761303
+   "checked_at": 1798761611
+  },
+  {
+   "ip": "118.69.176.235",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "VN",
+   "anonymity": "elite",
+   "latency_ms": 1118,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798761611
   },
   {
    "ip": "42.96.12.16",
@@ -26,21 +37,54 @@
    "protocol": "https",
    "country": "VN",
    "anonymity": null,
-   "latency_ms": 1085,
+   "latency_ms": 1276,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1798761303
+   "checked_at": 1798761611
   },
   {
-   "ip": "103.161.16.194",
-   "port": 60099,
+   "ip": "222.252.97.26",
+   "port": 8008,
    "protocol": "https",
    "country": "VN",
    "anonymity": null,
-   "latency_ms": 1253,
+   "latency_ms": 4895,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798761611
+  },
+  {
+   "ip": "113.160.154.23",
+   "port": 8080,
+   "protocol": "https",
+   "country": "VN",
+   "anonymity": null,
+   "latency_ms": 5543,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798761611
+  },
+  {
+   "ip": "14.225.240.23",
+   "port": 8562,
+   "protocol": "https",
+   "country": "VN",
+   "anonymity": null,
+   "latency_ms": 5555,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1798761303
+   "checked_at": 1798761611
+  },
+  {
+   "ip": "23.141.116.9",
+   "port": 9000,
+   "protocol": "socks5",
+   "country": "VN",
+   "anonymity": "elite",
+   "latency_ms": 5855,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1798761611
   }
  ]
 }
