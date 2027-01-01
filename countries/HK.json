@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798805710,
+ "updated_at": 1798806011,
  "mode": "checked",
  "filter": {
   "country": "HK"
@@ -10,15 +10,15 @@
  "count": 5,
  "proxies": [
   {
-   "ip": "123.58.219.171",
-   "port": 10808,
-   "protocol": "socks5",
+   "ip": "34.96.238.40",
+   "port": 8080,
+   "protocol": "https",
    "country": "HK",
    "anonymity": "elite",
-   "latency_ms": 1203,
-   "uptime": 92,
+   "latency_ms": 957,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798805710
+   "checked_at": 1798806011
   },
   {
    "ip": "47.243.92.199",
@@ -26,21 +26,10 @@
    "protocol": "http",
    "country": "HK",
    "anonymity": "transparent",
-   "latency_ms": 1492,
+   "latency_ms": 1473,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1798805710
-  },
-  {
-   "ip": "149.104.24.86",
-   "port": 40001,
-   "protocol": "socks5",
-   "country": "HK",
-   "anonymity": "elite",
-   "latency_ms": 4219,
-   "uptime": 60,
-   "checks": 5,
-   "checked_at": 1798805710
+   "checked_at": 1798806011
   },
   {
    "ip": "210.176.114.190",
@@ -48,21 +37,32 @@
    "protocol": "https",
    "country": "HK",
    "anonymity": null,
-   "latency_ms": 4318,
+   "latency_ms": 1841,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1798805710
+   "checked_at": 1798806011
   },
   {
-   "ip": "45.136.15.209",
-   "port": 3128,
-   "protocol": "https",
+   "ip": "123.58.219.171",
+   "port": 10808,
+   "protocol": "socks5",
    "country": "HK",
-   "anonymity": null,
-   "latency_ms": 6925,
-   "uptime": 22,
-   "checks": 9,
-   "checked_at": 1798805710
+   "anonymity": "elite",
+   "latency_ms": 2021,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1798806011
+  },
+  {
+   "ip": "149.88.72.174",
+   "port": 5555,
+   "protocol": "socks5",
+   "country": "HK",
+   "anonymity": "elite",
+   "latency_ms": 4899,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798806011
   }
  ]
 }
