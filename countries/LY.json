@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798840214,
+ "updated_at": 1798840515,
  "mode": "checked",
  "filter": {
   "country": "LY"
  },
- "count": 4,
+ "count": 5,
  "proxies": [
   {
    "ip": "102.38.9.242",
@@ -15,43 +15,54 @@
    "protocol": "socks4",
    "country": "LY",
    "anonymity": "elite",
-   "latency_ms": 684,
+   "latency_ms": 683,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1798840214
+   "checked_at": 1798840515
   },
   {
-   "ip": "102.38.6.151",
-   "port": 1080,
-   "protocol": "socks4",
+   "ip": "41.254.48.188",
+   "port": 1970,
+   "protocol": "https",
    "country": "LY",
-   "anonymity": "elite",
-   "latency_ms": 1801,
-   "uptime": 46,
+   "anonymity": null,
+   "latency_ms": 2490,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798840214
+   "checked_at": 1798840515
   },
   {
-   "ip": "102.38.15.44",
+   "ip": "102.209.0.138",
    "port": 8080,
    "protocol": "http",
    "country": "LY",
    "anonymity": "transparent",
-   "latency_ms": 3270,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798840214
-  },
-  {
-   "ip": "102.68.128.218",
-   "port": 8080,
-   "protocol": "http",
-   "country": "LY",
-   "anonymity": "transparent",
-   "latency_ms": 3507,
+   "latency_ms": 3121,
    "uptime": 25,
    "checks": 24,
-   "checked_at": 1798840214
+   "checked_at": 1798840515
+  },
+  {
+   "ip": "154.73.28.89",
+   "port": 8080,
+   "protocol": "http",
+   "country": "LY",
+   "anonymity": "transparent",
+   "latency_ms": 6518,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798840515
+  },
+  {
+   "ip": "154.73.28.253",
+   "port": 8080,
+   "protocol": "https",
+   "country": "LY",
+   "anonymity": null,
+   "latency_ms": 6944,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798840515
   }
  ]
 }
