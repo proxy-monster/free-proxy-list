@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798784710,
+ "updated_at": 1798785009,
  "mode": "checked",
  "filter": {
   "country": "KE"
  },
- "count": 5,
+ "count": 6,
  "proxies": [
   {
    "ip": "102.0.19.204",
@@ -21,15 +21,26 @@
    "checked_at": 1798784710
   },
   {
-   "ip": "102.213.179.66",
-   "port": 8080,
-   "protocol": "https",
+   "ip": "41.220.240.58",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "KE",
-   "anonymity": null,
-   "latency_ms": 1937,
-   "uptime": 25,
+   "anonymity": "elite",
+   "latency_ms": 638,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798784710
+   "checked_at": 1798785009
+  },
+  {
+   "ip": "41.72.197.222",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "KE",
+   "anonymity": "elite",
+   "latency_ms": 819,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798785009
   },
   {
    "ip": "41.139.159.185",
@@ -37,21 +48,21 @@
    "protocol": "socks4",
    "country": "KE",
    "anonymity": "elite",
-   "latency_ms": 1996,
+   "latency_ms": 927,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1798784710
+   "checked_at": 1798785009
   },
   {
-   "ip": "102.215.79.167",
+   "ip": "102.213.179.113",
    "port": 8080,
    "protocol": "https",
    "country": "KE",
    "anonymity": null,
-   "latency_ms": 2727,
-   "uptime": 17,
-   "checks": 23,
-   "checked_at": 1798784710
+   "latency_ms": 2592,
+   "uptime": 38,
+   "checks": 24,
+   "checked_at": 1798785009
   },
   {
    "ip": "197.211.1.66",
@@ -59,10 +70,10 @@
    "protocol": "socks5",
    "country": "KE",
    "anonymity": "elite",
-   "latency_ms": 4103,
-   "uptime": 8,
+   "latency_ms": 3191,
+   "uptime": 13,
    "checks": 24,
-   "checked_at": 1798784710
+   "checked_at": 1798785009
   }
  ]
 }
