@@ -2,23 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798781409,
+ "updated_at": 1798781707,
  "mode": "checked",
  "filter": {
   "country": "AR"
  },
- "count": 10,
+ "count": 9,
  "proxies": [
+  {
+   "ip": "168.194.34.196",
+   "port": 9001,
+   "protocol": "https",
+   "country": "AR",
+   "anonymity": null,
+   "latency_ms": 1080,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1798781707
+  },
+  {
+   "ip": "181.209.98.106",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "AR",
+   "anonymity": "elite",
+   "latency_ms": 1192,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1798781707
+  },
+  {
+   "ip": "198.12.33.248",
+   "port": 1080,
+   "protocol": "socks4",
+   "country": "AR",
+   "anonymity": "elite",
+   "latency_ms": 2043,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798781707
+  },
   {
    "ip": "201.190.178.191",
    "port": 8080,
    "protocol": "http",
    "country": "AR",
    "anonymity": "transparent",
-   "latency_ms": 918,
-   "uptime": 54,
+   "latency_ms": 2103,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1798781409
+   "checked_at": 1798781707
   },
   {
    "ip": "190.220.25.42",
@@ -26,87 +59,10 @@
    "protocol": "socks4",
    "country": "AR",
    "anonymity": "elite",
-   "latency_ms": 1143,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798781409
-  },
-  {
-   "ip": "38.226.251.66",
-   "port": 999,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": null,
-   "latency_ms": 2593,
-   "uptime": 42,
-   "checks": 24,
-   "checked_at": 1798781409
-  },
-  {
-   "ip": "168.194.34.196",
-   "port": 9001,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": null,
-   "latency_ms": 2621,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1798781409
-  },
-  {
-   "ip": "131.221.65.109",
-   "port": 8090,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": null,
-   "latency_ms": 2936,
+   "latency_ms": 2119,
    "uptime": 29,
    "checks": 24,
-   "checked_at": 1798781409
-  },
-  {
-   "ip": "190.104.35.30",
-   "port": 8081,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": null,
-   "latency_ms": 3223,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798781409
-  },
-  {
-   "ip": "138.121.114.54",
-   "port": 8080,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": null,
-   "latency_ms": 3563,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798781409
-  },
-  {
-   "ip": "138.121.113.12",
-   "port": 8787,
-   "protocol": "http",
-   "country": "AR",
-   "anonymity": "elite",
-   "latency_ms": 4377,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798781409
-  },
-  {
-   "ip": "138.117.13.65",
-   "port": 999,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": null,
-   "latency_ms": 5915,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798781409
+   "checked_at": 1798781707
   },
   {
    "ip": "190.123.83.137",
@@ -114,10 +70,43 @@
    "protocol": "https",
    "country": "AR",
    "anonymity": "transparent",
-   "latency_ms": 6184,
-   "uptime": 54,
+   "latency_ms": 2470,
+   "uptime": 58,
    "checks": 24,
-   "checked_at": 1798781409
+   "checked_at": 1798781707
+  },
+  {
+   "ip": "131.221.65.109",
+   "port": 8090,
+   "protocol": "http",
+   "country": "AR",
+   "anonymity": "transparent",
+   "latency_ms": 3280,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798781707
+  },
+  {
+   "ip": "138.117.13.129",
+   "port": 999,
+   "protocol": "https",
+   "country": "AR",
+   "anonymity": null,
+   "latency_ms": 3506,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798781707
+  },
+  {
+   "ip": "38.226.251.67",
+   "port": 999,
+   "protocol": "http",
+   "country": "AR",
+   "anonymity": "transparent",
+   "latency_ms": 4126,
+   "uptime": 17,
+   "checks": 24,
+   "checked_at": 1798781707
   }
  ]
 }
