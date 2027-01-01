@@ -2,12 +2,12 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798768213,
+ "updated_at": 1798768502,
  "mode": "checked",
  "filter": {
   "country": "UA"
  },
- "count": 6,
+ "count": 5,
  "proxies": [
   {
    "ip": "31.43.33.56",
@@ -15,10 +15,10 @@
    "protocol": "socks4",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 300,
-   "uptime": 79,
+   "latency_ms": 303,
+   "uptime": 83,
    "checks": 24,
-   "checked_at": 1798768213
+   "checked_at": 1798768502
   },
   {
    "ip": "80.92.227.185",
@@ -26,21 +26,32 @@
    "protocol": "socks4",
    "country": "UA",
    "anonymity": "elite",
-   "latency_ms": 368,
+   "latency_ms": 407,
    "uptime": 75,
    "checks": 24,
-   "checked_at": 1798768213
+   "checked_at": 1798768502
   },
   {
-   "ip": "35.43.246.3",
-   "port": 45134,
-   "protocol": "https",
+   "ip": "194.44.130.218",
+   "port": 1080,
+   "protocol": "socks5",
    "country": "UA",
-   "anonymity": null,
-   "latency_ms": 781,
-   "uptime": 67,
+   "anonymity": "elite",
+   "latency_ms": 1455,
+   "uptime": 29,
    "checks": 24,
-   "checked_at": 1798768213
+   "checked_at": 1798768502
+  },
+  {
+   "ip": "185.199.97.65",
+   "port": 1080,
+   "protocol": "socks5",
+   "country": "UA",
+   "anonymity": "elite",
+   "latency_ms": 3396,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798768502
   },
   {
    "ip": "212.1.86.225",
@@ -48,32 +59,10 @@
    "protocol": "https",
    "country": "UA",
    "anonymity": "transparent",
-   "latency_ms": 2112,
-   "uptime": 63,
+   "latency_ms": 5099,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798768213
-  },
-  {
-   "ip": "5.58.131.22",
-   "port": 1080,
-   "protocol": "socks5",
-   "country": "UA",
-   "anonymity": "elite",
-   "latency_ms": 3384,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798768213
-  },
-  {
-   "ip": "195.225.49.138",
-   "port": 55774,
-   "protocol": "socks4",
-   "country": "UA",
-   "anonymity": "elite",
-   "latency_ms": 3405,
-   "uptime": 8,
-   "checks": 24,
-   "checked_at": 1798768213
+   "checked_at": 1798768502
   }
  ]
 }
