@@ -2,7 +2,7 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798826118,
+ "updated_at": 1798826411,
  "mode": "checked",
  "filter": {
   "country": "JP"
@@ -10,15 +10,26 @@
  "count": 5,
  "proxies": [
   {
+   "ip": "140.238.32.108",
+   "port": 3128,
+   "protocol": "https",
+   "country": "JP",
+   "anonymity": "elite",
+   "latency_ms": 1060,
+   "uptime": 83,
+   "checks": 24,
+   "checked_at": 1798826411
+  },
+  {
    "ip": "47.79.33.142",
    "port": 3128,
    "protocol": "https",
    "country": "JP",
    "anonymity": "transparent",
-   "latency_ms": 1040,
+   "latency_ms": 1102,
    "uptime": 67,
    "checks": 24,
-   "checked_at": 1798826118
+   "checked_at": 1798826411
   },
   {
    "ip": "101.36.104.239",
@@ -26,21 +37,21 @@
    "protocol": "socks5",
    "country": "JP",
    "anonymity": "elite",
-   "latency_ms": 1448,
+   "latency_ms": 1460,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1798826118
+   "checked_at": 1798826411
   },
   {
-   "ip": "116.80.90.95",
+   "ip": "116.80.49.78",
    "port": 6000,
-   "protocol": "https",
+   "protocol": "http",
    "country": "JP",
-   "anonymity": null,
-   "latency_ms": 2433,
-   "uptime": 42,
+   "anonymity": "transparent",
+   "latency_ms": 2015,
+   "uptime": 46,
    "checks": 24,
-   "checked_at": 1798825514
+   "checked_at": 1798826411
   },
   {
    "ip": "8.209.255.13",
@@ -48,21 +59,10 @@
    "protocol": "http",
    "country": "JP",
    "anonymity": "transparent",
-   "latency_ms": 2541,
+   "latency_ms": 2593,
    "uptime": 96,
    "checks": 24,
-   "checked_at": 1798826118
-  },
-  {
-   "ip": "140.238.32.108",
-   "port": 3128,
-   "protocol": "https",
-   "country": "JP",
-   "anonymity": "elite",
-   "latency_ms": 5154,
-   "uptime": 83,
-   "checks": 24,
-   "checked_at": 1798826118
+   "checked_at": 1798826411
   }
  ]
 }
