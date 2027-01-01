@@ -2,13 +2,24 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798809011,
+ "updated_at": 1798809315,
  "mode": "checked",
  "filter": {
   "country": "PL"
  },
  "count": 5,
  "proxies": [
+  {
+   "ip": "185.32.4.126",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "PL",
+   "anonymity": "elite",
+   "latency_ms": 256,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1798809315
+  },
   {
    "ip": "212.87.243.81",
    "port": 1080,
@@ -21,48 +32,37 @@
    "checked_at": 1798808718
   },
   {
-   "ip": "185.238.238.113",
+   "ip": "185.238.238.169",
    "port": 58080,
    "protocol": "https",
    "country": "PL",
    "anonymity": "transparent",
-   "latency_ms": 521,
+   "latency_ms": 931,
    "uptime": 38,
    "checks": 24,
-   "checked_at": 1798809011
-  },
-  {
-   "ip": "185.140.103.1",
-   "port": 8080,
-   "protocol": "http",
-   "country": "PL",
-   "anonymity": "transparent",
-   "latency_ms": 1542,
-   "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798809011
-  },
-  {
-   "ip": "77.65.50.118",
-   "port": 34159,
-   "protocol": "socks4",
-   "country": "PL",
-   "anonymity": "elite",
-   "latency_ms": 3855,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798809011
+   "checked_at": 1798809315
   },
   {
    "ip": "185.238.238.165",
    "port": 58080,
-   "protocol": "http",
+   "protocol": "https",
    "country": "PL",
    "anonymity": "transparent",
-   "latency_ms": 3971,
-   "uptime": 46,
+   "latency_ms": 2149,
+   "uptime": 50,
    "checks": 24,
-   "checked_at": 1798809011
+   "checked_at": 1798809315
+  },
+  {
+   "ip": "91.211.100.35",
+   "port": 44744,
+   "protocol": "socks4",
+   "country": "PL",
+   "anonymity": "elite",
+   "latency_ms": 2355,
+   "uptime": 42,
+   "checks": 24,
+   "checked_at": 1798809315
   }
  ]
 }
