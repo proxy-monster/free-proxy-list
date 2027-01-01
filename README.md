@@ -1,6 +1,6 @@
 # Free Proxy List — HTTP, HTTPS, SOCKS4 and SOCKS5 proxies, tested and updated automatically
 
-**919 working free proxies** · updated **2027-01-01 15:55 UTC** · 74 countries · HTTPS **282** · SOCKS4 **168** · SOCKS5 **45** · HTTP **424**
+**868 working free proxies** · updated **2027-01-01 16:00 UTC** · 78 countries · HTTPS **228** · SOCKS4 **171** · SOCKS5 **44** · HTTP **425**
 
 Public proxies collected from the internet and tested by [proxy.monster](https://proxy.monster/free-proxy-list/?utm_source=github&utm_medium=readme&utm_campaign=free-proxy-list): only the proxies that answered our last check. Live list, refreshed every minute and filterable by protocol, country and anonymity: **[proxy.monster/free-proxy-list](https://proxy.monster/free-proxy-list/?utm_source=github&utm_medium=readme&utm_campaign=free-proxy-list)**.
 
@@ -13,106 +13,106 @@ Public proxies collected from the internet and tested by [proxy.monster](https:/
 
 | Proxy | Protocol | Country | Anonymity | Latency | Uptime |
 | --- | --- | --- | --- | ---: | ---: |
-| `51.159.28.39:80` | HTTP |  — | Elite | 61 ms | 83 % |
 | `46.21.186.252:1080` | SOCKS4 | 🇮🇹 IT | Elite | 80 ms | 42 % |
 | `202.61.204.51:80` | HTTP |  — | Elite | 92 ms | 96 % |
 | `34.140.137.151:80` | HTTP | 🇧🇪 BE | Elite | 93 ms | 83 % |
-| `31.220.78.244:80` | HTTP | 🇫🇷 FR | Elite | 93 ms | 83 % |
-| `188.165.199.207:80` | HTTP | 🇫🇷 FR | Elite | 98 ms | 71 % |
+| `188.165.199.207:80` | HTTP | 🇫🇷 FR | Elite | 99 ms | 75 % |
 | `85.214.107.177:80` | HTTP |  — | Elite | 109 ms | 100 % |
-| `77.242.177.57:3128` | HTTP | 🇮🇹 IT | Anonymous | 110 ms | 100 % |
-| `194.150.110.134:80` | HTTP |  — | Anonymous | 179 ms | 50 % |
-| `83.168.74.163:8080` | HTTP |  — | Elite | 182 ms | 100 % |
+| `195.114.209.50:80` | HTTP | 🇪🇸 ES | Elite | 132 ms | 63 % |
+| `37.187.74.125:80` | HTTP |  — | Elite | 135 ms | 79 % |
+| `194.150.110.134:80` | HTTP |  — | Anonymous | 174 ms | 54 % |
+| `83.168.74.163:8080` | HTTP |  — | Elite | 184 ms | 100 % |
+| `34.105.252.3:3128` | HTTPS | 🇬🇧 GB | — | 188 ms | 71 % |
+| `185.79.243.153:31382` | HTTP |  — | Elite | 197 ms | 92 % |
+| `212.50.19.150:4153` | SOCKS4 | 🇧🇬 BG | Elite | 207 ms | 50 % |
 | `77.108.53.117:1080` | SOCKS4 | 🇮🇹 IT | Elite | 215 ms | 54 % |
-| `91.107.179.68:10809` | SOCKS5 | 🇩🇪 DE | Elite | 232 ms | 100 % |
-| `217.215.74.95:1080` | SOCKS4 | 🇸🇪 SE | Elite | 242 ms | 54 % |
-| `178.140.3.161:5678` | HTTP |  — | Elite | 243 ms | 83 % |
-| `95.140.118.34:1080` | SOCKS4 | 🇷🇸 RS | Elite | 256 ms | 33 % |
-| `80.78.78.106:65530` | SOCKS4 | 🇦🇱 AL | Elite | 256 ms | 38 % |
-| `82.152.132.17:40000` | SOCKS4 | 🇷🇴 RO | Elite | 268 ms | 21 % |
+| `193.38.224.169:8081` | HTTP | 🇪🇸 ES | Transparent | 233 ms | 21 % |
+| `178.140.3.161:5678` | HTTP |  — | Elite | 238 ms | 83 % |
+| `31.10.83.158:8080` | HTTP |  — | Elite | 245 ms | 54 % |
+| `157.90.113.23:9052` | SOCKS4 | 🇮🇹 IT | Elite | 254 ms | 58 % |
+| `46.10.198.10:4153` | SOCKS4 | 🇧🇬 BG | Elite | 259 ms | 38 % |
+| `94.72.158.129:4153` | SOCKS4 | 🇧🇬 BG | Elite | 261 ms | 17 % |
+| `91.202.185.69:80` | HTTP |  — | Elite | 264 ms | 63 % |
+| `77.38.244.214:80` | HTTP |  — | Elite | 270 ms | 92 % |
+| `95.66.138.21:8880` | HTTP |  — | Elite | 271 ms | 100 % |
+| `165.225.66.42:11588` | HTTP |  — | Elite | 271 ms | 100 % |
 | `185.190.90.2:4145` | SOCKS4 | 🇦🇱 AL | Elite | 272 ms | 50 % |
-| `165.225.66.40:11588` | HTTP |  — | Elite | 273 ms | 100 % |
-| `77.38.244.214:80` | HTTP |  — | Elite | 278 ms | 92 % |
 | `93.184.9.9:1080` | SOCKS4 | 🇵🇸 PS | Elite | 279 ms | 25 % |
-| `95.66.138.21:8880` | HTTP |  — | Elite | 282 ms | 100 % |
-| `78.128.124.108:5678` | SOCKS4 | 🇧🇬 BG | Elite | 285 ms | 21 % |
-| `178.210.129.230:1080` | SOCKS4 | 🇺🇦 UA | Elite | 290 ms | 46 % |
-| `47.91.65.23:3128` | HTTP | 🇩🇪 DE | Transparent | 302 ms | 100 % |
-| `41.196.16.228:1981` | HTTP |  — | Transparent | 306 ms | 83 % |
-| `5.58.209.119:1080` | SOCKS4 | 🇺🇦 UA | Elite | 307 ms | 33 % |
-| `94.247.241.70:53640` | HTTP |  — | Elite | 318 ms | 88 % |
+| `78.128.124.108:5678` | SOCKS4 | 🇧🇬 BG | Elite | 282 ms | 21 % |
+| `81.7.112.174:4145` | SOCKS4 | 🇱🇹 LT | Elite | 282 ms | 83 % |
+| `194.44.89.11:1080` | SOCKS4 | 🇺🇦 UA | Elite | 290 ms | 4 % |
+| `154.65.39.8:80` | HTTP |  — | Elite | 303 ms | 92 % |
+| `197.164.101.13:1976` | HTTP | 🇪🇬 EG | Transparent | 308 ms | 33 % |
+| `47.91.65.23:3128` | HTTP | 🇩🇪 DE | Transparent | 316 ms | 100 % |
+| `185.224.11.59:8080` | HTTP |  — | Elite | 316 ms | 100 % |
+| `109.245.110.145:4145` | SOCKS4 | 🇷🇸 RS | Elite | 316 ms | 46 % |
+| `185.114.89.74:1080` | SOCKS4 | 🇱🇧 LB | Elite | 319 ms | 63 % |
 | `89.186.8.107:1080` | SOCKS4 | 🇵🇱 PL | Elite | 319 ms | 85 % |
+| `82.132.19.108:4153` | SOCKS4 | 🇭🇷 HR | Elite | 320 ms | 67 % |
 | `193.106.57.96:5678` | SOCKS4 | 🇺🇦 UA | Elite | 320 ms | 100 % |
-| `185.224.11.59:8080` | HTTP |  — | Elite | 322 ms | 100 % |
-| `193.255.128.132:80` | HTTP |  — | Transparent | 330 ms | 96 % |
-| `193.255.128.116:80` | HTTP |  — | Transparent | 331 ms | 100 % |
-| `193.255.128.65:80` | HTTP |  — | Transparent | 331 ms | 100 % |
-| `193.255.128.76:80` | HTTP |  — | Transparent | 331 ms | 100 % |
-| `193.255.128.124:80` | HTTP |  — | Transparent | 331 ms | 100 % |
-| `193.255.128.16:80` | HTTP |  — | Transparent | 332 ms | 100 % |
-| `193.255.128.42:80` | HTTP |  — | Transparent | 332 ms | 100 % |
-| `193.255.128.111:80` | HTTP |  — | Transparent | 332 ms | 100 % |
-| `193.255.128.101:80` | HTTP |  — | Transparent | 333 ms | 100 % |
-| `193.255.128.237:80` | HTTP |  — | Transparent | 333 ms | 100 % |
-| `193.255.128.127:80` | HTTP |  — | Transparent | 333 ms | 100 % |
-| `193.255.128.228:80` | HTTP |  — | Transparent | 333 ms | 100 % |
-| `193.255.128.50:80` | HTTP |  — | Transparent | 333 ms | 100 % |
-| `193.255.128.152:80` | HTTP |  — | Transparent | 333 ms | 100 % |
-| `193.255.128.75:80` | HTTP |  — | Transparent | 333 ms | 100 % |
-| `193.255.128.80:80` | HTTP |  — | Transparent | 333 ms | 96 % |
-| `193.255.128.134:80` | HTTP |  — | Transparent | 333 ms | 96 % |
-| `193.255.128.148:80` | HTTP |  — | Transparent | 333 ms | 100 % |
+| `41.196.16.228:1981` | HTTP |  — | Transparent | 324 ms | 83 % |
+| `82.152.132.17:40000` | SOCKS5 | 🇷🇴 RO | Elite | 329 ms | 25 % |
+| `193.255.128.39:80` | HTTP |  — | Transparent | 330 ms | 100 % |
+| `193.255.128.47:80` | HTTP |  — | Transparent | 330 ms | 96 % |
+| `193.255.128.135:80` | HTTP |  — | Transparent | 331 ms | 100 % |
+| `193.255.128.54:80` | HTTP |  — | Transparent | 331 ms | 100 % |
+| `193.255.128.131:80` | HTTP |  — | Transparent | 331 ms | 100 % |
+| `193.255.128.239:80` | HTTP |  — | Transparent | 332 ms | 100 % |
+| `193.255.128.63:80` | HTTP |  — | Transparent | 332 ms | 100 % |
+| `193.255.128.125:80` | HTTP |  — | Transparent | 333 ms | 100 % |
+| `193.255.128.38:80` | HTTP |  — | Transparent | 333 ms | 100 % |
+| `193.255.128.31:80` | HTTP |  — | Transparent | 333 ms | 100 % |
+| `193.255.128.156:80` | HTTP |  — | Transparent | 333 ms | 100 % |
+| `193.255.128.180:80` | HTTP |  — | Transparent | 333 ms | 100 % |
+| `193.255.128.119:80` | HTTP |  — | Transparent | 333 ms | 100 % |
+| `193.255.128.43:80` | HTTP |  — | Transparent | 333 ms | 100 % |
+| `193.255.128.92:80` | HTTP |  — | Transparent | 333 ms | 96 % |
+| `193.255.128.82:80` | HTTP |  — | Transparent | 334 ms | 100 % |
+| `193.255.128.249:80` | HTTP |  — | Transparent | 334 ms | 100 % |
+| `193.255.128.101:80` | HTTP |  — | Transparent | 334 ms | 100 % |
 | `193.255.128.213:80` | HTTP |  — | Transparent | 334 ms | 100 % |
-| `193.255.128.94:80` | HTTP |  — | Transparent | 334 ms | 100 % |
-| `193.255.128.61:80` | HTTP |  — | Transparent | 334 ms | 100 % |
-| `193.255.128.100:80` | HTTP |  — | Transparent | 334 ms | 100 % |
-| `193.255.128.49:80` | HTTP |  — | Transparent | 334 ms | 100 % |
-| `193.255.128.19:80` | HTTP |  — | Transparent | 334 ms | 100 % |
-| `193.255.128.149:80` | HTTP |  — | Transparent | 334 ms | 100 % |
-| `193.255.128.2:80` | HTTP |  — | Transparent | 334 ms | 96 % |
-| `193.255.128.229:80` | HTTP |  — | Transparent | 334 ms | 100 % |
-| `193.255.128.48:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.44:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.176:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.232:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.155:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.12:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.180:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.216:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.221:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.68:80` | HTTP |  — | Transparent | 334 ms | 100 % |
+| `193.255.128.118:80` | HTTP |  — | Transparent | 334 ms | 100 % |
+| `193.255.128.6:80` | HTTP |  — | Transparent | 334 ms | 96 % |
+| `193.255.128.69:80` | HTTP |  — | Transparent | 334 ms | 96 % |
+| `193.255.128.130:80` | HTTP |  — | Transparent | 334 ms | 100 % |
+| `193.255.128.215:80` | HTTP |  — | Transparent | 334 ms | 100 % |
+| `193.255.128.89:80` | HTTP |  — | Transparent | 334 ms | 100 % |
+| `193.255.128.186:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.226:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.252:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.29:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.228:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.73:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.83:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.152:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.55:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.175:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.37:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.149:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.210:80` | HTTP |  — | Transparent | 335 ms | 96 % |
+| `193.255.128.141:80` | HTTP |  — | Transparent | 335 ms | 96 % |
 | `193.255.128.230:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.66:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.24:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.89:80` | HTTP |  — | Transparent | 335 ms | 100 % |
-| `193.255.128.125:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.86:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.23:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.211:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.137:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.151:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.147:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.246:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.252:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.128:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.108:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.31:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.35:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.158:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.218:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.154:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.223:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.77:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.144:80` | HTTP |  — | Transparent | 336 ms | 96 % |
-| `193.255.128.25:80` | HTTP |  — | Transparent | 336 ms | 96 % |
-| `193.255.128.130:80` | HTTP |  — | Transparent | 336 ms | 100 % |
-| `193.255.128.226:80` | HTTP |  — | Transparent | 337 ms | 100 % |
-| `193.255.128.239:80` | HTTP |  — | Transparent | 337 ms | 100 % |
-| `193.255.128.135:80` | HTTP |  — | Transparent | 337 ms | 100 % |
-| `193.255.128.1:80` | HTTP |  — | Transparent | 337 ms | 100 % |
-| `193.255.128.5:80` | HTTP |  — | Transparent | 337 ms | 100 % |
-| `193.255.128.93:80` | HTTP |  — | Transparent | 337 ms | 100 % |
-| `193.255.128.68:80` | HTTP |  — | Transparent | 337 ms | 100 % |
-| `193.255.128.54:80` | HTTP |  — | Transparent | 337 ms | 100 % |
+| `193.255.128.134:80` | HTTP |  — | Transparent | 335 ms | 96 % |
+| `193.255.128.214:80` | HTTP |  — | Transparent | 335 ms | 96 % |
+| `193.255.128.9:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.41:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.133:80` | HTTP |  — | Transparent | 335 ms | 100 % |
+| `193.255.128.15:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.217:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.244:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.237:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.142:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.76:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.231:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.87:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.57:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.12:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.81:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.49:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.122:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.19:80` | HTTP |  — | Transparent | 336 ms | 100 % |
+| `193.255.128.140:80` | HTTP |  — | Transparent | 336 ms | 100 % |
 
 The whole list is in the files below.
 
@@ -120,40 +120,40 @@ The whole list is in the files below.
 
 | Protocol | Proxies | Files |
 | --- | ---: | --- |
-| HTTP | 706 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/http.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/http.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/http.csv) |
-| HTTPS | 282 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/https.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/https.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/https.csv) |
-| SOCKS4 | 168 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks4.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks4.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks4.csv) |
-| SOCKS5 | 45 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks5.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks5.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks5.csv) |
-| **All** | **919** | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/all.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/all.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/all.csv) |
+| HTTP | 653 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/http.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/http.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/http.csv) |
+| HTTPS | 228 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/https.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/https.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/https.csv) |
+| SOCKS4 | 171 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks4.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks4.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks4.csv) |
+| SOCKS5 | 44 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks5.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks5.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/protocols/socks5.csv) |
+| **All** | **868** | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/all.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/all.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/all.csv) |
 
 | Anonymity | Proxies | Files |
 | --- | ---: | --- |
-| Elite | 305 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/elite.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/elite.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/elite.csv) |
-| Anonymous | 9 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/anonymous.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/anonymous.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/anonymous.csv) |
-| Transparent | 381 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/transparent.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/transparent.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/transparent.csv) |
+| Elite | 308 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/elite.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/elite.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/elite.csv) |
+| Anonymous | 8 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/anonymous.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/anonymous.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/anonymous.csv) |
+| Transparent | 366 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/transparent.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/transparent.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/anonymity/transparent.csv) |
 
 | Country | Proxies | Files |
 | --- | ---: | --- |
-| 🇮🇩 ID | 110 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/ID.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/ID.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/ID.csv) |
-| 🇳🇱 NL | 60 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/NL.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/NL.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/NL.csv) |
+| 🇮🇩 ID | 96 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/ID.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/ID.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/ID.csv) |
+| 🇳🇱 NL | 54 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/NL.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/NL.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/NL.csv) |
 | 🇮🇳 IN | 23 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/IN.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/IN.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/IN.csv) |
-| 🇵🇭 PH | 21 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/PH.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/PH.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/PH.csv) |
-| 🇧🇷 BR | 21 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BR.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BR.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BR.csv) |
-| 🇺🇸 US | 20 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/US.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/US.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/US.csv) |
-| 🇹🇭 TH | 20 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/TH.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/TH.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/TH.csv) |
-| 🇩🇪 DE | 18 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/DE.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/DE.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/DE.csv) |
-| 🇧🇩 BD | 17 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BD.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BD.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BD.csv) |
-| 🇻🇳 VN | 15 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/VN.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/VN.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/VN.csv) |
-| 🇲🇽 MX | 15 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/MX.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/MX.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/MX.csv) |
-| 🇨🇲 CM | 14 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/CM.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/CM.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/CM.csv) |
-| 🇺🇦 UA | 13 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/UA.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/UA.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/UA.csv) |
-| 🇯🇵 JP | 12 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/JP.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/JP.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/JP.csv) |
-| 🇷🇺 RU | 11 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/RU.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/RU.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/RU.csv) |
+| 🇺🇸 US | 17 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/US.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/US.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/US.csv) |
+| 🇵🇭 PH | 17 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/PH.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/PH.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/PH.csv) |
+| 🇻🇳 VN | 16 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/VN.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/VN.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/VN.csv) |
+| 🇲🇽 MX | 16 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/MX.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/MX.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/MX.csv) |
+| 🇧🇩 BD | 15 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BD.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BD.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BD.csv) |
+| 🇺🇦 UA | 14 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/UA.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/UA.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/UA.csv) |
+| 🇩🇪 DE | 14 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/DE.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/DE.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/DE.csv) |
+| 🇧🇷 BR | 14 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BR.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BR.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BR.csv) |
+| 🇯🇵 JP | 14 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/JP.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/JP.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/JP.csv) |
+| 🇨🇲 CM | 13 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/CM.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/CM.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/CM.csv) |
+| 🇹🇭 TH | 12 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/TH.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/TH.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/TH.csv) |
 | 🇨🇴 CO | 10 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/CO.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/CO.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/CO.csv) |
 | 🇪🇨 EC | 10 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/EC.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/EC.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/EC.csv) |
-| 🇵🇰 PK | 9 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/PK.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/PK.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/PK.csv) |
-| 🇫🇷 FR | 8 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/FR.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/FR.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/FR.csv) |
-| 🇧🇬 BG | 7 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BG.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BG.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/BG.csv) |
+| 🇻🇪 VE | 9 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/VE.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/VE.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/VE.csv) |
+| 🇷🇺 RU | 8 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/RU.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/RU.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/RU.csv) |
+| 🇦🇷 AR | 8 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/AR.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/AR.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/AR.csv) |
+| 🇫🇷 FR | 7 | [txt](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/FR.txt) · [json](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/FR.json) · [csv](https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/countries/FR.csv) |
 
 Every other country is in [`countries/`](countries/). `protocols/*.txt` hold one `ip:port` per line (`http.txt` also includes
 the HTTPS ones); every other `.txt` holds `protocol://ip:port`. The `.json` and `.csv` files add the country, the anonymity,
