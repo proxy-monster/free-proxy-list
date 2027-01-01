@@ -2,23 +2,89 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798793409,
+ "updated_at": 1798793711,
  "mode": "checked",
  "filter": {
   "country": "CL"
  },
- "count": 1,
+ "count": 7,
  "proxies": [
   {
-   "ip": "200.114.67.27",
+   "ip": "179.57.172.172",
+   "port": 999,
+   "protocol": "http",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 4012,
+   "uptime": 24,
+   "checks": 21,
+   "checked_at": 1798793711
+  },
+  {
+   "ip": "152.231.81.18",
    "port": 1080,
    "protocol": "socks4",
    "country": "CL",
    "anonymity": "elite",
-   "latency_ms": 1125,
-   "uptime": 38,
+   "latency_ms": 4259,
+   "uptime": 100,
+   "checks": 1,
+   "checked_at": 1798793711
+  },
+  {
+   "ip": "152.230.229.69",
+   "port": 999,
+   "protocol": "https",
+   "country": "CL",
+   "anonymity": null,
+   "latency_ms": 4359,
+   "uptime": 21,
    "checks": 24,
-   "checked_at": 1798793409
+   "checked_at": 1798793711
+  },
+  {
+   "ip": "167.249.30.17",
+   "port": 8080,
+   "protocol": "http",
+   "country": "CL",
+   "anonymity": "elite",
+   "latency_ms": 5400,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798793711
+  },
+  {
+   "ip": "190.93.229.1",
+   "port": 18080,
+   "protocol": "https",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 6181,
+   "uptime": 13,
+   "checks": 24,
+   "checked_at": 1798793711
+  },
+  {
+   "ip": "38.7.195.102",
+   "port": 999,
+   "protocol": "https",
+   "country": "CL",
+   "anonymity": null,
+   "latency_ms": 6271,
+   "uptime": 67,
+   "checks": 3,
+   "checked_at": 1798793711
+  },
+  {
+   "ip": "200.111.104.59",
+   "port": 3128,
+   "protocol": "http",
+   "country": "CL",
+   "anonymity": "transparent",
+   "latency_ms": 6487,
+   "uptime": 63,
+   "checks": 24,
+   "checked_at": 1798793711
   }
  ]
 }
