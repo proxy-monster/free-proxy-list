@@ -2,23 +2,89 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798772408,
+ "updated_at": 1798772706,
  "mode": "checked",
  "filter": {
   "country": "RO"
  },
- "count": 1,
+ "count": 7,
  "proxies": [
+  {
+   "ip": "81.12.169.254",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "RO",
+   "anonymity": "elite",
+   "latency_ms": 309,
+   "uptime": 50,
+   "checks": 24,
+   "checked_at": 1798772706
+  },
+  {
+   "ip": "82.152.132.170",
+   "port": 40000,
+   "protocol": "socks4",
+   "country": "RO",
+   "anonymity": "elite",
+   "latency_ms": 657,
+   "uptime": 29,
+   "checks": 24,
+   "checked_at": 1798772706
+  },
+  {
+   "ip": "82.152.132.48",
+   "port": 40000,
+   "protocol": "socks5",
+   "country": "RO",
+   "anonymity": "elite",
+   "latency_ms": 1612,
+   "uptime": 25,
+   "checks": 24,
+   "checked_at": 1798772706
+  },
   {
    "ip": "57.128.231.218",
    "port": 1008,
    "protocol": "socks4",
    "country": "RO",
    "anonymity": "elite",
-   "latency_ms": 1699,
+   "latency_ms": 1678,
    "uptime": 79,
    "checks": 24,
-   "checked_at": 1798772408
+   "checked_at": 1798772706
+  },
+  {
+   "ip": "57.128.231.218",
+   "port": 1008,
+   "protocol": "socks5",
+   "country": "RO",
+   "anonymity": "elite",
+   "latency_ms": 1797,
+   "uptime": 79,
+   "checks": 24,
+   "checked_at": 1798772706
+  },
+  {
+   "ip": "82.152.132.170",
+   "port": 40000,
+   "protocol": "socks5",
+   "country": "RO",
+   "anonymity": "elite",
+   "latency_ms": 2291,
+   "uptime": 40,
+   "checks": 5,
+   "checked_at": 1798772706
+  },
+  {
+   "ip": "52.195.147.51",
+   "port": 21293,
+   "protocol": "https",
+   "country": "RO",
+   "anonymity": null,
+   "latency_ms": 5191,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798772706
   }
  ]
 }
