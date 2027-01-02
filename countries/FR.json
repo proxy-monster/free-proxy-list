@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798899025,
+ "updated_at": 1798899324,
  "mode": "checked",
  "filter": {
   "country": "FR"
  },
- "count": 6,
+ "count": 5,
  "proxies": [
+  {
+   "ip": "188.165.199.207",
+   "port": 80,
+   "protocol": "http",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 104,
+   "uptime": 71,
+   "checks": 24,
+   "checked_at": 1798899324
+  },
   {
    "ip": "169.58.121.28",
    "port": 6666,
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 186,
+   "latency_ms": 194,
    "uptime": 92,
    "checks": 24,
-   "checked_at": 1798899025
+   "checked_at": 1798899324
   },
   {
    "ip": "141.94.22.37",
@@ -26,21 +37,10 @@
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 671,
+   "latency_ms": 451,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798899025
-  },
-  {
-   "ip": "35.43.85.195",
-   "port": 8090,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 1157,
-   "uptime": 38,
-   "checks": 24,
-   "checked_at": 1798899025
+   "checked_at": 1798899324
   },
   {
    "ip": "18.224.94.46",
@@ -48,21 +48,10 @@
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 1207,
-   "uptime": 21,
+   "latency_ms": 4627,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1798899025
-  },
-  {
-   "ip": "188.165.199.207",
-   "port": 80,
-   "protocol": "http",
-   "country": "FR",
-   "anonymity": "elite",
-   "latency_ms": 1587,
-   "uptime": 71,
-   "checks": 24,
-   "checked_at": 1798899025
+   "checked_at": 1798899324
   },
   {
    "ip": "31.220.78.244",
@@ -70,10 +59,10 @@
    "protocol": "http",
    "country": "FR",
    "anonymity": "elite",
-   "latency_ms": 4529,
+   "latency_ms": 7308,
    "uptime": 50,
    "checks": 24,
-   "checked_at": 1798899025
+   "checked_at": 1798899324
   }
  ]
 }
