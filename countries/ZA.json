@@ -2,34 +2,67 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798862415,
+ "updated_at": 1798862719,
  "mode": "checked",
  "filter": {
   "country": "ZA"
  },
- "count": 3,
+ "count": 6,
  "proxies": [
   {
-   "ip": "20.33.10.79",
-   "port": 9400,
-   "protocol": "http",
+   "ip": "196.251.209.89",
+   "port": 1080,
+   "protocol": "socks4",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 2002,
-   "uptime": 63,
+   "latency_ms": 1089,
+   "uptime": 25,
    "checks": 24,
-   "checked_at": 1798862415
+   "checked_at": 1798862719
   },
   {
    "ip": "20.33.10.79",
-   "port": 9443,
+   "port": 443,
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 3648,
-   "uptime": 50,
+   "latency_ms": 2059,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798862415
+   "checked_at": 1798862719
+  },
+  {
+   "ip": "169.255.77.150",
+   "port": 9999,
+   "protocol": "http",
+   "country": "ZA",
+   "anonymity": "elite",
+   "latency_ms": 3191,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798862719
+  },
+  {
+   "ip": "196.251.222.226",
+   "port": 1080,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 4289,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798862719
+  },
+  {
+   "ip": "102.69.196.5",
+   "port": 8080,
+   "protocol": "https",
+   "country": "ZA",
+   "anonymity": null,
+   "latency_ms": 5347,
+   "uptime": 21,
+   "checks": 24,
+   "checked_at": 1798862719
   },
   {
    "ip": "20.33.10.79",
@@ -37,10 +70,10 @@
    "protocol": "http",
    "country": "ZA",
    "anonymity": "elite",
-   "latency_ms": 9222,
-   "uptime": 67,
+   "latency_ms": 6260,
+   "uptime": 71,
    "checks": 24,
-   "checked_at": 1798862415
+   "checked_at": 1798862719
   }
  ]
 }
