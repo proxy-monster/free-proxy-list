@@ -2,23 +2,34 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798885819,
+ "updated_at": 1798886126,
  "mode": "checked",
  "filter": {
   "country": "AR"
  },
- "count": 6,
+ "count": 3,
  "proxies": [
   {
-   "ip": "168.196.24.29",
-   "port": 60606,
+   "ip": "181.209.98.106",
+   "port": 1080,
    "protocol": "socks4",
    "country": "AR",
    "anonymity": "elite",
-   "latency_ms": 2206,
+   "latency_ms": 2164,
    "uptime": 33,
    "checks": 24,
-   "checked_at": 1798885819
+   "checked_at": 1798886126
+  },
+  {
+   "ip": "201.190.178.191",
+   "port": 8080,
+   "protocol": "https",
+   "country": "AR",
+   "anonymity": "transparent",
+   "latency_ms": 2331,
+   "uptime": 46,
+   "checks": 24,
+   "checked_at": 1798886126
   },
   {
    "ip": "168.194.34.196",
@@ -28,50 +39,6 @@
    "anonymity": null,
    "latency_ms": 3042,
    "uptime": 29,
-   "checks": 24,
-   "checked_at": 1798885819
-  },
-  {
-   "ip": "201.190.178.191",
-   "port": 8080,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": null,
-   "latency_ms": 3987,
-   "uptime": 46,
-   "checks": 24,
-   "checked_at": 1798885819
-  },
-  {
-   "ip": "198.12.33.248",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "AR",
-   "anonymity": "elite",
-   "latency_ms": 4027,
-   "uptime": 54,
-   "checks": 24,
-   "checked_at": 1798885819
-  },
-  {
-   "ip": "200.16.211.78",
-   "port": 4153,
-   "protocol": "socks4",
-   "country": "AR",
-   "anonymity": "elite",
-   "latency_ms": 4058,
-   "uptime": 25,
-   "checks": 24,
-   "checked_at": 1798885819
-  },
-  {
-   "ip": "190.188.131.87",
-   "port": 8080,
-   "protocol": "https",
-   "country": "AR",
-   "anonymity": null,
-   "latency_ms": 6096,
-   "uptime": 38,
    "checks": 24,
    "checked_at": 1798885819
   }
