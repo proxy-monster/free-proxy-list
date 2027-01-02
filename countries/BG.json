@@ -2,56 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798857618,
+ "updated_at": 1798857919,
  "mode": "checked",
  "filter": {
   "country": "BG"
  },
- "count": 5,
+ "count": 7,
  "proxies": [
   {
-   "ip": "78.128.124.108",
+   "ip": "94.72.158.129",
+   "port": 4153,
+   "protocol": "socks4",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 248,
+   "uptime": 33,
+   "checks": 24,
+   "checked_at": 1798857919
+  },
+  {
+   "ip": "213.149.156.87",
    "port": 5678,
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 291,
-   "uptime": 21,
-   "checks": 24,
-   "checked_at": 1798857618
-  },
-  {
-   "ip": "79.110.118.15",
-   "port": 1080,
-   "protocol": "socks4",
-   "country": "BG",
-   "anonymity": "elite",
-   "latency_ms": 637,
+   "latency_ms": 326,
    "uptime": 54,
    "checks": 24,
-   "checked_at": 1798857618
+   "checked_at": 1798857919
   },
   {
-   "ip": "213.149.154.213",
-   "port": 5678,
+   "ip": "91.92.80.199",
+   "port": 4145,
    "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 1338,
-   "uptime": 50,
+   "latency_ms": 528,
+   "uptime": 38,
    "checks": 24,
-   "checked_at": 1798857618
+   "checked_at": 1798857919
   },
   {
-   "ip": "31.211.142.115",
-   "port": 8192,
-   "protocol": "socks5",
+   "ip": "88.213.214.254",
+   "port": 4145,
+   "protocol": "socks4",
    "country": "BG",
    "anonymity": "elite",
-   "latency_ms": 1395,
-   "uptime": 21,
+   "latency_ms": 1325,
+   "uptime": 33,
    "checks": 24,
-   "checked_at": 1798857618
+   "checked_at": 1798857919
   },
   {
    "ip": "213.169.52.101",
@@ -63,6 +63,28 @@
    "uptime": 33,
    "checks": 24,
    "checked_at": 1798857018
+  },
+  {
+   "ip": "213.149.154.213",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 3632,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798857919
+  },
+  {
+   "ip": "77.238.79.111",
+   "port": 5678,
+   "protocol": "socks4",
+   "country": "BG",
+   "anonymity": "elite",
+   "latency_ms": 3686,
+   "uptime": 58,
+   "checks": 24,
+   "checked_at": 1798857919
   }
  ]
 }
