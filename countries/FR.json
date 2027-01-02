@@ -2,45 +2,56 @@
  "name": "proxy.monster free proxy list",
  "home": "https://proxy.monster/free-proxy-list/",
  "notice": "Public proxies collected from the internet and tested by proxy.monster. They are not run by proxy.monster: slow, short-lived and unsafe for logins or payments. Never send passwords through them.",
- "updated_at": 1798892720,
+ "updated_at": 1798893027,
  "mode": "checked",
  "filter": {
   "country": "FR"
  },
- "count": 4,
+ "count": 6,
  "proxies": [
+  {
+   "ip": "169.58.121.28",
+   "port": 6666,
+   "protocol": "https",
+   "country": "FR",
+   "anonymity": null,
+   "latency_ms": 179,
+   "uptime": 92,
+   "checks": 24,
+   "checked_at": 1798893027
+  },
   {
    "ip": "141.94.22.37",
    "port": 3128,
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 389,
+   "latency_ms": 802,
    "uptime": 100,
    "checks": 24,
-   "checked_at": 1798892720
+   "checked_at": 1798893027
   },
   {
-   "ip": "44.200.234.67",
-   "port": 8382,
+   "ip": "188.165.199.207",
+   "port": 80,
+   "protocol": "http",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 1257,
+   "uptime": 88,
+   "checks": 24,
+   "checked_at": 1798893027
+  },
+  {
+   "ip": "35.183.29.62",
+   "port": 21607,
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 3452,
-   "uptime": 46,
+   "latency_ms": 1311,
+   "uptime": 42,
    "checks": 24,
-   "checked_at": 1798892720
-  },
-  {
-   "ip": "92.205.186.129",
-   "port": 1080,
-   "protocol": "https",
-   "country": "FR",
-   "anonymity": null,
-   "latency_ms": 5897,
-   "uptime": 50,
-   "checks": 24,
-   "checked_at": 1798892720
+   "checked_at": 1798893027
   },
   {
    "ip": "43.216.197.62",
@@ -48,10 +59,21 @@
    "protocol": "https",
    "country": "FR",
    "anonymity": null,
-   "latency_ms": 6091,
-   "uptime": 63,
+   "latency_ms": 2229,
+   "uptime": 67,
    "checks": 24,
-   "checked_at": 1798892720
+   "checked_at": 1798893027
+  },
+  {
+   "ip": "92.205.186.129",
+   "port": 1080,
+   "protocol": "https",
+   "country": "FR",
+   "anonymity": "elite",
+   "latency_ms": 4686,
+   "uptime": 54,
+   "checks": 24,
+   "checked_at": 1798893027
   }
  ]
 }
